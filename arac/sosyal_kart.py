@@ -38,9 +38,20 @@ def ciz(ax, c, kalin):
     else:
         for y, col in zip(ys, cols):
             ax.plot(t, y, color=col, lw=kalin)
-    ax.axhline(0, color=RULE, lw=1)
-    yil = [i for i, v in enumerate(x) if v[:4].isdigit() and int(v[:4]) % 25 == 0]
-    ax.set_xticks(yil); ax.set_xticklabels([x[i][:4] for i in yil])
+    hep = np.concatenate([y[~np.isnan(y)] for y in ys]) if ys else np.array([0.0])
+    if hep.size and hep.min() < 0 < hep.max():
+        ax.axhline(0, color=RULE, lw=1)
+    import re
+    yy = [(re.search(r'(1[89]|20)\d\d', v) or [None])[0] for v in x]
+    yil, gor = [], set()
+    for i, v in enumerate(yy):
+        if v and v not in gor:
+            gor.add(v)
+            if int(v) % 25 == 0:
+                yil.append(i)
+    if len(yil) < 2:
+        yil = [0, len(x) - 1]
+    ax.set_xticks(yil); ax.set_xticklabels([yy[i] or x[i][:10] for i in yil])
     for k in ('top', 'right', 'left'):
         ax.spines[k].set_visible(False)
     ax.spines['bottom'].set_color(RULE); ax.tick_params(length=0, colors=MUTE, labelsize=13); ax.set_yticks([])
@@ -68,9 +79,11 @@ def kart(lang, w, h, ad):
     st = k['stats']
     if not dikey:
         y0 = 0.37
+        uz = max(len(v) for v, _ in st)
+        fsv = 44 if uz <= 8 else (36 if uz <= 10 else 30)
         for i, (v, e) in enumerate(st):
             xx = mx + i * 0.22
-            f.text(xx, y0, v, color=[HI, BLUE][i % 2], fontsize=44, family=SERIF, fontweight='bold', va='bottom')
+            f.text(xx, y0, v, color=[HI, BLUE][i % 2], fontsize=fsv, family=SERIF, fontweight='bold', va='bottom')
             f.text(xx, y0 - 0.02, textwrap.fill(e.replace("'", '\u2019'), 22), color=MUTE, fontsize=15, family=SANS, va='top')
         ax = f.add_axes([0.53, 0.2, 0.42, 0.36])
     else:
