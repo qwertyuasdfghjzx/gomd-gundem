@@ -66,7 +66,7 @@ def kart(lang, w, h, ad):
     f = plt.figure(figsize=(w / 100, h / 100), dpi=100); f.patch.set_facecolor(BG)
     dikey = h > w
     mx = 0.06
-    f.text(mx, 0.94 if not dikey else 0.955, ('OKYANUS GÜNDEMİ · GOMD' if lang == 'tr' else 'OCEAN BRIEF · GOMD'),
+    f.text(mx, 0.94 if not dikey else 0.955, ('OKYANUS GÜNDEMİ' if lang == 'tr' else 'OCEAN BRIEF'),
            color=HI, fontsize=15 if not dikey else 19, fontweight='bold', family=SANS, va='top')
     sar = 30 if not dikey else 26
     bas = textwrap.fill(k['headline'].replace("'", '\u2019'), sar)
@@ -96,8 +96,14 @@ def kart(lang, w, h, ad):
     ciz(ax, c, 2.2 if not dikey else 2.6)
     f.text(mx, 0.11 if not dikey else 0.14, textwrap.fill(k.get('note', ''), 200 if not dikey else 80), color=MUTE, fontsize=14 if not dikey else 19, family=SANS, va='top')
     f.add_artist(plt.Line2D([mx, 1 - mx], [0.07 if not dikey else 0.065] * 2, color=RULE, lw=1, transform=f.transFigure))
-    imza = 'Elyase İskender & Claude Opus 5.5'
-    f.text(mx, 0.045 if not dikey else 0.04, imza, color=INK, fontsize=13 if not dikey else 18, family=SANS, fontweight='semibold', va='center')
+    f.text(mx, 0.045 if not dikey else 0.04, ('Okyanus Veri Platformu · Piri Reis Üniversitesi' if lang == 'tr' else 'Ocean Data Platform · Piri Reis University'),
+           color=MUTE, fontsize=13 if not dikey else 18, family=SANS, va='center')
+    # GOMD logosu ve adi, sag ust kose
+    logo = plt.imread(str(Path(__file__).resolve().parent / 'gomd_logo.png'))
+    boy = 0.085 if not dikey else 0.075
+    lx = f.add_axes([1 - mx - boy * h / w, (0.965 if not dikey else 0.975) - boy, boy * h / w, boy]); lx.imshow(logo); lx.axis('off')
+    f.text(1 - mx - boy * h / w - 0.008, (0.965 if not dikey else 0.975) - boy / 2, 'GOMD', color=INK, fontsize=22 if not dikey else 28,
+           family=SANS, fontweight='bold', va='center', ha='right')
     f.text(1 - mx, 0.045 if not dikey else 0.04, 'gomd.pirireis.edu.tr', color=BLUE, fontsize=13 if not dikey else 18, family=SANS,
            fontweight='bold', va='center', ha='right')
     p = out / f'{ad}-{lang}.jpg'
