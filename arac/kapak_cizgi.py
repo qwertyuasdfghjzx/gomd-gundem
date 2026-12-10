@@ -10,4 +10,4 @@ g = np.array(c['series'][0]['data'], float); s = np.array(c['series'][1]['data']
 ax.fill_between(x, s, g, where=g > s, color='#c2410c', alpha=.12, lw=0)
 ax.plot(x, g, color='#c2410c', lw=4); ax.plot(x, s, color='#0b4f6c', lw=3)
 k = [i for i, y in enumerate(yrs) if y % 20 == 0]; ax.set_xticks(k); ax.set_xticklabels([yrs[i] for i in k])
-f.savefig(out, format='webp', pil_kwargs={'quality': 86}); print(out.stat().st_size)
+f.savefig(out, format='jpg', pil_kwargs={'quality': 85, 'optimize': True, 'progressive': True}); print(out.stat().st_size)

@@ -19,14 +19,18 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
    Sonda "Neyi söyleyemiyoruz" bölümü: yöntem sınırları.
 4. **Grafikler.** 1–3 grafik; `type` line ya da bar, her seri `x` ile aynı uzunlukta, sayı ya da null.
    `link` yalnız site içi (`dataset.php?...`), `source_tr`/`source_en` kaynak ve hesap notu.
-5. **Kapak.** `img/<id>/kapak.webp`, 1600×900, en çok 1,5 MB, yazısız sade grafik
-   (örnek: `arac/kapak_cizgi.py`). `image` alanı: `gundem_veri/img/<id>/kapak.webp`.
+5. **Kapak.** `img/<id>/kapak.jpg` (JPEG, kalite 85), 1600×900, en çok 1,5 MB, yazısız sade grafik
+   (örnek: `arac/kapak_cizgi.py`). `image` alanı: `gundem_veri/img/<id>/kapak.jpg`.
+   JPEG olmalı: LinkedIn, WhatsApp ve Facebook paylaşım önizlemesi bu görseli kullanır.
+5b. **Paylaşım metni (isteğe bağlı).** `share_tr` ve `share_en` alanları: `{"short": "...", "hashtags": "#Okyanus #GOMD"}`.
+   `short`, X ve Bluesky için başlığın yerine geçen en çok 200 karakterlik vurucu cümle; en çarpıcı sayıyı içersin.
+   Yoksa başlık kullanılır. İmza otomatik eklenir (Elyase İskender & Claude Opus 5.5); `author` alanı yazma.
 6. **Haber listesi (`news`).** Çıkış noktası olan haber ve çalışmalar, en çok 12; her biri https adresli,
    `title_tr/en`, `sum_tr/en`, `source`, `date`.
 7. **Denetle.** `php arac/dogrula.php arac/gundem_lib.php latest.json` → `GECERLI` yazmalı.
    Sayıları kaynağa karşı bir kez daha kontrol et.
 8. **Gönder.** Aynı dosyayı `arsiv/<id>.json` olarak da kaydet; `latest.json`, `arsiv/<id>.json` ve
-   `img/<id>/kapak.webp` dosyalarını tek commit'te `main` dalına it.
+   `img/<id>/kapak.jpg` dosyalarını tek commit'te `main` dalına it.
 
 ## Kurallar
 
