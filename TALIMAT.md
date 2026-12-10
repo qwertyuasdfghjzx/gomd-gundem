@@ -25,12 +25,16 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
 5b. **Paylaşım metni (isteğe bağlı).** `share_tr` ve `share_en` alanları: `{"short": "...", "hashtags": "#Okyanus #GOMD"}`.
    `short`, X ve Bluesky için başlığın yerine geçen en çok 200 karakterlik vurucu cümle; en çarpıcı sayıyı içersin.
    Yoksa başlık kullanılır. İmza otomatik eklenir (Elyase İskender & Claude Opus 5.5); `author` alanı yazma.
+5c. **Sosyal medya kartı.** `card_tr` ve `card_en` alanları: `{"headline": "...", "stats": [["+0,81 °C", "açıklama"], ["+0,10 °C", "açıklama"]], "note": "kaynak ve dönem", "chart": "<grafik id>"}`.
+   Başlık tek cümlede en çarpıcı karşıtlığı ya da rakamı söylesin; iki sayı da yazıdaki hesaplardan gelsin.
+   `python3 arac/sosyal_kart.py latest.json img/<id>` → `og-tr.jpg`, `og-en.jpg` (bağlantı önizlemesi, 1200×627) ve
+   `post-tr.jpg`, `post-en.jpg` (görselli gönderi, 1080×1350). Dördüne de bak; taşan ya da üst üste binen yazı varsa düzelt.
 6. **Haber listesi (`news`).** Çıkış noktası olan haber ve çalışmalar, en çok 12; her biri https adresli,
    `title_tr/en`, `sum_tr/en`, `source`, `date`.
 7. **Denetle.** `php arac/dogrula.php arac/gundem_lib.php latest.json` → `GECERLI` yazmalı.
    Sayıları kaynağa karşı bir kez daha kontrol et.
 8. **Gönder.** Aynı dosyayı `arsiv/<id>.json` olarak da kaydet; `latest.json`, `arsiv/<id>.json` ve
-   `img/<id>/kapak.jpg` dosyalarını tek commit'te `main` dalına it.
+   `img/<id>/` klasöründeki kapak ve kart görsellerini tek commit'te `main` dalına it.
 
 ## Kurallar
 

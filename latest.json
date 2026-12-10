@@ -731,5 +731,43 @@
  ],
  "data_note_tr": "Grafikler NOAA ERSST v5 aylık verisinden (son ay Kasım 2026) GOMD tarafından 10 Aralık 2026’da hesaplandı. Kaynakça’daki çalışma, bu analizin çıkış noktasıdır.",
  "data_note_en": "Charts computed by GOMD on 10 December 2026 from NOAA ERSST v5 monthly data (latest month November 2026). The study in the references is the starting point of this analysis.",
- "image": "gundem_veri/img/2026-12-10-atlantik-isinma-deligi/kapak.webp"
+ "image": "gundem_veri/img/2026-12-10-atlantik-isinma-deligi/kapak.webp",
+ "card_tr": {
+  "headline": "19. yüzyıldan bu yana okyanus 0,81 °C ısındı. Grönland'ın güneyi ise neredeyse hiç.",
+  "stats": [
+   [
+    "+0,81 °C",
+    "küresel okyanus yüzeyi"
+   ],
+   [
+    "+0,10 °C",
+    "Grönland'ın güneyindeki Atlantik"
+   ]
+  ],
+  "note": "Yüzey sıcaklığı değişimi, 1870–1899 ortalamasından 2016–2025 ortalamasına · NOAA ERSST v5, GOMD hesabı",
+  "chart": "isinma_deligi"
+ },
+ "card_en": {
+  "headline": "Since the 19th century the ocean has warmed 0.81 °C. South of Greenland, almost nothing.",
+  "stats": [
+   [
+    "+0.81 °C",
+    "global ocean surface"
+   ],
+   [
+    "+0.10 °C",
+    "Atlantic south of Greenland"
+   ]
+  ],
+  "note": "Surface temperature change, 1870–1899 mean to 2016–2025 mean · NOAA ERSST v5, GOMD calculation",
+  "chart": "isinma_deligi"
+ },
+ "share_tr": {
+  "short": "Okyanus 19. yüzyıldan bu yana 0,81 °C ısındı; Grönland'ın güneyi yalnızca 0,10 °C. AMOC yavaşlarsa Avrupa donar mı? Ölçümler ne diyor:",
+  "hashtags": "#Okyanus #AMOC #İklim #GOMD"
+ },
+ "share_en": {
+  "short": "The ocean has warmed 0.81 °C since the 19th century; south of Greenland only 0.10 °C. Would a slower AMOC freeze Europe?",
+  "hashtags": "#Ocean #AMOC #Climate #GOMD"
+ }
 }
