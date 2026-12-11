@@ -6,10 +6,35 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
 
 ## Her sabah yapılacak iş (İstanbul saatiyle 09:00'dan önce bitmeli)
 
-1. **Haberi seç.** Son 48 saatte yayımlanmış, denizler ve okyanuslarla ilgili en önemli 1 gelişmeyi bul
-   (bilimsel çalışma, ölçüm rekoru, politika kararı, denizcilik ve ticaret, kıyı afeti).
-   `arsiv/` klasöründeki son 14 günün konularını tekrar etme. Haberin kaynağını açıp oku; yalnız oradaki
-   bilgiyi kullan.
+0. **Geniş tara.** `python3 arac/tara.py > tarama/<YYYY-AA-GG>.md` çalıştır ve dosyanın tamamını oku.
+   Araç `arac/tarama_kaynaklar.json`'daki listeyi kullanır:
+   - **Haber:** Google News RSS'te son 48 saat; İngilizce ~40, Türkçe ~25 sorgu, ayrıca Fransızca, İspanyolca ve Almanca.
+     Konular: iklim ve okyanus ısısı, buz, deniz seviyesi, ekosistem ve balıkçılık, derin deniz madenciliği ve açık deniz hukuku,
+     kirlilik, denizcilik, boğazlar ve navlun, kıyı afetleri, Türk denizleri.
+   - **Bilim ve sektör RSS akışları:** ScienceDaily, phys.org, gCaptain, Splash247.
+   - **Bluesky:** anahtar kelimelerle "en çok etkileşim" araması ve izlenen ~65 doğrulanmış hesabın son gönderileri.
+     Hesaplar şu gruplarda: kurum, bilim insanı, denizcilik ve ticaret, medya, aykırı.
+   - **X (Twitter):** gönderiler bu ortamdan doğrudan okunamıyor. Raporun sonundaki X listesini WebSearch ile tara:
+     `site:x.com <hesap>` ya da hesap adı ile konu. En az kurum, denizcilik ve aykırı gruplarına bak.
+   - Araç çıktısı **güncellik × etki** puanıyla sıralanır. Etki, haberi kaç ayrı kaynağın verdiğine, sosyal medya
+     etkileşimine ve resmî kaynak olup olmadığına bakar. Puan yalnız sıralama içindir; son kararı sen verirsin.
+     Araç bir kaynağa ulaşamazsa raporun sonunda yazar; bunu özet notuna ekle.
+   - Aracın kaçırabileceği konular için en az 3 serbest WebSearch daha yap. Biri Türkçe olsun, biri resmî kurumların
+     duyurularına baksın (NOAA, Copernicus, IMO, ISA, WMO, Çevre Bakanlığı).
+1. **Haberi seç.** Havuzdan son 48 saatin en önemli 1 gelişmesini seç (bilimsel çalışma, ölçüm rekoru, politika
+   kararı, denizcilik ve ticaret, kıyı afeti). Ölçütler bu sırayla uygulanır:
+   1. **Güncellik:** son 48 saat; son 24 saat daha iyi.
+   2. **Etki:** kaç kişiyi, hangi ölçekte etkiliyor; kaç ayrı kaynak ve ne kadar sosyal yankı var.
+   3. **Veriyle sınanabilirlik:** GOMD verisi ya da resmî açık veriyle sınanabiliyor mu?
+   4. **Tekrar yok:** son 14 günün konusunu ya da açısını tekrar etme (araçtaki ⚠ uyarısı yalnız ipucudur).
+   Haberin kaynağını açıp oku; yalnız oradaki bilgiyi kullan. Sosyal medya gönderisi kaynak değil, ipucudur:
+   iddiayı birincil kaynakta (kurum açıklaması, veri, belge) doğrula.
+   **Aykırı sesler havuzda yer alır:** ana akımdan farklı bir görüş şu koşulları sağlıyorsa ana akım haberle aynı
+   değerlendirilir. Sınanabilir bir iddia içermeli. Veriye ya da belgeye dayanmalı. Kişisel saldırı ve komplo
+   içermemeli. GOMD verisiyle sınanabilmeli. Böyle bir görüş seçilirse ana akım görüş de yazıda yer alır ve hangisini
+   verinin desteklediği açıkça yazılır.
+   Tarama dosyasının sonuna `## Seçim` başlığıyla kısa bir not ekle: seçilen konu ve neden seçildiği, ayrıca
+   değerlendirilip elenen ilk 5 aday ve elenme nedenleri (tekrar, veri yok, doğrulanamadı, düşük etki…).
 2. **Veriyle analiz et.** Konuyu GOMD verisiyle (https://gomd.pirireis.edu.tr/source_api.php?action=indicators,
    seriler için action=csv&indicator=...&entity=...) ya da resmî açık kaynaklarla (NOAA, Copernicus, Eurostat,
    OECD, UNCTAD, IMF PortWatch…) sına. Bütün sayıları kodla hesapla; tahmin ya da uydurma sayı yok.
@@ -33,8 +58,9 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
    `title_tr/en`, `sum_tr/en`, `source`, `date`.
 7. **Denetle.** `php arac/dogrula.php arac/gundem_lib.php latest.json` → `GECERLI` yazmalı.
    Sayıları kaynağa karşı bir kez daha kontrol et.
-8. **Gönder.** Aynı dosyayı `arsiv/<id>.json` olarak da kaydet; `latest.json`, `arsiv/<id>.json` ve
-   `img/<id>/` klasöründeki kapak ve kart görsellerini tek commit'te `main` dalına it.
+8. **Gönder.** Aynı dosyayı `arsiv/<id>.json` olarak da kaydet. Tek commit'te `main` dalına şunları it:
+   `latest.json`, `arsiv/<id>.json`, `img/<id>/` klasöründeki kapak ve kart görselleri ve `tarama/<tarih>.md`.
+   Yazı gönderilmeyen günlerde de tarama dosyasını, nedenini yazarak it.
 
 ## Kurallar
 
@@ -43,3 +69,6 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
 - Haber sitelerinden 15 kelimeden uzun alıntı yok; fotoğraf yok (yalnız kendi grafiklerimiz).
 - Hakem sürecindeki makalelerden, dergi adlarından, yazar adlarından söz etme.
 - Bir gün uygun konu ya da güvenilir veri bulunamazsa o gün yazı gönderme; yanlış yazı göndermekten iyidir.
+- Tarama listesine (`arac/tarama_kaynaklar.json`) hesap eklerken önce hesabın gerçekten var olduğunu doğrula:
+  Bluesky'de `app.bsky.actor.getProfile`, X'te sayfa başlığında `(@ad)` görünmeli. Uydurma ya da tahmini hesap adı yazma.
+  Yazılarda sosyal medya hesaplarından ve kişilerden ad vererek söz etme; kurumlar adıyla anılabilir.
