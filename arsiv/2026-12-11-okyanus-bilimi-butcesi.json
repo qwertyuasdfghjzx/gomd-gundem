@@ -6,14 +6,14 @@
  "tr": {
   "kicker": "Okyanus bilimi",
   "title": "Okyanus ekonominin %3–4’ü, bilime ayrılan pay %1’in altında",
-  "dek": "UNESCO’nun Küresel Okyanus Bilimi Raporu’nu ve BM verisini yeniden hesapladık: 41 ülkenin 169 değerinin medyanı %0,33. Türkiye yayında 20. sırada, işbirliğinde geride.",
-  "body": "UNESCO Hükümetlerarası Oşinografi Komisyonu’nun (IOC) **Küresel Okyanus Bilimi Raporu**’nun (GOSR) üçüncü baskısının tam metni bu ay yayımlandı. Yönetici özeti Haziran’da açıklanmıştı. 249 sayfalık rapor, ülkelerin okyanus bilimine ne kadar para, insan ve gemi ayırdığını 15 yıllık veriyle izliyor. Ana mesajı kısa: okyanus dünya ekonomisinin yaklaşık **%3–4**’ünü üretiyor, ama ulusal araştırma bütçelerinden okyanus bilimine ayrılan payın yıllık medyanı **%1**’in altında.\n\n## Bütçe: yüzde birin altında\n\nBu pay, BM Sürdürülebilir Kalkınma Amacı 14.a.1 göstergesi olarak da raporlanıyor. Göstergeyi BM SKA veri tabanından indirip yeniden hesapladık: 2013–2024 arasında **41 ülkeden 169 değer** var. Bütün değerlerin medyanı **%0,33**; değerlerin **%75**’i %1’in altında. Yıllık medyan 2013’te %0,37, 2024’te %0,85. Ancak veri veren ülke sayısı 2017’deki 26’dan 2024’te 4’e düştüğü için son yıllardaki artış eğilim olarak okunamaz.\n\n{{chart:pay}}\n\nEn yüksek değer Norveç’in: araştırma bütçesinin **%8,1**’i (2023). Norveç’in Ar-Ge harcaması GSYH’nin %1,85’i olduğundan, bu yaklaşık GSYH’nin **binde 1,5**’i eder. Aynı hesap Japonya için on binde 1,6, Almanya için on binde 0,9 veriyor.\n\nTürkiye’nin serisi tutarsız. Pay 2013–2017’de %0,04–0,08, 2018–2020’de %0,9–1,2, 2023’te %0,016 olarak bildirilmiş. Bu sıçramalar büyük olasılıkla harcamanın gerçekten değişmesinden değil, neyin okyanus bilimi sayıldığının yıldan yıla değişmesinden kaynaklanıyor. Rapor da ülkelerin yarısından fazlasında bu harcamanın bakanlıklara dağınık olduğunu ve iklim ya da çevre harcamasından ayrılamadığını yazıyor.\n\n## Gemiler, para ve fon açığı\n\nRapora göre araştırma gemilerinin **%85**’ini yalnızca **10 ülke** işletiyor ve gemilerin **%55**’i 24 metreden kısa. BM Okyanus On Yılı kapsamındaki 689 eylemin yalnızca **%28**’i tam fonlanmış; yarısı ihtiyacının yarısından azını bulabilmiş. Hayırsever vakıfların okyanus bilimine verdiği destek 2010–2014’teki **0,5 milyar dolardan** 2023–2024’te yaklaşık **1,2 milyar dolara** çıkmış. Rapor bunun hâlâ Japonya’nın yıllık okyanus bilimi bütçesinin %22’sine denk geldiğini not ediyor.\n\n## Yayınlar: Çin üç katına çıktı\n\nScopus’a dayalı bibliyometrik analizde 2010–2024 arasında dünyada **1,9 milyon** okyanus bilimi makalesi var. Çin’in yıllık üretimi bu dönemde üç katına çıktı ve 2015’ten beri ilk sırada. ABD, Birleşik Krallık ve Almanya yerinde sayıyor. Hindistan 11. sıradan 3. sıraya yükseldi.\n\nTürkiye **27.639 makaleyle 20. sırada**. Üretim 2010–2014’ten 2020–2024’e iki katından fazla arttı (6.264’ten 13.155’e).\n\n{{chart:yayin}}\n\nZayıf nokta uluslararası işbirliği ve etki. Türkiye’nin makalelerinin yalnızca **%31,3**’ü yabancı ortaklı; dünya ortalaması %48,1. Yunanistan, İtalya, İspanya ve Portekiz’de bu oran %51–61. En çok atıf alan %10’luk dilime giren makale payı Türkiye’de **%8,8**, dünyada %10.\n\n{{chart:isbirligi}}\n\nPersonel tarafında da benzer bir tablo var. Türkiye’nin bildirdiği okyanus bilimi personeli 2017’de 933, 2024’te 939; bunların içindeki araştırmacı sayısı ise **710’dan 550’ye** düştü.\n\n## Neyi söyleyemiyoruz\n\nSKA 14.a.1 değerleri ülkelerin anket yanıtlarına dayanıyor. Tanımlar ülkeden ülkeye ve yıldan yıla değişiyor; Türkiye örneği bunu gösteriyor. Ülke sayısı yıldan yıla değiştiği için yıllık medyanlar birbiriyle tam karşılaştırılamaz. Bibliyometrik sayılar Scopus’un dergi kapsamına ve raporun okyanus bilimi tanımına bağlı; bir makale birden çok ülkeye sayılıyor. Hesaplar Ar-Ge harcamasını GOMD’daki UNESCO İstatistik Enstitüsü serisinden alıyor."
+  "dek": "UNESCO’nun Küresel Okyanus Bilimi Raporu’nu ve BM verisini yeniden hesapladık: 40 ülkenin 157 değerinin medyanı %0,32. Türkiye yayında 20. sırada, işbirliğinde geride.",
+  "body": "UNESCO Hükümetlerarası Oşinografi Komisyonu’nun (IOC) **Küresel Okyanus Bilimi Raporu**’nun (GOSR) üçüncü baskısının tam metni bu ay yayımlandı. Yönetici özeti Haziran’da açıklanmıştı. 249 sayfalık rapor, ülkelerin okyanus bilimine ne kadar para, insan ve gemi ayırdığını 15 yıllık veriyle izliyor. Ana mesajı kısa: okyanus dünya ekonomisinin yaklaşık **%3–4**’ünü üretiyor, ama ulusal araştırma bütçelerinden okyanus bilimine ayrılan payın yıllık medyanı **%1**’in altında.\n\n## Bütçe: yüzde birin altında\n\nBu pay, BM Sürdürülebilir Kalkınma Amacı 14.a.1 göstergesi olarak da raporlanıyor. Göstergeyi BM SKA veri tabanından indirip yeniden hesapladık: 2013–2024 arasında **40 ülkeden 157 değer** var. Bütün değerlerin medyanı **%0,32**; değerlerin **%76**’sı %1’in altında. Yıllık medyan 2013’te %0,37, 2024’te %0,96. Ancak veri veren ülke sayısı 2017’deki 25’ten 2024’te 3’e düştüğü için son yıllardaki artış eğilim olarak okunamaz.\n\n{{chart:pay}}\n\nEn yüksek değer Norveç’in: araştırma bütçesinin **%8,1**’i (2023). Norveç’in Ar-Ge harcaması GSYH’nin %1,85’i olduğundan, bu yaklaşık GSYH’nin **binde 1,5**’i eder. Aynı hesap Japonya için on binde 1,6, Almanya için on binde 0,9 veriyor.\n\nTürkiye’nin serisi tutarsız. Pay 2013–2017’de %0,04–0,08, 2018–2020’de %0,9–1,2, 2023’te %0,016 olarak bildirilmiş. Bu sıçramalar büyük olasılıkla harcamanın gerçekten değişmesinden değil, neyin okyanus bilimi sayıldığının yıldan yıla değişmesinden kaynaklanıyor. Rapor da ülkelerin yarısından fazlasında bu harcamanın bakanlıklara dağınık olduğunu ve iklim ya da çevre harcamasından ayrılamadığını yazıyor.\n\n## Gemiler, para ve fon açığı\n\nRapora göre araştırma gemilerinin **%85**’ini yalnızca **10 ülke** işletiyor ve gemilerin **%55**’i 24 metreden kısa. BM Okyanus On Yılı kapsamındaki 689 eylemin yalnızca **%28**’i tam fonlanmış; yarısı ihtiyacının yarısından azını bulabilmiş. Hayırsever vakıfların okyanus bilimine verdiği destek 2010–2014’teki **0,5 milyar dolardan** 2023–2024’te yaklaşık **1,2 milyar dolara** çıkmış. Rapor bunun hâlâ Japonya’nın yıllık okyanus bilimi bütçesinin %22’sine denk geldiğini not ediyor.\n\n## Yayınlar: Çin üç katına çıktı\n\nScopus’a dayalı bibliyometrik analizde 2010–2024 arasında dünyada **1,9 milyon** okyanus bilimi makalesi var. Çin’in yıllık üretimi bu dönemde üç katına çıktı ve 2015’ten beri ilk sırada. ABD, Birleşik Krallık ve Almanya yerinde sayıyor. Hindistan 11. sıradan 3. sıraya yükseldi.\n\nTürkiye **27.639 makaleyle 20. sırada**. Üretim 2010–2014’ten 2020–2024’e iki katından fazla arttı (6.264’ten 13.155’e).\n\n{{chart:yayin}}\n\nZayıf nokta uluslararası işbirliği ve etki. Türkiye’nin makalelerinin yalnızca **%31,3**’ü yabancı ortaklı; dünya ortalaması %48,1. Yunanistan, İtalya, İspanya ve Portekiz’de bu oran %51–61. En çok atıf alan %10’luk dilime giren makale payı Türkiye’de **%8,8**, dünyada %10.\n\n{{chart:isbirligi}}\n\nPersonel tarafında da benzer bir tablo var. Türkiye’nin bildirdiği okyanus bilimi personeli 2017’de 933, 2024’te 939; bunların içindeki araştırmacı sayısı ise **710’dan 550’ye** düştü.\n\n## Neyi söyleyemiyoruz\n\nSKA 14.a.1 değerleri ülkelerin anket yanıtlarına dayanıyor. Tanımlar ülkeden ülkeye ve yıldan yıla değişiyor; Türkiye örneği bunu gösteriyor. Ülke sayısı yıldan yıla değiştiği için yıllık medyanlar birbiriyle tam karşılaştırılamaz. Bibliyometrik sayılar Scopus’un dergi kapsamına ve raporun okyanus bilimi tanımına bağlı; bir makale birden çok ülkeye sayılıyor. Hesaplar Ar-Ge harcamasını GOMD’daki UNESCO İstatistik Enstitüsü serisinden alıyor."
  },
  "en": {
   "kicker": "Ocean science",
   "title": "The ocean is 3–4% of the economy, but gets under 1% of research budgets",
-  "dek": "We recomputed UNESCO’s Global Ocean Science Report figures from UN data: the median of 169 values from 41 countries is 0.33%. Türkiye ranks 20th in papers but lags in collaboration.",
-  "body": "The full text of the third edition of the **Global Ocean Science Report** (GOSR) from UNESCO’s Intergovernmental Oceanographic Commission (IOC) came out this month, after the executive summary in June. The 249-page report tracks, over 15 years, how much money, people and ships countries devote to ocean science. Its headline is short: the ocean produces about **3–4%** of the world economy, but the annual median share of national research budgets going to ocean science stays below **1%**.\n\n## Budgets: below one per cent\n\nThe share is also reported as UN Sustainable Development Goal indicator 14.a.1. We downloaded it from the UN SDG database and recomputed it: there are **169 values from 41 countries** for 2013–2024. The median of all values is **0.33%**, and **75%** of the values are below 1%. The annual median was 0.37% in 2013 and 0.85% in 2024. But the number of reporting countries fell from 26 in 2017 to 4 in 2024, so the recent rise cannot be read as a trend.\n\n{{chart:pay}}\n\nNorway reports the highest value: **8.1%** of its research budget (2023). With research spending at 1.85% of GDP, that is about **0.15% of GDP**. The same calculation gives 0.016% of GDP for Japan and 0.009% for Germany.\n\nTürkiye’s series is inconsistent. The share was reported at 0.04–0.08% in 2013–2017, 0.9–1.2% in 2018–2020 and 0.016% in 2023. These jumps most likely reflect a changing definition of what counts as ocean science rather than real changes in spending. The report itself notes that in more than half of countries this spending is scattered across ministries and cannot be separated from climate or environmental spending.\n\n## Ships, money and the funding gap\n\nAccording to the report, just **10 countries** operate **85%** of research vessels, and **55%** of vessels are shorter than 24 metres. Only **28%** of the 689 UN Ocean Decade actions are fully funded; half have secured less than half of what they need. Philanthropic funding for ocean science rose from **US$0.5 billion** in 2010–2014 to about **US$1.2 billion** in 2023–2024, which the report notes is still equal to 22% of Japan’s annual ocean science budget.\n\n## Publications: China tripled\n\nThe Scopus-based bibliometric analysis counts **1.9 million** ocean science papers worldwide in 2010–2024. China’s annual output tripled over the period and has ranked first since 2015, while the USA, the UK and Germany stayed flat. India rose from 11th to 3rd place.\n\nTürkiye ranks **20th with 27,639 papers**. Its output more than doubled from 2010–2014 to 2020–2024 (from 6,264 to 13,155).\n\n{{chart:yayin}}\n\nThe weak point is international collaboration and impact. Only **31.3%** of Türkiye’s papers have a foreign co-author, against a world average of 48.1% and 51–61% in Greece, Italy, Spain and Portugal. The share of papers in the 10% most cited is **8.8%** in Türkiye and 10% worldwide.\n\n{{chart:isbirligi}}\n\nThe workforce data tell a similar story. Türkiye reported 933 ocean science staff in 2017 and 939 in 2024, but the number of researchers among them fell from **710 to 550**.\n\n## What we cannot say\n\nSDG 14.a.1 values come from country questionnaire responses. Definitions differ between countries and years, as the Türkiye case shows. Because the set of reporting countries changes every year, the annual medians are not fully comparable. The bibliometric counts depend on Scopus journal coverage and on the report’s definition of ocean science, and a paper is counted for each country of its authors. Research spending figures come from the UNESCO Institute for Statistics series in GOMD."
+  "dek": "We recomputed UNESCO’s Global Ocean Science Report figures from UN data: the median of 157 values from 40 countries is 0.32%. Türkiye ranks 20th in papers but lags in collaboration.",
+  "body": "The full text of the third edition of the **Global Ocean Science Report** (GOSR) from UNESCO’s Intergovernmental Oceanographic Commission (IOC) came out this month, after the executive summary in June. The 249-page report tracks, over 15 years, how much money, people and ships countries devote to ocean science. Its headline is short: the ocean produces about **3–4%** of the world economy, but the annual median share of national research budgets going to ocean science stays below **1%**.\n\n## Budgets: below one per cent\n\nThe share is also reported as UN Sustainable Development Goal indicator 14.a.1. We downloaded it from the UN SDG database and recomputed it: there are **157 values from 40 countries** for 2013–2024. The median of all values is **0.32%**, and **76%** of the values are below 1%. The annual median was 0.37% in 2013 and 0.96% in 2024. But the number of reporting countries fell from 25 in 2017 to 3 in 2024, so the recent rise cannot be read as a trend.\n\n{{chart:pay}}\n\nNorway reports the highest value: **8.1%** of its research budget (2023). With research spending at 1.85% of GDP, that is about **0.15% of GDP**. The same calculation gives 0.016% of GDP for Japan and 0.009% for Germany.\n\nTürkiye’s series is inconsistent. The share was reported at 0.04–0.08% in 2013–2017, 0.9–1.2% in 2018–2020 and 0.016% in 2023. These jumps most likely reflect a changing definition of what counts as ocean science rather than real changes in spending. The report itself notes that in more than half of countries this spending is scattered across ministries and cannot be separated from climate or environmental spending.\n\n## Ships, money and the funding gap\n\nAccording to the report, just **10 countries** operate **85%** of research vessels, and **55%** of vessels are shorter than 24 metres. Only **28%** of the 689 UN Ocean Decade actions are fully funded; half have secured less than half of what they need. Philanthropic funding for ocean science rose from **US$0.5 billion** in 2010–2014 to about **US$1.2 billion** in 2023–2024, which the report notes is still equal to 22% of Japan’s annual ocean science budget.\n\n## Publications: China tripled\n\nThe Scopus-based bibliometric analysis counts **1.9 million** ocean science papers worldwide in 2010–2024. China’s annual output tripled over the period and has ranked first since 2015, while the USA, the UK and Germany stayed flat. India rose from 11th to 3rd place.\n\nTürkiye ranks **20th with 27,639 papers**. Its output more than doubled from 2010–2014 to 2020–2024 (from 6,264 to 13,155).\n\n{{chart:yayin}}\n\nThe weak point is international collaboration and impact. Only **31.3%** of Türkiye’s papers have a foreign co-author, against a world average of 48.1% and 51–61% in Greece, Italy, Spain and Portugal. The share of papers in the 10% most cited is **8.8%** in Türkiye and 10% worldwide.\n\n{{chart:isbirligi}}\n\nThe workforce data tell a similar story. Türkiye reported 933 ocean science staff in 2017 and 939 in 2024, but the number of researchers among them fell from **710 to 550**.\n\n## What we cannot say\n\nSDG 14.a.1 values come from country questionnaire responses. Definitions differ between countries and years, as the Türkiye case shows. Because the set of reporting countries changes every year, the annual medians are not fully comparable. The bibliometric counts depend on Scopus journal coverage and on the report’s definition of ocean science, and a paper is counted for each country of its authors. Research spending figures come from the UNESCO Institute for Statistics series in GOMD."
  },
  "charts": [
   {
@@ -43,18 +43,18 @@
      "name_tr": "Raporlayan ülkelerin medyanı",
      "name_en": "Median of reporting countries",
      "data": [
-      0.373,
+      0.37,
       0.355,
-      0.453,
-      0.312,
-      0.323,
-      0.17,
-      0.17,
-      0.238,
-      0.559,
-      0.645,
-      0.765,
-      0.847
+      0.392,
+      0.306,
+      0.316,
+      0.066,
+      0.146,
+      0.282,
+      0.438,
+      0.545,
+      0.616,
+      0.957
      ],
      "color": "#0b4f6c"
     },
@@ -78,8 +78,8 @@
      "color": "#c2410c"
     }
    ],
-   "source_tr": "BM SKA veri tabanı, ER_RDE_OSEX serisi (kaynak IOC-UNESCO); 11 Aralık 2026’da indirildi. Raporlayan ülke sayısı: 2013’te 23, 2017’de 26, 2024’te 4. Medyan GOMD hesabı.",
-   "source_en": "UN SDG database, series ER_RDE_OSEX (source IOC-UNESCO); downloaded 11 December 2026. Reporting countries: 23 in 2013, 26 in 2017, 4 in 2024. Median computed by GOMD."
+   "source_tr": "BM SKA veri tabanı, ER_RDE_OSEX serisi (kaynak IOC-UNESCO); 11 Aralık 2026’da indirildi. Yalnız ülke değerleri; raporlayan ülke sayısı: 2013’te 22, 2017’de 25, 2024’te 3. Medyan GOMD hesabı.",
+   "source_en": "UN SDG database, series ER_RDE_OSEX (source IOC-UNESCO); downloaded 11 December 2026. Country values only; reporting countries: 22 in 2013, 25 in 2017, 3 in 2024. Median computed by GOMD."
   },
   {
    "id": "yayin",
@@ -209,15 +209,15 @@
    "kicker_en": "Method"
   }
  ],
- "data_note_tr": "SKA 14.a.1 serisi BM SKA veri tabanından 11 Aralık 2026’da indirildi (169 değer, 41 ülke, 2013–2024). Ar-Ge/GSYH oranları GOMD’daki UNESCO İstatistik Enstitüsü serisinden. Yayın ve personel sayıları raporun Tablo 4.1, 6.1 ve 6.2’sinden alındı. Rapor CC BY-SA 3.0 IGO lisanslıdır.",
- "data_note_en": "The SDG 14.a.1 series was downloaded from the UN SDG database on 11 December 2026 (169 values, 41 countries, 2013–2024). R&D-to-GDP ratios come from the UNESCO Institute for Statistics series in GOMD. Publication and staff figures come from Tables 4.1, 6.1 and 6.2 of the report, which is licensed CC BY-SA 3.0 IGO.",
+ "data_note_tr": "SKA 14.a.1 serisi BM SKA veri tabanından 11 Aralık 2026’da indirildi (157 ülke değeri, 40 ülke, 2013–2024; dünya toplamı hariç). Ar-Ge/GSYH oranları GOMD’daki UNESCO İstatistik Enstitüsü serisinden. Yayın ve personel sayıları raporun Tablo 4.1, 6.1 ve 6.2’sinden alındı. Rapor CC BY-SA 3.0 IGO lisanslıdır.",
+ "data_note_en": "The SDG 14.a.1 series was downloaded from the UN SDG database on 11 December 2026 (157 country values, 40 countries, 2013–2024; world aggregate excluded). R&D-to-GDP ratios come from the UNESCO Institute for Statistics series in GOMD. Publication and staff figures come from Tables 4.1, 6.1 and 6.2 of the report, which is licensed CC BY-SA 3.0 IGO.",
  "image": "gundem_veri/img/2026-12-11-okyanus-bilimi-butcesi/kapak.jpg",
  "card_tr": {
   "headline": "Okyanus ekonominin %3–4’ü; ulusal araştırma bütçelerinden aldığı pay ise çok daha az.",
   "stats": [
    [
-    "%0,33",
-    "okyanus biliminin Ar-Ge bütçesindeki medyan payı, 41 ülke"
+    "%0,32",
+    "okyanus biliminin Ar-Ge bütçesindeki medyan payı, 40 ülke"
    ],
    [
     "%31",
@@ -231,8 +231,8 @@
   "headline": "The ocean is 3–4% of the economy; its share of research budgets is far smaller.",
   "stats": [
    [
-    "0.33%",
-    "median share of research budgets, 41 countries"
+    "0.32%",
+    "median share of research budgets, 40 countries"
    ],
    [
     "31%",
@@ -243,11 +243,11 @@
   "chart": "isbirligi"
  },
  "share_tr": {
-  "short": "Okyanus dünya ekonomisinin %3–4’ü, ama 41 ülkede araştırma bütçesinden aldığı payın medyanı yalnızca %0,33. Türkiye yayında 20., uluslararası işbirliğinde dünya ortalamasının altında.",
+  "short": "Okyanus dünya ekonomisinin %3–4’ü, ama 40 ülkede araştırma bütçesinden aldığı payın medyanı yalnızca %0,32. Türkiye yayında 20., uluslararası işbirliğinde dünya ortalamasının altında.",
   "hashtags": "#Okyanus #Bilim #UNESCO #GOMD"
  },
  "share_en": {
-  "short": "The ocean is 3–4% of the world economy, yet the median share of research budgets it gets across 41 countries is just 0.33%.",
+  "short": "The ocean is 3–4% of the world economy, yet the median share of research budgets it gets across 40 countries is just 0.32%.",
   "hashtags": "#Ocean #Science #UNESCO #GOMD"
  }
 }
