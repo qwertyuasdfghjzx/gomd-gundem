@@ -27,6 +27,14 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
    2. **Etki:** kaç kişiyi, hangi ölçekte etkiliyor; kaç ayrı kaynak ve ne kadar sosyal yankı var.
    3. **Veriyle sınanabilirlik:** GOMD verisi ya da resmî açık veriyle sınanabiliyor mu?
    4. **Tekrar yok:** son 14 günün konusunu ya da açısını tekrar etme (araçtaki ⚠ uyarısı yalnız ipucudur).
+   5. **Çerçeve ve yöntem tekrarı yok:** konu farklı olsa da son 14 günün yazı çerçevesini ya da ana veri setini
+      tekrar etme. Seçmeden önce `arsiv/` klasöründeki son 14 günün yazılarına bak; her birinin çerçevesini
+      (ör. "haberdeki sayı ile veri çelişiyor", "rekor/sıralama", "açıklayıcı: bu karar ne getiriyor",
+      "uzun dönem eğilim", "ülke karşılaştırması") ve ana göstergesini (ör. IMF PortWatch geçişleri, ERSST,
+      OECD koruma alanı) not et. Son iki yazının çerçevesi aynıysa üçüncüsü başka bir çerçeve kullanır; aynı
+      ana gösterge 14 gün içinde ikinci kez ana grafik olamaz. Gündemin en büyük haberi bu kurala takılıyorsa
+      ya farklı bir çerçeve ve veriyle yaz ya da havuzdaki bir sonraki adaya geç. Kararı `## Seçim` notunda
+      "Çerçeve:" satırıyla açıkla.
    Haberin kaynağını açıp oku; yalnız oradaki bilgiyi kullan. Sosyal medya gönderisi kaynak değil, ipucudur:
    iddiayı birincil kaynakta (kurum açıklaması, veri, belge) doğrula.
    **Aykırı sesler havuzda yer alır:** ana akımdan farklı bir görüş şu koşulları sağlıyorsa ana akım haberle aynı
