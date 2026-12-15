@@ -1,24 +1,216 @@
 {
- "id": "2026-12-14-karadeniz-narenciye",
- "date": "2026-12-14",
+ "id": "2026-12-15-ab-akdeniz-balikcilik",
+ "date": "2026-12-15",
  "schema": 1,
  "sira": 1,
  "tr": {
-  "kicker": "Karadeniz",
-  "title": "Karadeniz’de vurulan gemiler, Türk narenciyesinin en yoğun aylarında",
-  "dek": "Samsun’dan Rusya’ya narenciye taşıyan iki gemi 12 Aralık’ta İHA saldırısına uğradı; bir haftada Türk şirketlerinin üçüncü gemisi. Ticaret verisi, Türk narenciyesinin %41’inin Rusya’ya gittiğini ve bu ihracatın %62’sinin Kasım–Ocak döneminde yapıldığını gösteriyor.",
-  "body": "Samsun’dan Rusya’ya narenciye taşıyan iki gemi, Mira ve Aurelia, 12 Aralık’ta Karadeniz’de insansız hava araçlarıyla vuruldu. Denizcilik basınına göre iki gemi toplam beş saldırıya uğradı, Mira’da üç denizci hafif yaralandı ve gemiler Samsun açığına döndü. İki gemiyi de aynı Türk şirketi işletiyor; bayrakları Kamerun. Bir hafta önce, 6 Aralık’ta, yine narenciye yüklü Lider İlyas Tuapse açığında üç İHA ile vurulmuştu; mürettebatını Mira kurtarmıştı. Saldırıları üstlenen olmadı.\n\nDışişleri Bakanı 12 Aralık’ta TBMM’deki bütçe görüşmesinde Karadeniz’de Rus ve Ukrayna limanları çevresinde **69 geminin** vurulduğunu, bunların yaklaşık onda birinin Türklere ait olduğunu söyledi. Haberlerde öne çıkan soru, saldırıların Türkiye’nin Rusya’ya meyve ihracatını tehdit edip etmediği. Bunu BM Comtrade’deki resmî ticaret verisiyle sınadık: Türkiye’nin narenciye (HS 0805: portakal, mandalina, limon, greyfurt) ihracatı ne kadar Rusya’ya bağlı ve bu ticaret yılın hangi aylarında yoğunlaşıyor?\n\n## Her beş kasadan ikisi Rusya’ya\n\nTürkiye 2025’te **1,49 milyon ton** narenciye ihraç etti; bunun **613.700 tonu (%41,1)** Rusya’ya gitti. Rusya’nın payı 2012’de %28,9 idi. 2012–2016 ortalaması %31,3 iken 2021–2025 ortalaması **%38,9**. Tonaj olarak zirve 2021’deki 779.800 ton.\n\n{{chart:yillik}}\n\nİkinci pazar Irak (%21,1), üçüncüsü Ukrayna (%9,6). Karadeniz’e kıyısı olan beş alıcı ülke, Rusya, Ukrayna, Romanya, Bulgaristan ve Gürcistan, birlikte ihracatın **%57,2**’sini alıyor. Bu ülkelere giden ürünün ne kadarının deniz yoluyla, ne kadarının karayoluyla taşındığını ise bu veri göstermiyor.\n\n{{chart:pazarlar}}\n\n## Saldırılar sezonun zirvesine denk geldi\n\nNarenciye ihracatı mevsimlik. 2025–26 sezonunda (Temmuz–Haziran) Rusya’ya **654.900 ton** gönderildi. Bunun **%93,9**’u Ekim–Mart arasında, **%61,8**’i yalnız Kasım, Aralık ve Ocak aylarında yola çıktı. Bir önceki sezonda Kasım–Ocak payı %54,4 idi. En yoğun ay Kasım 2025 oldu: **160.800 ton**, o ayki toplam narenciye ihracatının neredeyse yarısı (%49,2).\n\n{{chart:sezon}}\n\nBu takvim, son iki haftadaki saldırıların neden ihracatçıları kaygılandırdığını açıklıyor: Aralık, Rusya sevkiyatının en yoğun üç ayından biri. Aralık 2025’te Rusya’ya günde ortalama **4.600 ton** narenciye gönderildi. Sektör basınında sevkiyat beklediği yazılan yaklaşık 12 bin ton, bu hızla yaklaşık **2,6 günlük** ihracata karşılık geliyor. Yani bekleyen miktar sezon toplamının küçük bir parçası; asıl soru, saldırılar sürerse Ocak’a kadarki yoğun dönemde gemi kapasitesinin yetip yetmeyeceği.\n\n## 2026 şimdiye kadar güçlü\n\nVerinin en son ayı Ağustos 2026. Ocak–Ağustos 2026’da Rusya’ya narenciye ihracatı **282.900 ton** ile bir önceki yılın aynı dönemine göre **%17,1** fazla. Toplam narenciye ihracatı da aynı dönemde %28,3 arttı. Yani yılın ilk sekiz ayında Rusya pazarında bir daralma görülmüyor. Eylül’den sonraki aylar, yani yeni sezonun başı ve son saldırıların yaşandığı Aralık için resmî veri henüz yayımlanmadı.\n\nHaberlerde geçen bir başka rakam, yılın ilk 11 ayında Rusya’ya 245 milyon dolarlık mandalina ihraç edildiği. Bu rakamı sınayamadık: Comtrade’de 2026 verisi Ağustos’ta bitiyor ve bizim kullandığımız HS 0805 kodu bütün narenciyeyi kapsıyor.\n\n## Neyi söyleyemiyoruz\n\nComtrade verisi ihracatı alıcı ülkeye göre veriyor, taşıma şekline göre değil. Bu yüzden Rusya’ya giden narenciyenin ne kadarının Samsun–Novorossiysk hattındaki gemilerle taşındığını hesaplayamadık; karayolu ve Gürcistan üzerinden geçen sevkiyat da bu toplamın içinde. Vurulan gemilerin taşıdığı yükün miktarı açıklanmadı. Analizi ağırlık üzerinden yaptık, çünkü değer serisinde tutarsızlık var: 2025’te Irak’a giden narenciyenin bildirilen birim değeri kilogram başına 1,89 dolar, 2024’te 0,72 dolardı. 69 gemi rakamının hangi dönemi kapsadığı ve hangi gemilerin sayıldığı açıklanmadı; bunu bağımsız olarak doğrulayamadık. Saldırıların sorumlusu hakkında bir değerlendirme yapmıyoruz."
+  "kicker": "Balıkçılık",
+  "title": "AB Akdeniz’de av gününü tartışıyor: masadaki av, toplamın %1,2’si",
+  "dek": "Bakanlar, Batı Akdeniz trollerinin av gününü %32 azaltma önerisinde ilk gün anlaşamadı. FAO ve Eurostat verisi, tartışılan altı türün iki denizdeki toplam avın %1,2’si olduğunu gösteriyor. Karadeniz’de ise asıl büyük pay Türkiye’nin.",
+  "body": "AB balıkçılık bakanları, 2027’de Akdeniz ve Karadeniz’de ne kadar balık tutulacağını Brüksel’de görüşüyor. Toplantının ilk günü olan 14 Aralık’ta anlaşma çıkmadı, görüşmeler bugüne kaldı. Tartışmanın merkezinde Batı Akdeniz’in trol tekneleri var. İspanyol basınına göre Komisyon’un önerisi, tekne başına av gününü ortalama **143’ten 97’ye**, yani %32 indiriyor. Ek koruma önlemi alan filolar için sayı 131’e kadar çıkabiliyor. İspanya ve İtalya bugünkü sayıyı korumak istiyor.\n\nKomisyon’un gerekçesi stokların durumu: Batı Akdeniz’de tam değerlendirilen **14 stoktan 13’ü** sürdürülebilir düzeyin üzerinde avlanıyor. Biz başka bir soru sorduk: Bu karar, iki denizdeki avın ne kadarını kapsıyor?\n\n## Tartışılan av, toplamın %1,2’si\n\nFAO verisine göre 2024’te Akdeniz ve Karadeniz’de **1,03 milyon ton** deniz ürünü avlandı. AB ülkelerinin payı **%30,4**, Türkiye’nin payı **%31,4**. Kalan %38,2’yi Cezayir, Tunus, Gürcistan, Mısır ve diğer ülkeler tuttu. AB’nin payı 2000’de %40,0 idi. AB avı bu sürede 606.600 tondan 311.700 tona indi.\n\n{{chart:paylar}}\n\nİspanya, Fransa ve İtalya’nın Batı Akdeniz’deki bütün avı 2024’te 106.100 ton, yani toplamın %10,3’ü. Av günü sınırının korumayı hedeflediği altı türde ise bu üç ülke **12.700 ton** tuttu. Bu, iki denizdeki toplam avın **%1,2**’si.\n\nKüçük pay, kararın önemsiz olduğu anlamına gelmiyor. Bu türler dip trolünün geçim kaynağı ve stokların çoğu aşırı avlanıyor. Ama Brüksel’den çıkacak sayı, Akdeniz’deki avın tamamını yönetmiyor.\n\n## Altı türden dördünde av azaldı\n\nBatı Akdeniz’in çok yıllık yönetim planı 2019’da kabul edildi. Eurostat verisinde 2017–2019 ile 2023–2025 ortalamalarını karşılaştırdık. Berlam avı **%29,4**, barbun %25,0, Norveç ıstakozu %36,3, mavi-kırmızı karides %41,7 azaldı. Dev kırmızı karides neredeyse aynı kaldı (+%1,8). Derin su pembe karidesi ise **%66,8** arttı.\n\n{{chart:turler}}\n\nAltı türün toplam avı bu yüzden yalnız %10,4 düştü. Pembe karidesi çıkarınca düşüş **%28,8**. Azalmanın ne kadarının av günü sınırından, ne kadarının balığın azalmasından geldiğini av verisi tek başına göstermiyor. Komisyon’un değerlendirmesine göre toparlanma hâlâ yetersiz.\n\n## Karadeniz’de tablo tersine dönüyor\n\nAynı karar paketi, Bulgaristan ve Romanya’nın Karadeniz’deki kalkan ve çaça kotalarını da belirliyor. Burada AB küçük ortak: 2025’te iki ülke toplam 9.100 ton, Türkiye ise yalnız Karadeniz’de **296.500 ton** balık tuttu.\n\nKalkanda ise bölge ülkeleri ortak bir sınır kullanıyor. Akdeniz Genel Balıkçılık Komisyonu (GFCM) planındaki toplam av sınırı 890 ton. Komisyon’un Kasım tarihli çalışma belgesi AB’ye 2027 için **168,5 ton** (%18,9) ayırıyor. Türkiye’nin 2024’te açıklanan ve 2028’e kadar geçerli kotası **529 ton** (%59,4).\n\n{{chart:kalkan}}\n\nTürkiye’nin Karadeniz’deki kalkan avı 2018’de 129 tondu, 2025’te **509 tona** çıktı. Bu, 529 tonun %96’sı. Kota Haziran–Nisan sezonuna, istatistik takvim yılına ait olduğundan bu oran bir doluluk ölçüsü değil, yalnız büyüklük karşılaştırması. GFCM’ye göre stok güçlü biçimde toparlandı: 2013’ten bu yana balıkçılık ölümü %86 azaldı, biyokütle %310 arttı.\n\n## Bundan sonra ne izlenmeli?\n\nİlk gösterge, bakanların 97 ile 143 gün arasında nerede uzlaşacağı. İkincisi, ek günlerin hangi koruma önlemlerine bağlanacağı. Türkiye’yi doğrudan ilgilendiren kısım ise Brüksel’de değil, GFCM’de belirleniyor: ortak kalkan sınırı, Türkiye’nin de üyesi olduğu bu kurulda kararlaştırılıyor.\n\n## Neyi söyleyemiyoruz\n\nBu yazı hazırlandığında toplantının sonucu açıklanmamıştı; rakamlar öneridir. Av miktarı stokun durumunu göstermez: av, balık azaldığı için de, kota ya da filo küçüldüğü için de düşebilir. Veriler ülke bildirimlerine dayanıyor; kayıt dışı av bu sayılarda yok. Eurostat’ın “Batı Akdeniz” alanı, planın kapsadığı alanla birebir aynı değil, bu yüzden %1,2 yaklaşık bir orandır. Tekne başına 143 ve 97 gün rakamlarını resmî tablolardan yeniden hesaplayamadık: 2026 ve 2027 tablolarındaki ülke toplamları farklı yöntemle hazırlanmış, doğrudan karşılaştırılamıyor. İtalya’nın bazı karides türlerindeki verisi 2015’te başlıyor; bu nedenle karşılaştırmayı 2017’den başlattık."
  },
  "en": {
-  "kicker": "Black Sea",
-  "title": "Black Sea ship strikes land in the busiest months for Turkish citrus",
-  "dek": "Two ships carrying citrus from Samsun to Russia were hit by drones on 12 December, the third Turkish-company vessel struck in a week. Trade data show 41% of Türkiye’s citrus exports go to Russia, and 62% of that trade moves between November and January.",
-  "body": "Two ships carrying citrus from Samsun to Russia, Mira and Aurelia, were hit by drones in the Black Sea on 12 December. According to maritime press reports, the two ships were struck five times in total, three crew members on Mira were lightly injured, and both ships returned to anchor off Samsun. The same Turkish company operates both ships, which fly the flag of Cameroon. A week earlier, on 6 December, the citrus-laden Lider Ilyas was hit by three drones off Tuapse; Mira rescued its crew. No one has claimed the attacks.\n\nSpeaking in the Turkish parliament’s budget debate on 12 December, the foreign minister said **69 ships** had been hit near Russian and Ukrainian ports in the Black Sea, and that about one in ten belonged to Turkish owners. The question in the news is whether the attacks threaten Türkiye’s fruit exports to Russia. We tested this with official trade data from UN Comtrade: how dependent are Türkiye’s citrus exports (HS 0805: oranges, mandarins, lemons, grapefruit) on Russia, and in which months does this trade peak?\n\n## Two in every five crates go to Russia\n\nTürkiye exported **1.49 million tonnes** of citrus in 2025. Of that, **613,700 tonnes (41.1%)** went to Russia. Russia’s share was 28.9% in 2012. It averaged 31.3% in 2012–2016 and **38.9%** in 2021–2025. In tonnes, the peak was 779,800 in 2021.\n\n{{chart:yillik}}\n\nIraq is the second market (21.1%) and Ukraine the third (9.6%). The five Black Sea coastal buyers, Russia, Ukraine, Romania, Bulgaria and Georgia, take **57.2%** of exports between them. The data do not show how much of this travels by sea and how much by road.\n\n{{chart:pazarlar}}\n\n## The strikes came at the peak of the season\n\nCitrus exports are seasonal. In the 2025–26 season (July–June), **654,900 tonnes** went to Russia. Of that, **93.9%** shipped between October and March, and **61.8%** in November, December and January alone. In the previous season the November–January share was 54.4%. The busiest month was November 2025: **160,800 tonnes**, almost half (49.2%) of all citrus exports that month.\n\n{{chart:sezon}}\n\nThis calendar explains why the strikes of the past two weeks worry exporters: December is one of the three busiest months for shipments to Russia. In December 2025, an average of **4,600 tonnes** of citrus a day went to Russia. The roughly 12,000 tonnes that trade press reports say are waiting for shipment equal about **2.6 days** of exports at that rate. So the backlog is a small part of the season; the bigger question is whether ship capacity will hold through the busy period to January if the attacks continue.\n\n## 2026 so far has been strong\n\nThe latest month in the data is August 2026. In January–August 2026, citrus exports to Russia reached **282,900 tonnes**, **17.1%** more than in the same period a year earlier. Total citrus exports rose 28.3% over the same months. So there is no sign of a contraction in the Russian market in the first eight months of the year. Official data for the months after August, covering the start of the new season and the December strikes, have not yet been published.\n\nAnother figure in the news is that $245 million of mandarins were exported to Russia in the first 11 months of the year. We could not test it: Comtrade’s 2026 data end in August, and the HS 0805 code we use covers all citrus.\n\n## What we cannot say\n\nComtrade reports exports by destination, not by mode of transport. So we could not calculate how much of the citrus bound for Russia moves on ships on the Samsun–Novorossiysk route; shipments by road and via Georgia are included in the total. The quantity of cargo on the ships that were hit has not been disclosed. We worked with weight rather than value because the value series has an inconsistency: the reported unit value of citrus exported to Iraq was $1.89 per kilogram in 2025, against $0.72 in 2024. It has not been stated which period the figure of 69 ships covers or which ships were counted, and we could not verify it independently. We make no assessment of who is responsible for the attacks."
+  "kicker": "Fisheries",
+  "title": "EU ministers argue over Mediterranean fishing days that cover 1.2% of the catch",
+  "dek": "Ministers failed to agree on day one on a proposal to cut western Mediterranean trawl days by 32%. FAO and Eurostat data show the six species at stake make up 1.2% of the catch in the two seas. In the Black Sea, the largest share is Türkiye’s.",
+  "body": "EU fisheries ministers are meeting in Brussels to decide how much fishing will be allowed in the Mediterranean and Black Sea in 2027. The first day, 14 December, ended without a deal, and talks were extended to today. The dispute centres on trawlers in the western Mediterranean. According to Spanish press reports, the Commission’s proposal would cut average fishing days per vessel **from 143 to 97**, or 32%. Fleets that adopt extra conservation measures could get up to 131. Spain and Italy want to keep the current number.\n\nThe Commission’s reason is the state of the stocks: in the western Mediterranean, **13 of the 14** fully assessed stocks are fished above sustainable levels. We asked a different question: how much of the catch in the two seas does this decision cover?\n\n## The disputed catch is 1.2% of the total\n\nFAO data show that **1.03 million tonnes** of seafood were caught in the Mediterranean and Black Sea in 2024. EU countries took **30.4%** and Türkiye **31.4%**. Algeria, Tunisia, Georgia, Egypt and others took the remaining 38.2%. The EU share was 40.0% in 2000. Over that period the EU catch fell from 606,600 to 311,700 tonnes.\n\n{{chart:paylar}}\n\nThe entire western Mediterranean catch of Spain, France and Italy was 106,100 tonnes in 2024, or 10.3% of the total. For the six species that the limits on fishing days aim to protect, the three countries caught **12,700 tonnes**. That is **1.2%** of the total catch in the two seas.\n\nA small share does not make the decision unimportant. Bottom trawlers make their living from these species, and most of the stocks are overfished. But the number that comes out of Brussels will not govern the whole Mediterranean catch.\n\n## Catches fell for four of the six species\n\nThe western Mediterranean multiannual management plan was adopted in 2019. Using Eurostat data, we compared the 2017–2019 and 2023–2025 averages. Catches fell **29.4%** for hake, 25.0% for red mullet, 36.3% for Norway lobster and 41.7% for blue and red shrimp. Giant red shrimp was almost unchanged (+1.8%). Deep-water rose shrimp rose **66.8%**.\n\n{{chart:turler}}\n\nAs a result, the combined catch of the six species fell by only 10.4%. Without rose shrimp, the fall is **28.8%**. Catch data alone cannot show how much of the decline comes from limits on fishing days and how much from there being fewer fish. The Commission’s assessment is that recovery remains insufficient.\n\n## In the Black Sea the picture is reversed\n\nThe same package also sets Black Sea turbot and sprat quotas for Bulgaria and Romania. Here the EU is the small partner: in 2025 the two countries caught 9,100 tonnes in total, while Türkiye caught **296,500 tonnes** in the Black Sea alone.\n\nFor turbot, the countries of the region work under a shared limit. The total allowable catch under the plan of the General Fisheries Commission for the Mediterranean (GFCM) is 890 tonnes. A Commission working document from November gives the EU **168.5 tonnes** (18.9%) for 2027. Türkiye’s quota, announced in 2024 and valid until 2028, is **529 tonnes** (59.4%).\n\n{{chart:kalkan}}\n\nTürkiye’s Black Sea turbot catch was 129 tonnes in 2018 and reached **509 tonnes** in 2025. That equals 96% of 529 tonnes. The quota covers a June–April season and the statistics a calendar year, so this is a comparison of size, not a measure of quota use. According to the GFCM, the stock has recovered strongly: since 2013, fishing mortality has fallen 86% and biomass has risen 310%.\n\n## What to watch next\n\nThe first thing to watch is where ministers settle between 97 and 143 days. The second is which conservation measures the extra days will depend on. The part that directly concerns Türkiye is decided at the GFCM, not in Brussels: the shared turbot limit is set there, and Türkiye is a member.\n\n## What we cannot say\n\nThe outcome of the meeting had not been announced when this article was prepared; the figures are proposals. Catch does not show the state of a stock: it can fall because there are fewer fish, or because quotas or fleets have shrunk. The data rest on national reports and do not include unreported catch. Eurostat’s “western Mediterranean” area does not match the area of the plan exactly, so 1.2% is an approximate share. We could not recalculate the figures of 143 and 97 days per vessel from the official tables: the country totals in the 2026 and 2027 tables were prepared in different ways and cannot be compared directly. Italy’s data for some shrimp species start in 2015, which is why our comparison starts in 2017."
  },
  "charts": [
   {
-   "id": "yillik",
+   "id": "paylar",
+   "type": "line",
+   "x": [
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "unit": "bin ton",
+   "title_tr": "Akdeniz ve Karadeniz’de deniz avı: AB, Türkiye ve diğer ülkeler, 2000–2024",
+   "title_en": "Marine catch in the Mediterranean and Black Sea: EU, Türkiye and others, 2000–2024",
+   "y_tr": "bin ton (canlı ağırlık)",
+   "y_en": "thousand tonnes (live weight)",
+   "series": [
+    {
+     "name_tr": "AB ülkeleri",
+     "name_en": "EU countries",
+     "data": [
+      606.6,
+      594.5,
+      548.3,
+      538.0,
+      526.4,
+      552.8,
+      602.2,
+      575.8,
+      494.1,
+      510.5,
+      480.5,
+      475.6,
+      423.4,
+      425.6,
+      430.3,
+      439.9,
+      455.0,
+      461.0,
+      473.4,
+      441.5,
+      373.5,
+      354.9,
+      348.5,
+      316.6,
+      311.7
+     ],
+     "color": "#0b4f6c"
+    },
+    {
+     "name_tr": "Türkiye",
+     "name_en": "Türkiye",
+     "data": [
+      460.5,
+      484.4,
+      522.7,
+      463.1,
+      504.9,
+      380.4,
+      489.0,
+      589.1,
+      453.1,
+      424.7,
+      445.7,
+      477.7,
+      396.3,
+      339.1,
+      266.1,
+      397.7,
+      301.5,
+      322.2,
+      284.0,
+      431.6,
+      331.3,
+      295.0,
+      301.7,
+      420.5,
+      322.4
+     ],
+     "color": "#c2410c"
+    },
+    {
+     "name_tr": "Diğer ülkeler",
+     "name_en": "Other countries",
+     "data": [
+      451.0,
+      504.5,
+      501.9,
+      479.4,
+      478.7,
+      509.8,
+      529.6,
+      524.1,
+      539.6,
+      540.1,
+      501.9,
+      485.9,
+      467.8,
+      487.9,
+      436.2,
+      492.3,
+      498.8,
+      572.5,
+      543.3,
+      526.7,
+      461.8,
+      448.8,
+      443.0,
+      436.1,
+      392.0
+     ],
+     "color": "#9aa6b0"
+    }
+   ],
+   "link": "dataset.php?dataset=open&indicator=fao_capture_med_blacksea&entity=TUR",
+   "source_tr": "FAO, küresel su ürünleri üretimi, alan 37 (gösterge: fao_capture_med_blacksea). AB toplamı, bugünkü üyelerin bütün yıllar için toplamıdır; toplamlar GOMD hesabı.",
+   "source_en": "FAO global production, area 37 (indicator: fao_capture_med_blacksea). The EU total sums today’s member states in all years; totals are GOMD calculations."
+  },
+  {
+   "id": "turler",
    "type": "bar",
+   "x": [
+    "Berlam (hake)",
+    "Barbun",
+    "Norveç ıstakozu",
+    "Mavi-kırmızı karides",
+    "Dev kırmızı karides",
+    "Derin su pembe karidesi"
+   ],
+   "x_en": [
+    "European hake",
+    "Red mullet",
+    "Norway lobster",
+    "Blue and red shrimp",
+    "Giant red shrimp",
+    "Deep-water rose shrimp"
+   ],
+   "unit": "ton",
+   "title_tr": "Batı Akdeniz’de altı türün avı: İspanya, Fransa ve İtalya toplamı",
+   "title_en": "Western Mediterranean catch of six species: Spain, France and Italy combined",
+   "y_tr": "ton, üç yıllık ortalama",
+   "y_en": "tonnes, three-year average",
+   "series": [
+    {
+     "name_tr": "2017–2019",
+     "name_en": "2017–2019",
+     "data": [
+      5173,
+      3288,
+      749,
+      1782,
+      657,
+      2781
+     ],
+     "color": "#9aa6b0"
+    },
+    {
+     "name_tr": "2023–2025",
+     "name_en": "2023–2025",
+     "data": [
+      3650,
+      2465,
+      477,
+      1038,
+      668,
+      4637
+     ],
+     "color": "#0b4f6c"
+    }
+   ],
+   "source_tr": "Eurostat, fish_ca_atl37, alt alan 37.1 (Batı); 15 Aralık 2026’da indirildi. Üç yıllık ortalamalar GOMD hesabı.",
+   "source_en": "Eurostat, fish_ca_atl37, subarea 37.1 (Western); downloaded 15 December 2026. Three-year averages are GOMD calculations."
+  },
+  {
+   "id": "kalkan",
+   "type": "line",
    "x": [
     "2012",
     "2013",
@@ -35,315 +227,188 @@
     "2024",
     "2025"
    ],
-   "unit": "bin ton",
-   "title_tr": "Türkiye’nin narenciye ihracatı: Rusya ve diğer ülkeler, 2012–2025",
-   "title_en": "Türkiye’s citrus exports: Russia and all other markets, 2012–2025",
-   "y_tr": "bin ton (net ağırlık)",
-   "y_en": "thousand tonnes (net weight)",
+   "unit": "ton",
+   "title_tr": "Karadeniz’de kalkan avı: Türkiye ile Bulgaristan ve Romanya, 2012–2025",
+   "title_en": "Black Sea turbot catch: Türkiye, and Bulgaria plus Romania, 2012–2025",
+   "y_tr": "ton (canlı ağırlık)",
+   "y_en": "tonnes (live weight)",
    "series": [
     {
-     "name_tr": "Rusya",
-     "name_en": "Russia",
+     "name_tr": "Türkiye",
+     "name_en": "Türkiye",
      "data": [
-      366.4,
-      429.5,
-      518.6,
-      523.5,
-      487.0,
-      603.8,
-      588.4,
-      556.7,
-      747.0,
-      779.8,
-      726.9,
-      763.3,
-      599.6,
-      613.7
+      172.2,
+      193.6,
+      180.2,
+      224.1,
+      199.7,
+      152.1,
+      128.5,
+      255,
+      389,
+      461,
+      463,
+      466,
+      477.8,
+      509.3
      ],
      "color": "#c2410c"
     },
     {
-     "name_tr": "Diğer ülkeler",
-     "name_en": "All other markets",
+     "name_tr": "Bulgaristan + Romanya",
+     "name_en": "Bulgaria + Romania",
      "data": [
-      899.7,
-      930.5,
-      1042.0,
-      996.1,
-      1221.0,
-      1089.8,
-      1423.0,
-      1047.6,
-      1064.4,
-      1177.0,
-      1198.6,
-      1186.6,
-      1027.4,
-      879.2
+      79.4,
+      82.8,
+      83.1,
+      74.2,
+      72.6,
+      85.0,
+      113.1,
+      108.5,
+      132.1,
+      145.0,
+      130.0,
+      154.3,
+      160.4,
+      179.8
      ],
      "color": "#0b4f6c"
     }
    ],
-   "source_tr": "BM Comtrade, Türkiye’nin bildirdiği ihracat, GTİP/HS 0805 (portakal, mandalina, limon, greyfurt vb.), net ağırlık; 14 Aralık 2026’da indirildi. ‘Diğer ülkeler’ = toplam eksi Rusya, GOMD hesabı.",
-   "source_en": "UN Comtrade, exports reported by Türkiye, HS 0805 (oranges, mandarins, lemons, grapefruit etc.), net weight; downloaded 14 December 2026. ‘All other markets’ = total minus Russia, GOMD calculation."
-  },
-  {
-   "id": "sezon",
-   "type": "bar",
-   "x": [
-    "Tem",
-    "Ağu",
-    "Eyl",
-    "Eki",
-    "Kas",
-    "Ara",
-    "Oca",
-    "Şub",
-    "Mar",
-    "Nis",
-    "May",
-    "Haz"
-   ],
-   "unit": "bin ton",
-   "title_tr": "Rusya’ya aylık narenciye ihracatı: 2024–25 ve 2025–26 sezonları (Temmuz–Haziran)",
-   "title_en": "Monthly citrus exports to Russia: 2024–25 and 2025–26 seasons (July–June)",
-   "y_tr": "bin ton (net ağırlık)",
-   "y_en": "thousand tonnes (net weight)",
-   "x_en": [
-    "Jul",
-    "Aug",
-    "Sep",
-    "Oct",
-    "Nov",
-    "Dec",
-    "Jan",
-    "Feb",
-    "Mar",
-    "Apr",
-    "May",
-    "Jun"
-   ],
-   "series": [
-    {
-     "name_tr": "2025–26",
-     "name_en": "2025–26",
-     "data": [
-      0.0,
-      0.0,
-      0.0,
-      68.9,
-      160.8,
-      142.5,
-      101.5,
-      86.3,
-      54.9,
-      28.9,
-      9.0,
-      2.1
-     ],
-     "color": "#c2410c"
-    },
-    {
-     "name_tr": "2024–25",
-     "name_en": "2024–25",
-     "data": [
-      0.0,
-      0.0,
-      4.7,
-      71.2,
-      124.5,
-      99.9,
-      70.7,
-      80.5,
-      65.3,
-      21.3,
-      3.8,
-      0.0
-     ],
-     "color": "#9aa6b0"
-    }
-   ],
-   "source_tr": "BM Comtrade, Türkiye’nin bildirdiği aylık ihracat, HS 0805, alıcı ülke Rusya; 14 Aralık 2026’da indirildi. En son yayımlanan ay Ağustos 2026.",
-   "source_en": "UN Comtrade, monthly exports reported by Türkiye, HS 0805, partner Russia; downloaded 14 December 2026. Latest published month: August 2026."
-  },
-  {
-   "id": "pazarlar",
-   "type": "bar",
-   "x": [
-    "Rusya",
-    "Irak",
-    "Ukrayna",
-    "Polonya",
-    "Romanya",
-    "Sırbistan",
-    "Bulgaristan",
-    "Azerbaycan"
-   ],
-   "x_en": [
-    "Russia",
-    "Iraq",
-    "Ukraine",
-    "Poland",
-    "Romania",
-    "Serbia",
-    "Bulgaria",
-    "Azerbaijan"
-   ],
-   "unit": "%",
-   "title_tr": "Narenciye ihracatının alıcı ülkelere dağılımı, 2025 (ilk 8 ülke)",
-   "title_en": "Citrus exports by destination, 2025 (top 8 markets)",
-   "y_tr": "toplam ihracattaki pay, % (net ağırlık)",
-   "y_en": "share of total exports, % (net weight)",
-   "series": [
-    {
-     "name_tr": "Pay",
-     "name_en": "Share",
-     "data": [
-      41.1,
-      21.1,
-      9.6,
-      3.5,
-      3.4,
-      3.0,
-      1.9,
-      1.3
-     ],
-     "color": "#0b4f6c"
-    }
-   ],
-   "source_tr": "BM Comtrade, Türkiye’nin bildirdiği 2025 yıllık ihracatı, HS 0805, net ağırlık; paylar GOMD hesabı. Karadeniz’e kıyısı olan beş alıcı (Rusya, Ukrayna, Romanya, Bulgaristan, Gürcistan) toplamı %57,2.",
-   "source_en": "UN Comtrade, Türkiye’s reported exports for 2025, HS 0805, net weight; shares are GOMD calculations. The five Black Sea coastal buyers (Russia, Ukraine, Romania, Bulgaria, Georgia) together take 57.2%."
+   "source_tr": "Eurostat, fish_ca_atl37, tür TUR, bölge 37.4.2 (Karadeniz, Marmara hariç); 15 Aralık 2026’da indirildi.",
+   "source_en": "Eurostat, fish_ca_atl37, species TUR, division 37.4.2 (Black Sea, excluding the Sea of Marmara); downloaded 15 December 2026."
   }
  ],
  "news": [
   {
-   "date": "2026-12-12",
-   "source": "Haber Denizde",
-   "url": "https://www.haberdenizde.com/denizde-gundem/mira-ve-aurelia-vuruldu/",
-   "title_tr": "Mira ve Aurelia vuruldu",
-   "title_en": "Mira and Aurelia struck",
-   "sum_tr": "Kalyoncu Denizcilik’in iki gemisi Karadeniz’de İHA saldırısına uğradı; gemiler kendi imkânlarıyla Türkiye kıyısına ulaştı.",
-   "sum_en": "Two Kalyoncu Shipping vessels were hit by drones in the Black Sea and reached the Turkish coast under their own power.",
-   "kicker_tr": "Saldırı",
-   "kicker_en": "Attack"
-  },
-  {
-   "date": "2026-12-13",
-   "source": "Deniz Haber",
-   "url": "https://www.denizhaber.net/karadenizde-iki-turk-gemisi-yine-dron-saldirisina-ugradi-haber-127368.htm",
-   "title_tr": "Karadeniz’de iki Türk gemisi yine dron saldırısına uğradı",
-   "title_en": "Two Turkish-operated ships hit by drones again in the Black Sea",
-   "sum_tr": "Samsun’dan Rusya’ya narenciye taşıyan Mira’da üç mürettebat hafif yaralandı; gemiler Samsun açığına demirledi.",
-   "sum_en": "Three crew on Mira, carrying citrus from Samsun to Russia, were lightly injured; both ships anchored off Samsun.",
-   "kicker_tr": "Saldırı",
-   "kicker_en": "Attack"
-  },
-  {
-   "date": "2026-12-13",
-   "source": "DenizHaber",
-   "url": "https://denizhaber.com/fidana-gore-karadenizde-vurulan-69-geminin-yaklasik-onda-biri-turk-sahipli/128320",
-   "title_tr": "Karadeniz’de vurulan 69 geminin yaklaşık onda biri Türk sahipli",
-   "title_en": "About one in ten of 69 ships hit in the Black Sea are Turkish-owned",
-   "sum_tr": "Dışişleri Bakanı TBMM’deki bütçe görüşmesinde rakamı verdi; Ekim’de iki tarafa seyir güvenliği taslağı gönderildi.",
-   "sum_en": "The foreign minister gave the figure in parliament’s budget debate; a navigation-safety draft was sent to both sides in October.",
-   "kicker_tr": "Açıklama",
-   "kicker_en": "Statement"
-  },
-  {
-   "date": "2026-12-13",
-   "source": "Gıda Bülteni",
-   "url": "https://www.gidabulteni.com/gundem/mandalina-ve-portakal-tasiyan-iki-gemi-daha-vuruldu-rusyaya-ihracat-tehlikede/4658",
-   "title_tr": "Mandalina ve portakal taşıyan iki gemi daha vuruldu",
-   "title_en": "Two more mandarin and orange carriers hit",
-   "sum_tr": "Haber, yaklaşık 12 bin ton narenciyenin sevkiyat beklediğini ve Adana’da toptan fiyatların düştüğünü aktarıyor.",
-   "sum_en": "The report says about 12,000 tonnes of citrus are waiting for shipment and wholesale prices in Adana have fallen.",
-   "kicker_tr": "Ticaret",
-   "kicker_en": "Trade"
-  },
-  {
-   "date": "2026-12-13",
-   "source": "Crewboard",
-   "url": "https://crew-board.net/news/black-sea-drone-attacks-turkish-cargo-ships-mira-aurelia-bafra",
-   "title_tr": "Mira ve Aurelia’ya İHA saldırısı: üç denizci hafif yaralı",
-   "title_en": "Drones hit Mira and Aurelia; three crew lightly hurt",
-   "sum_tr": "Saldırıyı üstlenen yok; Türk makamlarından resmî bir rapor açıklanmadı.",
-   "sum_en": "No one has claimed the attacks; Turkish authorities have issued no official report.",
-   "kicker_tr": "Saldırı",
-   "kicker_en": "Attack"
-  },
-  {
-   "date": "2026-12-07",
-   "source": "The Maritime Executive",
-   "url": "https://maritime-executive.com/article/turkish-ro-ro-hit-by-three-drones-off-the-coast-of-tuapse",
-   "title_tr": "Türk ro-ro gemisi Tuapse açığında üç İHA ile vuruldu",
-   "title_en": "Turkish ro-ro hit by three drones off Tuapse",
-   "sum_tr": "Narenciye taşıyan Lider İlyas 6 Aralık’ta vuruldu; mürettebatı Mira kurtardı. Aynı işletmecinin bu yıl dördüncü gemisi.",
-   "sum_en": "Citrus-laden Lider Ilyas was hit on 6 December; Mira rescued its crew. The operator’s fourth vessel attacked this year.",
-   "kicker_tr": "Saldırı",
-   "kicker_en": "Attack"
-  },
-  {
-   "date": "2026-12-10",
-   "source": "Windward",
-   "url": "https://windward.ai/blog/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/",
-   "title_tr": "Karadeniz’de AIS’i kapalı seyreden iki gemi vuruldu",
-   "title_en": "Black Sea drone strikes hit two ships sailing dark to Russia",
-   "sum_tr": "Gemi izleme analizine göre vurulan gemiler Rusya’ya giderken AIS yayınını kapatmış ve başka varış limanı bildirmişti.",
-   "sum_en": "Vessel-tracking analysis says the ships had switched off AIS and declared non-Russian destinations on their way to Russia.",
-   "kicker_tr": "Analiz",
-   "kicker_en": "Analysis"
+   "date": "2026-12-14",
+   "source": "Demócrata",
+   "url": "https://democrata.es/agricultura-alimentacion/espana-busca-mantener-143-dias-de-pesca-en-el-mediterraneo-ante-un-acuerdo-aplazado-al-martes",
+   "title_tr": "İspanya 143 av gününü korumak istiyor",
+   "title_en": "Spain seeks to keep 143 fishing days",
+   "sum_tr": "İlk gün anlaşma çıkmadı; görüşmeler 15 Aralık’a kaldı.",
+   "sum_en": "No deal on the first day; talks run into 15 December.",
+   "kicker_tr": "Müzakere",
+   "kicker_en": "Talks"
   },
   {
    "date": "2026-12-14",
-   "source": "BM Comtrade",
-   "url": "https://comtradeplus.un.org/",
-   "title_tr": "BM Comtrade dış ticaret veri tabanı",
-   "title_en": "UN Comtrade trade database",
-   "sum_tr": "Bu yazıdaki ihracat serilerinin kaynağı: Türkiye’nin bildirdiği HS 0805 ihracatı, yıllık ve aylık.",
-   "sum_en": "Source of the export series in this article: Türkiye’s reported HS 0805 exports, annual and monthly.",
-   "kicker_tr": "Veri",
-   "kicker_en": "Data"
+   "source": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/14003/11/difficult-eu-council-negotiations-on-2027-fishing-effort-in-mediterranean",
+   "title_tr": "Akdeniz av günlerinde zorlu pazarlık",
+   "title_en": "Difficult talks on Mediterranean fishing effort",
+   "sum_tr": "İspanya ve İtalya kesintiye karşı; öneri, ek önlemlerle 131 güne izin veriyor.",
+   "sum_en": "Spain and Italy oppose the cut; the proposal allows 131 days with extra measures.",
+   "kicker_tr": "Müzakere",
+   "kicker_en": "Talks"
+  },
+  {
+   "date": "2026-12-14",
+   "source": "Thursday Daily Bulletin",
+   "url": "https://www.thursdaydailybulletin.es/en/2026/12/14/balearic-islands-seek-to-retain-143-fishing-days-on-average-for-2027-in-brussels-talks-today/",
+   "title_tr": "Balear Adaları 2026 düzeyinin sürmesini istiyor",
+   "title_en": "Balearic Islands want 2026 levels kept",
+   "sum_tr": "Beş İspanyol bölgesi, 2026 av olanaklarının 2027’de de geçerli olmasını istiyor.",
+   "sum_en": "Five Spanish regions want 2026 fishing opportunities rolled over to 2027.",
+   "kicker_tr": "Bölgeler",
+   "kicker_en": "Regions"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "European Commission",
+   "url": "https://oceans-and-fisheries.ec.europa.eu/news/commission-proposes-fishing-days-western-mediterranean-trawlers-2027-protecting-most-vulnerable-2026-11-20_en",
+   "title_tr": "Komisyon’un 2027 trol günü önerisi",
+   "title_en": "Commission’s 2027 trawl-day proposal",
+   "sum_tr": "14 stoktan 13’ü sürdürülebilir düzeyin üzerinde avlanıyor; ülke bazında av günleri önerildi.",
+   "sum_en": "13 of 14 stocks are fished above sustainable levels; days proposed by country.",
+   "kicker_tr": "Öneri",
+   "kicker_en": "Proposal"
+  },
+  {
+   "date": "2026-11-20",
+   "source": "Council of the EU",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15993-2026-INIT/en/pdf",
+   "title_tr": "Komisyon çalışma belgesi (15993/26)",
+   "title_en": "Commission services non-paper (15993/26)",
+   "sum_tr": "2027 av günü tabloları ve Karadeniz’de AB için 168,5 tonluk kalkan kotası.",
+   "sum_en": "2027 fishing-day tables and a 168.5-tonne EU turbot quota in the Black Sea.",
+   "kicker_tr": "Belge",
+   "kicker_en": "Document"
+  },
+  {
+   "date": "2026-07-14",
+   "source": "Deniz Haber",
+   "url": "https://www.denizhaber.net/kalkan-avciliginda-yeni-kurallar-ve-kotalar-aciklandi-haber-125317.htm",
+   "title_tr": "Kalkan avcılığında yeni kurallar",
+   "title_en": "New rules for turbot fishing in Türkiye",
+   "sum_tr": "2026–27 sezonu 16 Haziran–14 Nisan; toplam kota 529 ton.",
+   "sum_en": "The 2026–27 season runs 16 June–14 April with a 529-tonne quota.",
+   "kicker_tr": "Türkiye",
+   "kicker_en": "Türkiye"
+  },
+  {
+   "date": "2024-12-19",
+   "source": "Diken",
+   "url": "https://www.diken.com.tr/karadenizde-kalkan-kotasi-26-katina-cikti/",
+   "title_tr": "Karadeniz’de kalkan kotası 2,6 katına çıktı",
+   "title_en": "Türkiye’s Black Sea turbot quota up 2.6 times",
+   "sum_tr": "Türkiye’nin 529 tonluk kotası 2028’e kadar geçerli.",
+   "sum_en": "Türkiye’s 529-tonne quota is valid until 2028.",
+   "kicker_tr": "Türkiye",
+   "kicker_en": "Türkiye"
+  },
+  {
+   "date": "2025-11-28",
+   "source": "FAO – GFCM",
+   "url": "https://www.fao.org/gfcm/publications/somfi/state-of-the-mediterranean-and-black-sea-fisheries-2025/highlights/en/",
+   "title_tr": "Akdeniz ve Karadeniz Balıkçılığının Durumu 2025",
+   "title_en": "State of Mediterranean and Black Sea Fisheries 2025",
+   "sum_tr": "Stokların %52’si aşırı avlanıyor; Karadeniz kalkanı güçlü biçimde toparlandı.",
+   "sum_en": "52% of stocks are overexploited; Black Sea turbot has recovered strongly.",
+   "kicker_tr": "Rapor",
+   "kicker_en": "Report"
   }
  ],
- "data_note_tr": "İhracat rakamları BM Comtrade’den (Türkiye’nin bildirdiği HS 0805 ihracatı, net ağırlık; 14 Aralık 2026’da indirildi) alındı; paylar, sezon toplamları ve oranlar GOMD hesabıdır. 2025 aylık toplamı yıllık rakamla aynı (613.700 ton). Saldırı bilgileri denizcilik basınından, 69 gemi rakamı Dışişleri Bakanı’nın TBMM açıklamasından aktarılmıştır.",
- "data_note_en": "Export figures come from UN Comtrade (Türkiye’s reported HS 0805 exports, net weight; downloaded 14 December 2026); shares, season totals and ratios are GOMD calculations. The 2025 monthly sum matches the annual figure (613,700 tonnes). Attack details come from maritime press; the figure of 69 ships comes from the foreign minister’s statement in parliament.",
- "image": "gundem_veri/img/2026-12-14-karadeniz-narenciye/kapak.jpg",
+ "data_note_tr": "Toplam av FAO’dan (alan 37, GOMD göstergesi fao_capture_med_blacksea, 2024’e kadar), tür ve alt alan verisi Eurostat fish_ca_atl37’den (15 Aralık 2026’da indirildi, 2025’e kadar) alındı. Paylar, ortalamalar ve değişim oranları GOMD hesabıdır. %1,2 oranının payı Eurostat, paydası FAO verisidir.",
+ "data_note_en": "Total catch comes from FAO (area 37, GOMD indicator fao_capture_med_blacksea, to 2024); species and subarea data come from Eurostat fish_ca_atl37 (downloaded 15 December 2026, to 2025). Shares, averages and changes are GOMD calculations. The 1.2% share uses Eurostat data for the numerator and FAO data for the denominator.",
+ "image": "gundem_veri/img/2026-12-15-ab-akdeniz-balikcilik/kapak.jpg",
  "card_tr": {
-  "headline": "Türk narenciyesinin %41’i Rusya’ya gidiyor; saldırılar sezonun en yoğun aylarına denk geldi.",
+  "headline": "AB’nin Akdeniz’de tartıştığı av, iki denizdeki toplamın yalnız %1,2’si.",
   "stats": [
    [
-    "%41,1",
-    "Rusya’nın narenciye ihracatındaki payı, 2025 (ağırlık)"
+    "%1,2",
+    "altı türün Batı Akdeniz avının toplam avdaki payı, 2024"
    ],
    [
-    "%61,8",
-    "Rusya sevkiyatının Kasım–Ocak payı, 2025–26 sezonu"
+    "%31,4",
+    "Türkiye’nin Akdeniz ve Karadeniz avındaki payı, 2024"
    ]
   ],
-  "note": "Grafik: Rusya’ya aylık narenciye ihracatı, 2025–26 sezonu · BM Comtrade, HS 0805",
-  "chart": "sezon"
+  "note": "Grafik: AB (mavi), Türkiye (turuncu), diğer (gri) avı, 2000–2024 · FAO, Eurostat",
+  "chart": "paylar"
  },
  "card_en": {
-  "headline": "41% of Turkish citrus goes to Russia, and the strikes hit the season’s busiest months.",
+  "headline": "The catch the EU is arguing over is just 1.2% of the Mediterranean and Black Sea total.",
   "stats": [
    [
-    "41.1%",
-    "Russia’s share of citrus exports, 2025 (weight)"
+    "1.2%",
+    "share of six western Med species in total catch, 2024"
    ],
    [
-    "61.8%",
-    "share shipped to Russia in Nov–Jan, 2025–26 season"
+    "31.4%",
+    "Türkiye’s share of the Mediterranean and Black Sea catch, 2024"
    ]
   ],
-  "note": "Chart: monthly citrus exports to Russia, 2025–26 season · UN Comtrade, HS 0805",
-  "chart": "sezon"
+  "note": "Chart: catch by EU (blue), Türkiye (orange), others (grey), 2000–2024 · FAO, Eurostat",
+  "chart": "paylar"
  },
  "share_tr": {
-  "short": "Karadeniz’de bir haftada üç Türk şirketi gemisi vuruldu. Türk narenciyesinin %41’i Rusya’ya gidiyor ve bu sevkiyatın %62’si Kasım–Ocak’ta yapılıyor.",
-  "hashtags": "#Karadeniz #Denizcilik #GOMD"
+  "short": "AB bakanları Akdeniz’de trol günlerini %32 azaltmayı tartışıyor. Söz konusu altı tür, iki denizdeki toplam avın yalnız %1,2’si. Türkiye’nin payı ise %31,4.",
+  "hashtags": "#Akdeniz #Balıkçılık #GOMD"
  },
  "share_en": {
-  "short": "Three Turkish-company ships hit in the Black Sea in a week. 41% of Türkiye’s citrus exports go to Russia, and 62% of that moves in Nov–Jan.",
-  "hashtags": "#BlackSea #Shipping #GOMD"
+  "short": "EU ministers are debating a 32% cut in Mediterranean trawl days. The six species at stake are just 1.2% of the two seas’ catch. Türkiye’s share is 31.4%.",
+  "hashtags": "#Mediterranean #Fisheries #GOMD"
  }
 }
