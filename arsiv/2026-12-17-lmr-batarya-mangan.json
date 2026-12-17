@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-17-lmr-batarya-mangan",
+ "date": "2026-12-17",
+ "schema": 1,
+ "sira": 2,
+ "tr": {
+  "kicker": "Derin deniz",
+  "title": "Elektrikli otomobil batarya savaşı denizlere sıçradı mı?",
+  "dek": "ABD bir yandan mangan ağırlıklı LMR bataryalara, bir yandan mangan yüklü deniz yumrularına yöneliyor. Hesabımıza göre ülkenin bütün araç bataryaları LMR olsa bile, derin denizden planlanan manganın yalnız %2,4’ü yeterdi. Darboğaz maden değil, rafineri.",
+  "body": "ABD’nin derin deniz madenciliği başvurusunu ilerlettiği günlerde, aynı ülkede yeni bir batarya türü fabrikaya giriyor. General Motors ve LG, mangan ağırlıklı LMR hücrelerini (lityum-mangan zengini) Tennessee’de üretmeye hazırlanıyor. Ticari üretim 2028 için planlanıyor. Pasifik’in tabanındaki yumrular da en çok mangan içeriyor. Bu iki gelişme birbirine bağlı olabilir mi? İhtimali sayılarla sınadık.\n\n## Bağ kurmak için iyi nedenler var\n\nLMR, pahalı nikel ve kobaltın bir bölümünün yerine mangan koyuyor. GM’nin batarya mühendisine göre hücrelerin metal karışımı **%60–70 mangan**, %30–40 nikel ve %2’den az kobalt. Şirketin bugünkü hücrelerinde nikelin payı yaklaşık %85.\n\nABD ise manganda tümüyle dışa bağımlı: ülkede 1970’ten beri %20 ve üzeri mangan içeren cevher çıkarılmıyor. Uluslararası Enerji Ajansı’na (IEA) göre bataryada kullanılan yüksek saflıktaki mangan sülfatın **%95’inden fazlasını** 2025’te Çin üretti. Derin deniz projesinin sahibi The Metals Company de bu bağı kuruyor: Ekim 2025’te yumrulardan laboratuvar ölçeğinde batarya kalitesinde mangan sülfat ürettiğini duyurdu.\n\n## Miktarlar birbirini tutmuyor\n\nŞirketin planı, yılda ortalama **2,39 milyon ton** mangan. ABD’nin bütün mangan tüketimi 2025’te 640.000 tondu ve bunun büyük bölümü çeliğe gitti. Yani plan, ülke tüketiminin **3,7 katı**.\n\nPeki bataryalar ne kadarını kullanabilir? Yayımlanmış bir LMR bileşimini ve enerji değerini kullanarak kilovatsaat başına yaklaşık **0,48 kg** mangan hesapladık. IEA’ye göre 2025’te dünyada 1,2 TWh elektrikli araç bataryası kullanıldı, ABD’nin payı %10’du; bu da yaklaşık 120 GWh eder. Bu bataryaların **tamamı** LMR olsaydı yılda yaklaşık **58.000 ton** mangan gerekirdi. Bu, planlanan deniz üretiminin **%2,4**’ü.\n\n{{chart:olcek}}\n\nAynı hesabı bütün dünyanın elektrikli araç bataryalarına uygularsak sonuç yaklaşık 580.000 ton, yani planın dörtte biri. Demek ki LMR tek başına derin deniz manganı için yeterli bir pazar değil. Yumrulardan çıkacak manganın çoğu yine çeliğe gitmek zorunda.\n\n## Asıl bağ nikelde olabilir\n\nLMR’de mangan çok, ama nikel de var. Aynı varsayımla ABD’nin bataryaları yılda yaklaşık 33.000 ton nikel isterdi. Bu, projenin 97.000 tonluk nikel planının **%34**’ü. Hesapta kullandığımız bileşimde kobalt ise hiç yok.\n\n{{chart:pay}}\n\nBurada bir gerilim de var. LMR, nikel ve kobalt ihtiyacını azaltmak için geliştirildi. Yaygınlaşırsa manganın stratejik önemini artırır, ama derin deniz projesinin gerekçesindeki öteki iki metale olan ihtiyacı düşürür.\n\n## Darboğaz maden değil, rafineri\n\nProjenin planında mangan, batarya malzemesi olarak değil, orta kalite cevhere benzeyen **mangan silikat** olarak satılıyor. Batarya kalitesinde sülfat Ağustos 2025 tarihli planda yer almıyor; şirket bunu sonradan yalnız laboratuvarda denedi.\n\nIEA’ye göre ABD’nin 2025’te çalışan mangan sülfat tesisi yoktu. Planlanan projeler gerçekleşirse 2035’te kapasite **140.000 tonu** aşacak. Bu, hesapladığımız 58.000 tonluk ihtiyacın iki katından fazla, ama deniz planının yaklaşık %6’sı. Karadaki mangan kaynakları da bol: dünya rezervi 1,8 milyar ton. Çin’e bağımlılığı azaltacak adım, yeni cevherden önce yeni rafineri.\n\n## Sonuç: Sıçradı mı?\n\nSiyasi ve stratejik düzeyde bağ makul: ABD hem batarya zincirini hem de mineral kaynağını Çin’den bağımsız kılmak istiyor. Miktar açısından ise veri, LMR’nin derin deniz madenciliğini tek başına gerekçelendirdiğini göstermiyor. Bakılacak işaretler belli: yumrulardan sülfat üretiminin sanayi ölçeğine çıkması, bir batarya üreticisiyle alım anlaşması ve projenin planına sülfat tesisinin girmesi. Okuduğumuz belgelerde bunların hiçbirine rastlamadık.\n\n## Neyi söyleyemiyoruz\n\nİki gelişme arasında doğrudan bir bağ olduğunu gösteren belge bulamadık; bu yazı bir ihtimali sınıyor. Kilovatsaat başına mangan miktarı, yayımlanmış tek bir bileşime (0,3Li₂MnO₃·0,7LiNi₀,₅Mn₀,₅O₂) ve 725 Wh/kg katot enerjisine dayanan teorik bir hesap. GM’nin gerçek hücresi farklı olabilir; üretim kayıpları da dahil değil. Bütün bataryaların LMR olması gerçekçi bir tahmin değil, üst sınır senaryosu. Pazar büyürse miktarlar artar: IEA, batarya kalitesinde mangan sülfat talebinin bugünkü politikalarla 2035’te 1 milyon tona yaklaşacağını öngörüyor. LMR’nin geniş ölçekte kullanımını ise 2030’lardan önce beklemiyor. Üretim planı şirketin kendi rakamı."
+ },
+ "en": {
+  "kicker": "Deep sea",
+  "title": "Has the electric-car battery race moved to the seabed?",
+  "dek": "The US is turning both to manganese-heavy LMR batteries and to manganese-laden seabed nodules. By our calculation, even if every US electric-vehicle battery were LMR, 2.4% of the planned deep-sea manganese would be enough. The bottleneck is refining, not mining.",
+  "body": "As the United States moves a deep-sea mining application forward, a new type of battery is heading into the factory in the same country. General Motors and LG are preparing to make manganese-heavy LMR (lithium manganese-rich) cells in Tennessee, with commercial production planned for 2028. The nodules on the Pacific seabed also contain more manganese than any other metal of interest. Could the two developments be linked? We tested the possibility with numbers.\n\n## There are good reasons to see a link\n\nLMR replaces part of the costly nickel and cobalt with manganese. According to a GM battery engineer, the metal mix in the cells is **60–70% manganese**, 30–40% nickel and less than 2% cobalt. Nickel makes up about 85% in the company’s current cells.\n\nThe United States depends entirely on imports for manganese: it has not mined ore containing 20% or more manganese since 1970. According to the International Energy Agency (IEA), China produced **more than 95%** of the high-purity manganese sulphate used in batteries in 2025. The Metals Company, which owns the deep-sea project, makes the connection too. In October 2025 it said it had produced battery-grade manganese sulphate from nodules at laboratory scale.\n\n## The quantities do not match\n\nThe company’s plan averages **2.39 million tonnes** of manganese a year. Total US manganese consumption was 640,000 tonnes in 2025, most of it for steel. The plan is **3.7 times** national consumption.\n\nHow much could batteries use? Taking a published LMR composition and energy value, we calculated about **0.48 kg** of manganese per kilowatt-hour. The IEA says 1.2 TWh of electric-vehicle batteries were deployed worldwide in 2025, with a US share of 10%, or about 120 GWh. If **all** of those batteries were LMR, they would need about **58,000 tonnes** of manganese a year. That is **2.4%** of the planned output from the seabed.\n\n{{chart:olcek}}\n\nApplying the same sum to all the world’s electric-vehicle batteries gives about 580,000 tonnes, a quarter of the plan. So LMR alone is not a large enough market for deep-sea manganese. Most of the manganese from nodules would still have to go into steel.\n\n## The stronger link may be nickel\n\nLMR is rich in manganese, but it also contains nickel. Under the same assumption, US batteries would need about 33,000 tonnes of nickel a year. That is **34%** of the project’s planned 97,000 tonnes. The composition we used contains no cobalt at all.\n\n{{chart:pay}}\n\nThere is a tension here as well. LMR was developed to reduce the need for nickel and cobalt. If it spreads, it raises the strategic importance of manganese but lowers the need for two other metals in the case for deep-sea mining.\n\n## The bottleneck is the refinery, not the mine\n\nIn the project’s plan, manganese is sold not as a battery material but as **manganese silicate**, which resembles medium-grade ore. Battery-grade sulphate is not part of the August 2025 plan; the company tried it later, and only in the laboratory.\n\nThe IEA says the United States had no operating manganese sulphate plant in 2025. If planned projects go ahead, capacity will exceed **140,000 tonnes** by 2035. That is more than twice the 58,000 tonnes we calculated, but about 6% of the seabed plan. Manganese on land is also plentiful, with world reserves of 1.8 billion tonnes. Reducing dependence on China calls for new refineries before new ore.\n\n## So has the race moved to the seabed?\n\nPolitically and strategically, the link is plausible: the United States wants both its battery chain and its mineral supply to be independent of China. In terms of quantity, the data do not show that LMR alone justifies deep-sea mining. The signs to watch are clear: sulphate production from nodules at industrial scale, a supply agreement with a battery maker, and a sulphate plant in the project’s plan. We found none of these in the documents we read.\n\n## What we cannot say\n\nWe found no document showing a direct link between the two developments; this article tests a possibility. The amount of manganese per kilowatt-hour is a theoretical calculation based on one published composition (0.3Li₂MnO₃·0.7LiNi₀.₅Mn₀.₅O₂) and a cathode energy of 725 Wh/kg. GM’s actual cell may differ, and production losses are not included. A market in which every battery is LMR is an upper-limit scenario, not a realistic forecast. Quantities will rise if the market grows: the IEA expects demand for battery-grade manganese sulphate to approach 1 million tonnes in 2035 under today’s policies. It does not expect large-scale use of LMR before the 2030s. The production plan is the company’s own figure."
+ },
+ "charts": [
+  {
+   "id": "olcek",
+   "type": "bar",
+   "x": [
+    "Derin deniz planı (yıllık)",
+    "ABD toplam tüketimi, 2025",
+    "ABD sülfat kapasitesi, 2035 (planlanan)",
+    "ABD bataryalarının tamamı LMR olsaydı"
+   ],
+   "x_en": [
+    "Deep-sea plan (annual)",
+    "Total US consumption, 2025",
+    "US sulphate capacity, 2035 (planned)",
+    "If all US EV batteries were LMR"
+   ],
+   "unit": "bin ton",
+   "title_tr": "Manganda ölçek karşılaştırması",
+   "title_en": "Manganese: a comparison of scale",
+   "y_tr": "bin ton mangan",
+   "y_en": "thousand tonnes of manganese",
+   "series": [
+    {
+     "name_tr": "Mangan",
+     "name_en": "Manganese",
+     "data": [
+      2389,
+      640,
+      140,
+      58
+     ],
+     "color": "#0b4f6c"
+    }
+   ],
+   "source_tr": "The Metals Company (Ağustos 2025, 2031–2043 ortalaması); USGS 2026; IEA Küresel Kritik Mineraller Görünümü 2026. LMR senaryosu GOMD hesabı: 120 GWh, 0,48 kg/kWh.",
+   "source_en": "The Metals Company (August 2025, 2031–2043 average); USGS 2026; IEA Global Critical Minerals Outlook 2026. LMR scenario is a GOMD calculation: 120 GWh at 0.48 kg/kWh."
+  },
+  {
+   "id": "pay",
+   "type": "bar",
+   "x": [
+    "Nikel",
+    "Mangan",
+    "Kobalt"
+   ],
+   "x_en": [
+    "Nickel",
+    "Manganese",
+    "Cobalt"
+   ],
+   "unit": "%",
+   "title_tr": "ABD’nin bütün araç bataryaları LMR olsaydı: ihtiyacın derin deniz planına oranı",
+   "title_en": "If all US EV batteries were LMR: metal need relative to the deep-sea plan",
+   "y_tr": "planlanan yıllık üretime oranı, %",
+   "y_en": "% of planned annual output",
+   "series": [
+    {
+     "name_tr": "Oran",
+     "name_en": "Ratio",
+     "data": [
+      34.3,
+      2.4,
+      0.0
+     ],
+     "color": "#c2410c"
+    }
+   ],
+   "source_tr": "GOMD hesabı: 120 GWh (IEA, 2025), kobaltsız LMR bileşimi ve 725 Wh/kg katot enerjisi (Journal of The Electrochemical Society, 2026). Üst sınır senaryosu.",
+   "source_en": "GOMD calculation: 120 GWh (IEA, 2025), a cobalt-free LMR composition and 725 Wh/kg cathode energy (Journal of The Electrochemical Society, 2026). Upper-limit scenario."
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-14",
+   "source": "NOAA",
+   "url": "https://oceanservice.noaa.gov/deep-seabed-mining/",
+   "title_tr": "Derin deniz madenciliği başvuruları listesi",
+   "title_en": "Deep seabed mining application list",
+   "sum_tr": "Ticari çıkarma başvurusu 14 Aralık’ta onaylandı; henüz izin yok.",
+   "sum_en": "The commercial recovery application was certified on 14 December; no permit yet.",
+   "kicker_tr": "Resmî",
+   "kicker_en": "Official"
+  },
+  {
+   "date": "2026-09-29",
+   "source": "Tennessee Eyaleti / State of Tennessee",
+   "url": "https://tnecd.com/news/ultium-cells-to-invest-additional-1-billion-in-spring-hill/",
+   "title_tr": "Ultium Cells, Spring Hill’e 1 milyar dolar yatırıyor",
+   "title_en": "Ultium Cells to invest $1 billion in Spring Hill",
+   "sum_tr": "Tesiste LMR hücre üretimi için dönüşüm 2028’de tamamlanacak.",
+   "sum_en": "Conversion of the plant for LMR cells is due to finish in 2028.",
+   "kicker_tr": "Batarya",
+   "kicker_en": "Battery"
+  },
+  {
+   "date": "2025-05-13",
+   "source": "General Motors",
+   "url": "https://investor.gm.com/news-releases/news-release-details/gm-and-lg-energy-solution-pioneer-lmr-battery-cell-technology/",
+   "title_tr": "GM ve LG’den LMR hücre planı",
+   "title_en": "GM and LG plan LMR cells",
+   "sum_tr": "ABD’de ticari üretim 2028’e kadar başlayacak.",
+   "sum_en": "Commercial production in the US is planned by 2028.",
+   "kicker_tr": "Batarya",
+   "kicker_en": "Battery"
+  },
+  {
+   "date": "2026-10-09",
+   "source": "ECOticias",
+   "url": "https://www.ecoticias.com/en/gm-and-lg-will-mass-produce-lmr-battery-cells-in-tennessee-and-add-500-jobs/51824/",
+   "title_tr": "LMR hücrelerinin metal karışımı",
+   "title_en": "The metal mix of LMR cells",
+   "sum_tr": "%60–70 mangan, %30–40 nikel, %2’den az kobalt.",
+   "sum_en": "60–70% manganese, 30–40% nickel, under 2% cobalt.",
+   "kicker_tr": "Batarya",
+   "kicker_en": "Battery"
+  },
+  {
+   "date": "2025-11-13",
+   "source": "The Metals Company (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798562/000110465925111272/tm2531198d1_ex99-1.htm",
+   "title_tr": "Yumrulardan batarya kalitesinde mangan sülfat denemesi",
+   "title_en": "Battery-grade manganese sulphate trial from nodules",
+   "sum_tr": "Deneme laboratuvar ölçeğinde yapıldı.",
+   "sum_en": "The trial was at laboratory scale.",
+   "kicker_tr": "Şirket",
+   "kicker_en": "Company"
+  },
+  {
+   "date": "2025-08-04",
+   "source": "The Metals Company (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1798562/000110465925073349/tm2521867d1_ex99-1.htm",
+   "title_tr": "Ön fizibilite çalışması özeti",
+   "title_en": "Pre-feasibility study summary",
+   "sum_tr": "Yılda 2,39 milyon ton mangan; ürün mangan silikat.",
+   "sum_en": "2.39 million tonnes of manganese a year, sold as manganese silicate.",
+   "kicker_tr": "Plan",
+   "kicker_en": "Plan"
+  },
+  {
+   "date": "2026-02-06",
+   "source": "USGS",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+   "title_tr": "Mineral Emtia Özetleri 2026",
+   "title_en": "Mineral Commodity Summaries 2026",
+   "sum_tr": "ABD’nin mangan tüketimi ve dışa bağımlılığı.",
+   "sum_en": "US manganese consumption and import reliance.",
+   "kicker_tr": "Veri",
+   "kicker_en": "Data"
+  },
+  {
+   "date": "2026",
+   "source": "IEA",
+   "url": "https://iea.blob.core.windows.net/assets/19c60aa0-ee07-4a20-a138-33c967ac5008/GlobalCriticalMineralsOutlook2026.pdf",
+   "title_tr": "Küresel Kritik Mineraller Görünümü 2026",
+   "title_en": "Global Critical Minerals Outlook 2026",
+   "sum_tr": "Batarya kalitesinde mangan sülfatın %95’inden fazlası Çin’de üretiliyor.",
+   "sum_en": "China makes over 95% of battery-grade manganese sulphate.",
+   "kicker_tr": "Rapor",
+   "kicker_en": "Report"
+  },
+  {
+   "date": "2026",
+   "source": "IEA",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+   "title_tr": "Elektrikli araç bataryaları, 2026",
+   "title_en": "Electric vehicle batteries, 2026",
+   "sum_tr": "2025’te 1,2 TWh batarya kullanıldı; ABD’nin payı %10.",
+   "sum_en": "1.2 TWh of batteries deployed in 2025; the US share was 10%.",
+   "kicker_tr": "Rapor",
+   "kicker_en": "Report"
+  },
+  {
+   "date": "2026-02-02",
+   "source": "Journal of The Electrochemical Society",
+   "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ae33fd/meta",
+   "title_tr": "Mangan zengini katotların teknoekonomik analizi",
+   "title_en": "Technoeconomic analysis of manganese-rich cathodes",
+   "sum_tr": "Hesapta kullanılan kobaltsız bileşim ve enerji değeri.",
+   "sum_en": "The cobalt-free composition and energy value used in our calculation.",
+   "kicker_tr": "Bilim",
+   "kicker_en": "Science"
+  }
+ ],
+ "data_note_tr": "Mangan ihtiyacı GOMD hesabıdır: 0,3Li₂MnO₃·0,7LiNi₀,₅Mn₀,₅O₂ bileşiminde manganın kütle payı %35,0, nikelin %20,1; 725 Wh/kg ile kilovatsaat başına 0,48 kg mangan ve 0,28 kg nikel. ABD batarya miktarı (120 GWh), IEA’nin 1,2 TWh ve %10 değerlerinin çarpımıdır. Kaynaklara 17 Aralık 2026’da erişildi.",
+ "data_note_en": "Manganese need is a GOMD calculation: in 0.3Li₂MnO₃·0.7LiNi₀.₅Mn₀.₅O₂, manganese is 35.0% and nickel 20.1% by mass; at 725 Wh/kg that gives 0.48 kg of manganese and 0.28 kg of nickel per kilowatt-hour. The US battery volume (120 GWh) is the product of the IEA’s 1.2 TWh and 10%. Sources accessed 17 December 2026.",
+ "image": "gundem_veri/img/2026-12-17-lmr-batarya-mangan/kapak.jpg",
+ "card_tr": {
+  "headline": "Elektrikli otomobil batarya savaşı denizlere sıçradı mı?",
+  "stats": [
+   [
+    "%2,4",
+    "tüm ABD bataryaları LMR olsa yetecek deniz manganı"
+   ],
+   [
+    "%95+",
+    "Çin’in batarya manganındaki payı, 2025"
+   ]
+  ],
+  "note": "Yıllık mangan: deniz planı, ABD tüketimi, 2035 sülfat kapasitesi, LMR",
+  "chart": "olcek"
+ },
+ "card_en": {
+  "headline": "Has the electric-car battery race moved to the seabed?",
+  "stats": [
+   [
+    "2.4%",
+    "of planned seabed manganese would cover an all-LMR US"
+   ],
+   [
+    "95%+",
+    "China’s share of battery manganese, 2025"
+   ]
+  ],
+  "note": "Manganese a year: seabed plan, US use, 2035 sulphate capacity, LMR",
+  "chart": "olcek"
+ },
+ "share_tr": {
+  "short": "ABD’nin bütün elektrikli araç bataryaları LMR olsa, derin denizden planlanan manganın yalnız %2,4’ü yeterdi. Darboğaz maden değil, rafineri.",
+  "hashtags": "#DerinDeniz #Batarya #GOMD"
+ },
+ "share_en": {
+  "short": "If every US EV battery were LMR, just 2.4% of the manganese planned from the deep sea would be enough. The bottleneck is refining, not mining.",
+  "hashtags": "#DeepSeaMining #Batteries #GOMD"
+ }
+}
