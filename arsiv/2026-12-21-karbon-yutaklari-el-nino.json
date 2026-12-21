@@ -1,0 +1,338 @@
+{
+ "id": "2026-12-21-karbon-yutaklari-el-nino",
+ "date": "2026-12-21",
+ "schema": 1,
+ "sira": 3,
+ "tr": {
+  "kicker": "Karbon ve iklim",
+  "title": "“Koruma kalkanı” çöküyor mu? El Niño’da kara yutağı zayıflıyor, okyanus dayanıyor",
+  "dek": "Okyanus ve kara, salımların yarısına yakınını 1960’lardan beri emiyor; bu pay düşmedi. Ama El Niño yıllarında kara yutağı belirgin zayıflıyor. Türkiye’nin altı kıyı kentinde ise El Niño ile kış yağışı arasında anlamlı bir ilişki bulamadık.",
+  "body": "Bu sabah Hürriyet’te yayımlanan bir haber, süper El Niño’nun Dünya’nın “koruma kalkanını” çökertip çökertmediğini soruyor. Kalkan, insan kaynaklı karbondioksitin (CO₂) yaklaşık yarısını emen okyanus ve kara. Haberin dayanağı, NASA’nın OCO-2 uydusuyla çalışan ekibin duyurusu: atmosferdeki CO₂, Mayıs–Ekim arasında son on yıl ortalamasının neredeyse iki katı hızla arttı. Haberde konuşan uzman ise kalıcı bir çöküşten söz edilemeyeceğini söylüyor.\n\nÜç soruyu veriyle sınadık: Kalkan küçülüyor mu? El Niño’da okyanus ve kara aynı şeyi mi yapıyor? Türkiye’yi ne bekliyor?\n\n## Pay altmış yıldır aynı düzeyde\n\nKüresel Karbon Bütçesi’nin Kasım’da çıkan 2026 sürümüne göre, 2016–2025 döneminde okyanus toplam salımın **%26,4**’ünü, kara **%22,0**’ını emdi. Toplam %48,4; 1960’larda %48,0’dı. Yıllık seride anlamlı bir düşüş eğilimi yok.\n\n{{chart:pay}}\n\nBu, her şeyin yolunda olduğu anlamına gelmiyor. Salım 1960’lardan bu yana iki katından fazla arttı; pay aynı kalsa da atmosferde biriken miktar büyüdü. Ayrıca aynı rapora göre iklim değişikliği ve iklim oynaklığı olmasaydı yutaklar daha güçlü olurdu: son on yılda kara yutağı **%19**, okyanus yutağı **%8** daha küçük. Haberdeki bu iki rakam doğru. Kısacası kalkan çökmedi, ama aşınıyor.\n\n## El Niño karayı vuruyor, okyanusu değil\n\nYutakların uzun dönem eğiliminden sapmasını, El Niño’nun gücünü ölçen ONI endeksiyle karşılaştırdık. Kara yutağı El Niño güçlendikçe zayıflıyor (sıra korelasyonu **−0,57**). Okyanusta ilişki ters yönde: yutak bir miktar güçleniyor (**+0,44**).\n\n{{chart:elnino}}\n\nBüyüklükler de farklı. Belirgin El Niño görülen yedi yılın altısında kara yutağı eğilimin 0,4 ile 1,4 milyar ton karbon altında kaldı. Tek istisna 1997. Okyanustaki sapma ise hiçbir yılda 0,13 milyar tonu geçmedi. Yani El Niño’daki CO₂ sıçramasının kaynağı kara: kuruyan tropik ormanlar ve yangınlar. Okyanusta ise ekvator Pasifik’inde derinden yüzeye çıkan karbonca zengin su azalıyor ve denizden havaya daha az CO₂ kaçıyor.\n\nOkyanusun bu direnci garanti değil. Yüzey sularının çok ısındığı 2023’te, El Niño’ya rağmen okyanus yutağı eğilimin biraz altında kaldı.\n\n## 2026 için iki farklı tablo\n\nNOAA’nın dünyaya yayılmış deniz istasyonlarından hesapladığı küresel ortalama, uyduların gösterdiği yönü destekliyor ama aynı büyüklüğü henüz göstermiyor. Mevsim etkisi çıkarıldığında CO₂ Mayıs–Eylül arasında **1,06 ppm** arttı. Son on yılın ortalaması 0,81 ppm’di; artış %31 daha hızlı, 1979’dan bu yana en yüksek beşinci. Uydu ekibinin en çarpıcı bulduğu aylardan Ekim’in küresel istasyon verisi henüz yayımlanmadı.\n\nKarbon Bütçesi’nin yılın tamamı için öngörüsü ise farklı: kara yutağının 2025’teki 3,6’dan **4,1 milyar tona** çıkması, CO₂’nin 2,2 ppm artması bekleniyor. Bu, son on yılın ortalamasının altında. İki tablo birbirini dışlamıyor: yılın ilk aylarında El Niño yoktu ve raporu hazırlayanlar kara yutağındaki etkiyi gelecek yıl bekliyor. Benzer bir gecikme 1983 ve 1998’de de görülmüştü.\n\n## Türkiye’yi ne bekliyor?\n\nHaberdeki uzman, El Niño yaşandığı için Türkiye’de mutlaka kuraklık olacağını söylemenin bilimsel olmadığını belirtiyor. Veri bu görüşü destekliyor. İstanbul, İzmir, Antalya, Mersin, Samsun ve Trabzon’da 1981’den bu yana 45 kışın yağışını El Niño’nun gücüyle karşılaştırdık. Altı kentin **hiçbirinde** anlamlı bir ilişki yok (sıra korelasyonları −0,04 ile +0,18 arasında).\n\n{{chart:yagis}}\n\nGüçlü El Niño kışları birbirine benzemiyor. İzmir 1991/92’de normalin yarısı kadar yağış aldı, 2023/24’te %15 fazlasını. Mersin 2015/16’da %50 az, 1991/92’de %21 fazla yağış gördü. El Niño’ya bakarak bu kış için kuraklık ya da bol yağış öngörmek mümkün değil.\n\n## Neyi söyleyemiyoruz\n\nKarbon Bütçesi 2026 hâlâ ön baskı; 2026 değerleri öngörü, ölçüm değil. Yutaklar doğrudan ölçülmüyor, modeller ve gözlemlerle tahmin ediliyor; belirsizlik okyanusta yaklaşık ±0,6, karada ±0,7–0,9 milyar ton. Bu yüzden okyanustaki küçük sapmalar tek tek yıllar için kesin sayılmaz. Uydu ekibinin bulguları bir basın duyurusuna dayanıyor; ayrıntılı rakamları göremedik. Yağış verisi istasyon ölçümü değil, kentlere yakın birer ızgara hücresi; iç bölgeleri, kar örtüsünü ve sıcaklığı incelemedik. İlişki bulamamamız, zayıf bir etkinin olmadığını kanıtlamaz."
+ },
+ "en": {
+  "kicker": "Carbon and climate",
+  "title": "Is Earth’s “protective shield” collapsing? In El Niño years the land sink weakens and the ocean holds",
+  "dek": "The ocean and land have absorbed close to half of emissions since the 1960s, and that share has not fallen. But the land sink weakens markedly in El Niño years. In six Turkish coastal cities we found no significant link between El Niño and winter rainfall.",
+  "body": "A story published this morning in the Turkish daily Hürriyet asks whether the super El Niño is breaking Earth’s “protective shield”. The shield is the ocean and land, which absorb about half of the carbon dioxide (CO₂) people emit. The story draws on an announcement by the team working with NASA’s OCO-2 satellite: between May and October, CO₂ in the atmosphere rose almost twice as fast as the average of the past decade. The expert interviewed says it is too early to speak of a permanent collapse.\n\nWe tested three questions with data. Is the shield shrinking? Do the ocean and land respond to El Niño in the same way? And what should Türkiye expect?\n\n## The share has held for sixty years\n\nAccording to the 2026 edition of the Global Carbon Budget, released in November, the ocean absorbed **26.4%** of total emissions in 2016–2025 and the land **22.0%**. Together that is 48.4%; in the 1960s it was 48.0%. The annual series shows no significant decline.\n\n{{chart:pay}}\n\nThis does not mean all is well. Emissions have more than doubled since the 1960s, so even with a constant share, more CO₂ builds up in the atmosphere. The same report finds that the sinks would be stronger without climate change and climate variability: over the past decade the land sink was **19%** smaller and the ocean sink **8%** smaller as a result. Those two figures in the story are correct. In short, the shield has not collapsed, but it is eroding.\n\n## El Niño hits the land, not the ocean\n\nWe compared the departure of each sink from its long-term trend with the ONI index, which measures the strength of El Niño. The land sink weakens as El Niño strengthens (rank correlation **−0.57**). The ocean goes the other way, with a slightly stronger sink (**+0.44**).\n\n{{chart:elnino}}\n\nThe sizes differ too. In six of the seven years with a marked El Niño, the land sink was 0.4 to 1.4 billion tonnes of carbon below trend. The only exception was 1997. The ocean’s departure never exceeded 0.13 billion tonnes. So the jump in CO₂ during El Niño comes from the land, through drying tropical forests and fires. In the ocean, less carbon-rich deep water reaches the surface of the equatorial Pacific, and less CO₂ escapes from sea to air.\n\nThis resilience is not guaranteed. In 2023, when surface waters were very warm, the ocean sink was slightly below trend despite El Niño.\n\n## Two different pictures for 2026\n\nThe global average that NOAA calculates from marine sites around the world supports the direction the satellites show, but not yet the size. With the seasonal cycle removed, CO₂ rose by **1.06 ppm** between May and September. The average for the past ten years was 0.81 ppm, so the rise was 31% faster and the fifth highest since 1979. Global station data for October, one of the months the satellite team found most striking, are not yet out.\n\nThe Global Carbon Budget’s projection for the full year is different. It expects the land sink to grow from 3.6 billion tonnes in 2025 to **4.1 billion tonnes**, and CO₂ to rise by 2.2 ppm, which is below the average of the past decade. The two pictures can both hold: there was no El Niño in the first months of the year, and the report’s authors expect the effect on the land sink next year. A similar delay was seen in 1983 and 1998.\n\n## What should Türkiye expect?\n\nThe expert in the story says it is not scientific to claim that El Niño must bring drought to Türkiye. The data support this. For Istanbul, Izmir, Antalya, Mersin, Samsun and Trabzon we compared rainfall in 45 winters since 1981 with the strength of El Niño. **None** of the six cities shows a significant link (rank correlations between −0.04 and +0.18).\n\n{{chart:yagis}}\n\nStrong El Niño winters do not resemble each other. Izmir received half its normal rainfall in 1991/92 and 15% more than normal in 2023/24. Mersin had 50% less in 2015/16 and 21% more in 1991/92. El Niño alone cannot tell us whether this winter will be dry or wet.\n\n## What we cannot say\n\nThe Global Carbon Budget 2026 is still a preprint, and its 2026 values are projections, not measurements. Sinks are not measured directly but estimated from models and observations; the uncertainty is about ±0.6 billion tonnes for the ocean and ±0.7–0.9 for land. Small ocean departures in single years are therefore not certain. The satellite team’s findings come from a press release, and we could not see the detailed figures. The rainfall data are not station measurements but one grid cell near each city; we did not examine inland regions, snow cover or temperature. Finding no link does not prove that a weak effect does not exist."
+ },
+ "charts": [
+  {
+   "id": "pay",
+   "type": "bar",
+   "x": [
+    "1960–1969",
+    "1970–1979",
+    "1980–1989",
+    "1990–1999",
+    "2000–2009",
+    "2010–2019",
+    "2016–2025"
+   ],
+   "unit": "%",
+   "title_tr": "İnsan kaynaklı CO₂ salımının ne kadarını okyanus ve kara emdi?",
+   "title_en": "How much of human CO₂ emissions did the ocean and land absorb?",
+   "y_tr": "toplam salıma oran, %",
+   "y_en": "share of total emissions, %",
+   "series": [
+    {
+     "name_tr": "Toplam",
+     "name_en": "Total",
+     "data": [
+      48.0,
+      51.9,
+      48.9,
+      51.5,
+      49.2,
+      47.8,
+      48.4
+     ],
+     "color": "#7a8691"
+    },
+    {
+     "name_tr": "Okyanus",
+     "name_en": "Ocean",
+     "data": [
+      27.4,
+      25.6,
+      28.3,
+      27.4,
+      25.5,
+      25.4,
+      26.4
+     ],
+     "color": "#0b4f6c"
+    },
+    {
+     "name_tr": "Kara",
+     "name_en": "Land",
+     "data": [
+      20.6,
+      26.2,
+      20.6,
+      24.1,
+      23.7,
+      22.4,
+      22.0
+     ],
+     "color": "#c2410c"
+    }
+   ],
+   "source_tr": "Küresel Karbon Bütçesi 2026 (Global Carbon Project, v0.1, ön baskı); 21 Aralık 2026’da indirildi. Salım: fosil ve arazi kullanımı. Oranlar GOMD hesabı; son iki dönem örtüşüyor.",
+   "source_en": "Global Carbon Budget 2026 (Global Carbon Project, v0.1, preprint); downloaded 21 December 2026. Emissions: fossil and land use. Shares are GOMD calculations; the last two periods overlap."
+  },
+  {
+   "id": "elnino",
+   "type": "bar",
+   "x": [
+    "1965",
+    "1972",
+    "1982",
+    "1987",
+    "1997",
+    "2015",
+    "2023"
+   ],
+   "unit": "GtC",
+   "title_tr": "El Niño yıllarında yutakların uzun dönem eğiliminden sapması",
+   "title_en": "Departure of the sinks from their long-term trend in El Niño years",
+   "y_tr": "milyar ton karbon (GtC)",
+   "y_en": "billion tonnes of carbon (GtC)",
+   "series": [
+    {
+     "name_tr": "Okyanus yutağı",
+     "name_en": "Ocean sink",
+     "data": [
+      0.13,
+      0.08,
+      0.07,
+      0.02,
+      -0.05,
+      0.1,
+      -0.05
+     ],
+     "color": "#0b4f6c"
+    },
+    {
+     "name_tr": "Kara yutağı",
+     "name_en": "Land sink",
+     "data": [
+      -0.63,
+      -0.4,
+      -0.53,
+      -1.36,
+      0.63,
+      -0.9,
+      -0.82
+     ],
+     "color": "#c2410c"
+    }
+   ],
+   "source_tr": "Küresel Karbon Bütçesi 2026 (Global Carbon Project, v0.1, ön baskı); 21 Aralık 2026’da indirildi. Eğilim: 1959–2025 ikinci derece eğri. El Niño yılı: yıllık ortalama ONI ≥ 0,8 °C (gösterge: clim_idx_oni). GOMD hesabı.",
+   "source_en": "Global Carbon Budget 2026 (Global Carbon Project, v0.1, preprint); downloaded 21 December 2026. Trend: quadratic fit, 1959–2025. El Niño year: annual mean ONI ≥ 0.8 °C (indicator: clim_idx_oni). GOMD calculations."
+  },
+  {
+   "id": "yagis",
+   "type": "bar",
+   "x": [
+    "İstanbul",
+    "İzmir",
+    "Antalya",
+    "Mersin",
+    "Samsun",
+    "Trabzon"
+   ],
+   "x_en": [
+    "Istanbul",
+    "Izmir",
+    "Antalya",
+    "Mersin",
+    "Samsun",
+    "Trabzon"
+   ],
+   "unit": "%",
+   "title_tr": "Güçlü El Niño kışlarında altı kıyı kentinde yağış (Kasım–Mart)",
+   "title_en": "Rainfall in six Turkish coastal cities in strong El Niño winters (November–March)",
+   "y_tr": "1991/92–2019/20 ortalamasına göre fark, %",
+   "y_en": "difference from the 1991/92–2019/20 average, %",
+   "series": [
+    {
+     "name_tr": "1982/83",
+     "name_en": "1982/83",
+     "data": [
+      0,
+      -30,
+      1,
+      -21,
+      -1,
+      -10
+     ],
+     "color": "#0b4f6c"
+    },
+    {
+     "name_tr": "1991/92",
+     "name_en": "1991/92",
+     "data": [
+      -4,
+      -50,
+      -25,
+      21,
+      3,
+      5
+     ],
+     "color": "#5b9bb5"
+    },
+    {
+     "name_tr": "1997/98",
+     "name_en": "1997/98",
+     "data": [
+      9,
+      11,
+      6,
+      8,
+      -17,
+      -19
+     ],
+     "color": "#c2410c"
+    },
+    {
+     "name_tr": "2015/16",
+     "name_en": "2015/16",
+     "data": [
+      -12,
+      3,
+      -22,
+      -50,
+      0,
+      18
+     ],
+     "color": "#e9a178"
+    },
+    {
+     "name_tr": "2023/24",
+     "name_en": "2023/24",
+     "data": [
+      35,
+      15,
+      -12,
+      -21,
+      -15,
+      35
+     ],
+     "color": "#7a8691"
+    }
+   ],
+   "link": "dataset.php?dataset=open&indicator=era5_precipitation_monthly_mm&entity=ERA5_PR_IZMIR",
+   "source_tr": "Copernicus ERA5, kent yakınındaki ızgara hücresi (gösterge: era5_precipitation_monthly_mm). Güçlü kış: Aralık–Şubat ONI ≥ 1,5 °C. GOMD hesabı.",
+   "source_en": "Copernicus ERA5, grid cell near each city (indicator: era5_precipitation_monthly_mm). Strong winter: December–February ONI ≥ 1.5 °C. GOMD calculations."
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-21",
+   "source": "Hürriyet",
+   "url": "https://www.hurriyet.com.tr/gundem/super-el-nino-alarmi-dunyanin-koruma-kalkani-cokuyor-mu-nasa-verileri-korkuttu-turkiyeyi-ne-bekliyor-43415002",
+   "title_tr": "Süper El Niño ve karbon yutakları haberi",
+   "title_en": "Story on the super El Niño and carbon sinks",
+   "sum_tr": "Uzman: henüz küresel ölçekte kalıcı bir çöküş yok.",
+   "sum_en": "Expert: no permanent collapse on a global scale yet.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-06",
+   "source": "Caltech",
+   "url": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
+   "title_tr": "CO₂ artışı on yıl ortalamasının neredeyse iki katı",
+   "title_en": "CO₂ rising at almost twice the decade’s average rate",
+   "sum_tr": "OCO-2 uydusu: en büyük artış Endonezya üzerinde.",
+   "sum_en": "OCO-2 satellite: the largest increase is over Indonesia.",
+   "kicker_tr": "Uydu",
+   "kicker_en": "Satellite"
+  },
+  {
+   "date": "2026-12-08",
+   "source": "CNN / WTVR",
+   "url": "https://www.wtvr.com/weather/earth-protects-us-from-planet-warming-pollution-el-nino-is-getting-in-the-way",
+   "title_tr": "El Niño doğal korumanın önüne geçiyor",
+   "title_en": "El Niño is getting in the way of natural protection",
+   "sum_tr": "Kara, kısa sürede yutaktan kaynağa döndü.",
+   "sum_en": "Land swung quickly from sink to source.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-11-10",
+   "source": "Global Carbon Project",
+   "url": "https://essd.copernicus.org/preprints/essd-2026-895/essd-2026-895.pdf",
+   "title_tr": "Küresel Karbon Bütçesi 2026 (ön baskı)",
+   "title_en": "Global Carbon Budget 2026 (preprint)",
+   "sum_tr": "Okyanus 2025’te 3,2, kara 3,6 milyar ton karbon emdi.",
+   "sum_en": "In 2025 the ocean took up 3.2 and land 3.6 billion tonnes of carbon.",
+   "kicker_tr": "Bilim",
+   "kicker_en": "Science"
+  },
+  {
+   "date": "2026-11-10",
+   "source": "ICOS",
+   "url": "https://www.icos-cp.eu/news-and-events/news/fossil-co2-emissions-decrease-2026-according-global-carbon-budget",
+   "title_tr": "Fosil CO₂ salımı 2026’da hafif düşüyor",
+   "title_en": "Fossil CO₂ emissions edge down in 2026",
+   "sum_tr": "El Niño’nun kara yutağına etkisi gelecek yıl bekleniyor.",
+   "sum_en": "El Niño is expected to affect the land sink next year.",
+   "kicker_tr": "Rapor",
+   "kicker_en": "Report"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "NOAA GML",
+   "url": "https://gml.noaa.gov/ccgg/trends/global.html",
+   "title_tr": "Küresel ortalama CO₂",
+   "title_en": "Global average CO₂",
+   "sum_tr": "Eylül 2026’ya kadar aylık küresel ortalama.",
+   "sum_en": "Monthly global average to September 2026.",
+   "kicker_tr": "Veri",
+   "kicker_en": "Data"
+  }
+ ],
+ "data_note_tr": "Yutaklar ve salımlar Küresel Karbon Bütçesi 2026’dan (v0.1), küresel CO₂ NOAA’nın deniz istasyonları ortalamasından, ONI ve yağış GOMD göstergelerinden (clim_idx_oni, era5_precipitation_monthly_mm) alındı. Oranlar, eğilimden sapmalar ve Spearman sıra korelasyonları GOMD hesabıdır; 2026 öngörüsü korelasyona katılmadı. Yağış sonucu ikinci bir veri setiyle (CHIRPS v3) de aynı çıktı.",
+ "data_note_en": "Sinks and emissions come from the Global Carbon Budget 2026 (v0.1), global CO₂ from NOAA’s marine surface average, and ONI and rainfall from GOMD indicators (clim_idx_oni, era5_precipitation_monthly_mm). Shares, departures from trend and Spearman rank correlations are GOMD calculations; the 2026 projection was not used in the correlations. A second dataset (CHIRPS v3) gave the same result for rainfall.",
+ "image": "gundem_veri/img/2026-12-21-karbon-yutaklari-el-nino/kapak.jpg",
+ "card_tr": {
+  "headline": "“Koruma kalkanı” çökmedi: El Niño’da kara yutağı zayıflıyor, okyanus dayanıyor.",
+  "stats": [
+   [
+    "%48,4",
+    "salımların okyanus ve kara tarafından emilen payı, 2016–2025"
+   ],
+   [
+    "%48,0",
+    "aynı pay, 1960’larda"
+   ]
+  ],
+  "note": "Grafik: okyanus ve karanın emdiği pay, 1960’lardan bugüne · Küresel Karbon Bütçesi 2026",
+  "chart": "pay"
+ },
+ "card_en": {
+  "headline": "The “shield” has not collapsed: in El Niño years the land sink weakens, the ocean holds.",
+  "stats": [
+   [
+    "48.4%",
+    "share of emissions absorbed by ocean and land, 2016–2025"
+   ],
+   [
+    "48.0%",
+    "the same share in the 1960s"
+   ]
+  ],
+  "note": "Chart: share absorbed by ocean and land since the 1960s · Global Carbon Budget 2026",
+  "chart": "pay"
+ },
+ "share_tr": {
+  "short": "Dünyanın “koruma kalkanı” çöküyor mu? Okyanus ve kara salımların %48’ini emiyor, 1960’larda da öyleydi. El Niño karayı zayıflatıyor, okyanus dayanıyor.",
+  "hashtags": "#ElNiño #Karbon #GOMD"
+ },
+ "share_en": {
+  "short": "Is Earth’s carbon “shield” collapsing? Ocean and land absorb 48% of emissions, as in the 1960s. El Niño weakens the land sink; the ocean holds.",
+  "hashtags": "#ElNiño #Carbon #GOMD"
+ }
+}
