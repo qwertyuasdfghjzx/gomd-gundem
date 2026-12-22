@@ -1,0 +1,424 @@
+{
+ "id": "2026-12-22-dokuz-yeni-harita",
+ "date": "2026-12-22",
+ "schema": 1,
+ "sira": 3,
+ "tr": {
+  "kicker": "GOMD’da yeni",
+  "title": "GOMD’da dokuz yeni harita: Pasifik’te akıntı yön değiştirdi, Bangkok’ta deniz 168 santim yükselebilir",
+  "dek": "Dalgalar, akıntılar, fırtınalar, toz, yangın, liman havası, balıkçılık, mangrovlar ve deniz seviyesi. Hepsi herkese açık. Her birini açıp verisine tek bir soru sorduk.",
+  "body": "GOMD’a dokuz yeni etkileşimli harita eklendi. Hepsi herkese açık, Türkçe ve İngilizce. Üçü önümüzdeki günleri gösteriyor, altısı geçmişteki değişimi ya da yüzyıl sonunu.\n\n## Önümüzdeki günler: dalga, akıntı, toz\n\n[Dalga haritası](dalgalar.php?lang=tr), Avrupa Orta Vadeli Hava Tahminleri Merkezi’nin (ECMWF) 10 günlük tahminini 1980’den bugüne dalga kaydıyla yan yana koyuyor. 22 Aralık tahmininde Kuzey Atlantik’te büyük bir fırtına var: anlamlı dalga yüksekliği **17,8 metreye** çıkıyor. Aynı denizde yılın yalnız %1’inde aşılan düzey, ortalama 4,6 metre.\n\n[Akıntı haritası](akintilar.php?lang=tr), Akdeniz ve Karadeniz’i üç saatte bir, dünya okyanusunu günlük gösteriyor. Arkasındaki uzun seri çarpıcı: ekvatoral Pasifik’te yüzey suyu normalde batıya akar. 2026’nın ilk on bir ayında ise ortalama saniyede **10 cm doğuya** aktı. 1993’te başlayan seride yıllık ortalaması doğuya dönen tek diğer yıl, büyük El Niño yılı 1997.\n\n{{chart:akinti}}\n\n[Toz ve duman haritası](aerosol.php?lang=tr), çöl tozunun beş gün içinde nereye taşınacağını gösteriyor. 2016–2025 ortalamasında Akdeniz’in üzerindeki toz, dünya ortalamasının yaklaşık **3,5 katı**.\n\n## Yüzyıl sonu: limanlarda deniz seviyesi\n\n[Deniz seviyesi haritası](denizseviyesi.php?lang=tr), IPCC projeksiyonlarını 210 liman ve boğaza indiriyor. Orta salım senaryosunda 2100 için orta tahmin, limanların yarısında 55 santimin üzerinde. Ama fark büyük: Göteborg’da 32, İstanbul’da 48, Mersin’de 52, Bangkok’ta **168 santim**. Farkın bir nedeni kıyının kendisi: bazı limanlarda zemin çöküyor, bazılarında yükseliyor.\n\n{{chart:deniz}}\n\nİstanbul için olası aralık 20–81 santim. Tek bir sayıya değil, aralığa bakmak gerekiyor.\n\n## Limanların havası\n\n[Liman havası haritası](limanhava.php?lang=tr), işlek limanlarda üç kirleticiyi her gün izliyor. Verisi hazır 108 limandan 89’u, 2025’te azot dioksitte Dünya Sağlık Örgütü’nün günlük kılavuz değerini dört günden fazla aştı; örgüt yılda en çok 3–4 aşım öneriyor. İstanbul’da **189**, Singapur’da 352, Hong Kong’da 364 gün.\n\n{{chart:hava}}\n\nBu değerler ölçüm değil, model sonucu ve yalnız gemileri değil, bütün kenti yansıtıyor.\n\n## Fırtınalar ve yangınlar\n\n[Tropikal fırtına haritası](firtinalar.php?lang=tr) 1980’den bugüne bütün fırtına izlerini içeriyor. 2026’da toplam fırtına enerjisi 1991–2020 ortalamasının **%31** üzerinde. Bu, 1980’den beri en yüksek beşinci değer; en yükseği 1992’de.\n\n[Yangın haritası](yanginlar.php?lang=tr) ise beklenmedik bir şey söylüyor: 19 Aralık’a kadar dünyada yangınlardan salınan karbon **1.353 milyon ton**; 2003’ten beri aynı dönemin en düşüğü. Endonezya bu tablonun dışında: 199 milyon tonla üçüncü en yüksek yılını yaşıyor.\n\n## Denizde yaşam ve geçim\n\n[Balıkçılık haritası](balikcilik.php?lang=tr), takip sinyali yayan teknelerin nerede avlandığını gösteriyor. 2024’te Papua Yeni Gine sularındaki balıkçılık saatinin **%91**’i, Gine sularındakinin %94’ü yabancı bayraklı teknelere ait. Türkiye’de bu pay %5’in altında.\n\n[Mangrov haritası](mangrov.php?lang=tr) da yaygın kanıyı sınıyor. Dünyanın toplam mangrov alanı 1985’ten 2025’e neredeyse değişmedi: 14,7 milyon hektar, fark belirsizlik payının içinde. Ama ülkeler ayrışıyor: Endonezya 204.000, Myanmar 146.000 hektar kaybetti; Avustralya 140.000, Hindistan 118.000 hektar kazandı.\n\n## Bilmeniz gerekenler\n\nHaritalar başka kurumların verisini kullanıyor: ECMWF, Copernicus, IPCC, NOAA, Global Fishing Watch, Sea Around Us ve Global Mangrove Watch. GOMD bu verileri bir araya getiriyor, bölge ve yıl özetlerini hesaplıyor. Dalga ve toz tahminleri seyir kararı için yeterli değil; ulusal uyarıları izleyin. Deniz seviyesi projeksiyonları buz tabakalarının hızlı çöküşünü ve fırtına kabarmasını içermiyor. Balıkçılık verisi takip sinyali yaymayan küçük tekneleri görmüyor. 2026 fırtına ve yangın değerleri yıl bitmeden kesinleşmez. Her sayfanın altında kaynak ve yöntem açıklaması var."
+ },
+ "en": {
+  "kicker": "New on GOMD",
+  "title": "Nine new maps on GOMD: a Pacific current has reversed, and the sea at Bangkok could rise 168 cm",
+  "dek": "Waves, currents, storms, dust, fires, port air, fishing, mangroves and sea level. All are open to everyone. We opened each one and asked its data a single question.",
+  "body": "GOMD has added nine interactive maps. All are open to everyone, in Turkish and English. Three show the days ahead and six show past change or the end of the century.\n\n## The days ahead: waves, currents, dust\n\nThe [wave map](dalgalar.php?lang=en) places the 10-day forecast of the European Centre for Medium-Range Weather Forecasts (ECMWF) beside a wave record going back to 1980. The forecast of 22 December shows a major storm in the North Atlantic, with significant wave height reaching **17.8 metres**. In the same ocean, the level exceeded only 1% of the year averages 4.6 metres.\n\nThe [current map](akintilar.php?lang=en) shows the Mediterranean and Black Sea every three hours and the world ocean daily. The long series behind it is striking. Surface water in the equatorial Pacific normally flows west. In the first eleven months of 2026 it flowed **east at 10 cm per second** on average. In a series that starts in 1993, the only other year with an eastward mean is 1997, the year of a major El Niño.\n\n{{chart:akinti}}\n\nThe [dust and smoke map](aerosol.php?lang=en) shows where desert dust will travel over five days. On average in 2016–2025, there was about **3.5 times** as much dust over the Mediterranean as over the world as a whole.\n\n## The end of the century: sea level at ports\n\nThe [sea-level map](denizseviyesi.php?lang=en) brings IPCC projections down to 210 ports and straits. Under intermediate emissions, the median projection for 2100 is above 55 centimetres at half of them. The spread is wide: 32 at Gothenburg, 48 at Istanbul, 52 at Mersin and **168 centimetres** at Bangkok. One reason is the coast itself, which is sinking at some ports and rising at others.\n\n{{chart:deniz}}\n\nFor Istanbul the likely range is 20–81 centimetres. The range matters more than any single number.\n\n## Air at the ports\n\nThe [port air map](limanhava.php?lang=en) follows three pollutants every day at busy ports. Of the 108 ports with data so far, 89 exceeded the World Health Organization’s daily guideline for nitrogen dioxide on more than four days in 2025; the organization recommends no more than 3–4 a year. Istanbul had **189** such days, Singapore 352 and Hong Kong 364.\n\n{{chart:hava}}\n\nThese values are model results, not measurements, and they reflect the whole city, not only ships.\n\n## Storms and fires\n\nThe [tropical storm map](firtinalar.php?lang=en) holds every storm track since 1980. Total storm energy in 2026 is **31%** above the 1991–2020 average. That is the fifth-highest value since 1980; the highest was in 1992.\n\nThe [fire map](yanginlar.php?lang=en) says something unexpected. Up to 19 December, fires worldwide released **1,353 million tonnes** of carbon, the lowest for that period since 2003. Indonesia is the exception, with 199 million tonnes and its third-highest year.\n\n## Life and livelihoods at sea\n\nThe [fishing map](balikcilik.php?lang=en) shows where vessels that broadcast tracking signals are fishing. In 2024 foreign-flagged vessels accounted for **91%** of fishing hours in the waters of Papua New Guinea and 94% in those of Guinea. In Türkiye the share is below 5%.\n\nThe [mangrove map](mangrov.php?lang=en) tests a common belief. The world’s total mangrove area barely changed between 1985 and 2025: 14.7 million hectares, with the difference inside the margin of uncertainty. But countries diverge. Indonesia lost 204,000 hectares and Myanmar 146,000, while Australia gained 140,000 and India 118,000.\n\n## What you should know\n\nThe maps use data from other institutions: ECMWF, Copernicus, the IPCC, NOAA, Global Fishing Watch, Sea Around Us and Global Mangrove Watch. GOMD brings these data together and calculates the summaries by region and year. Wave and dust forecasts are not sufficient for navigation; follow national warnings. The sea-level projections leave out rapid ice-sheet collapse and storm surge. The fishing data do not see small vessels that broadcast no signal. Storm and fire values for 2026 are not final until the year ends. Each page explains its sources and methods."
+ },
+ "charts": [
+  {
+   "id": "deniz",
+   "type": "bar",
+   "x": [
+    "Bangkok",
+    "Manila",
+    "New Orleans",
+    "Houston",
+    "Rotterdam",
+    "Şanghay",
+    "Mersin",
+    "İstanbul",
+    "Vancouver",
+    "Göteborg"
+   ],
+   "x_en": [
+    "Bangkok",
+    "Manila",
+    "New Orleans",
+    "Houston",
+    "Rotterdam",
+    "Shanghai",
+    "Mersin",
+    "Istanbul",
+    "Vancouver",
+    "Gothenburg"
+   ],
+   "unit": "cm",
+   "title_tr": "Seçilmiş limanlarda deniz seviyesi: 2050 ve 2100 orta tahmini",
+   "title_en": "Sea level at selected ports: median projection for 2050 and 2100",
+   "y_tr": "1995–2014 ortalamasına göre, cm",
+   "y_en": "relative to the 1995–2014 average, cm",
+   "series": [
+    {
+     "name_tr": "2050",
+     "name_en": "2050",
+     "data": [
+      73,
+      46,
+      49,
+      41,
+      25,
+      20,
+      21,
+      19,
+      9,
+      13
+     ],
+     "color": "#7a8691"
+    },
+    {
+     "name_tr": "2100",
+     "name_en": "2100",
+     "data": [
+      168,
+      112,
+      112,
+      94,
+      60,
+      55,
+      52,
+      48,
+      33,
+      32
+     ],
+     "color": "#0b4f6c"
+    }
+   ],
+   "link": "denizseviyesi.php?",
+   "source_tr": "IPCC AR6 projeksiyonları (Garner ve ark. 2021), orta salım senaryosu SSP2-4.5, göreli deniz seviyesi (gösterge: ar6_rsl_ssp245_median_cm).",
+   "source_en": "IPCC AR6 projections (Garner et al. 2021), intermediate-emissions scenario SSP2-4.5, relative sea level (indicator: ar6_rsl_ssp245_median_cm)."
+  },
+  {
+   "id": "akinti",
+   "type": "line",
+   "x": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "unit": "cm/sn",
+   "title_tr": "Ekvatoral Pasifik’te doğu-batı yüzey akıntısı, yıllık ortalama, 1993–2026",
+   "title_en": "East–west surface current in the equatorial Pacific, annual mean, 1993–2026",
+   "y_tr": "cm/sn; eksi değer batıya akış",
+   "y_en": "cm/s; negative means westward flow",
+   "series": [
+    {
+     "name_tr": "Akıntı",
+     "name_en": "Current",
+     "data": [
+      -22.6,
+      -23.7,
+      -39.7,
+      -33.7,
+      4.1,
+      -45.6,
+      -36.4,
+      -31.5,
+      -27.6,
+      -16.8,
+      -31.9,
+      -27.8,
+      -34.8,
+      -23.2,
+      -40.9,
+      -30.1,
+      -18.2,
+      -42.2,
+      -31.7,
+      -24.7,
+      -31.5,
+      -22.6,
+      -6.4,
+      -41.2,
+      -35.5,
+      -24.0,
+      -28.0,
+      -39.6,
+      -35.7,
+      -34.6,
+      -14.7,
+      -41.6,
+      -33.1,
+      10.0
+     ],
+     "color": "#c2410c"
+    },
+    {
+     "name_tr": "Sıfır",
+     "name_en": "Zero",
+     "data": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "color": "#7a8691"
+    }
+   ],
+   "link": "akintilar.php?",
+   "source_tr": "Copernicus GlobCurrent; uydu altimetrisi ve ERA5 rüzgârı (gösterge: cmcur_u_total_ms). 2026: Ocak–Kasım. Yıllık ortalama GOMD hesabı.",
+   "source_en": "Copernicus GlobCurrent; satellite altimetry and ERA5 winds (indicator: cmcur_u_total_ms). 2026: January–November. Annual means are GOMD calculations."
+  },
+  {
+   "id": "hava",
+   "type": "bar",
+   "x": [
+    "Hong Kong",
+    "Singapur",
+    "Şanghay",
+    "Tokyo",
+    "Busan",
+    "İstanbul",
+    "New York",
+    "Rotterdam",
+    "Los Angeles",
+    "Hamburg",
+    "Le Havre"
+   ],
+   "x_en": [
+    "Hong Kong",
+    "Singapore",
+    "Shanghai",
+    "Tokyo",
+    "Busan",
+    "Istanbul",
+    "New York",
+    "Rotterdam",
+    "Los Angeles",
+    "Hamburg",
+    "Le Havre"
+   ],
+   "unit": "gün",
+   "title_tr": "Limanlarda azot dioksidin DSÖ kılavuzunu aştığı gün sayısı, 2025",
+   "title_en": "Days in 2025 with nitrogen dioxide above the WHO guideline at ports",
+   "y_tr": "gün",
+   "y_en": "days",
+   "series": [
+    {
+     "name_tr": "Aşım günü",
+     "name_en": "Days above guideline",
+     "data": [
+      364,
+      352,
+      345,
+      323,
+      240,
+      189,
+      183,
+      138,
+      72,
+      18,
+      0
+     ],
+     "color": "#0b4f6c"
+    }
+   ],
+   "link": "limanhava.php?",
+   "source_tr": "Copernicus CAMS modeli, liman yakınındaki yaklaşık 40 km’lik hücre (gösterge: gomd_port_no2_who_exceedance_days). Kılavuz: günlük ortalama 25 µg/m³.",
+   "source_en": "Copernicus CAMS model, grid cell of about 40 km near each port (indicator: gomd_port_no2_who_exceedance_days). Guideline: daily mean of 25 µg/m³."
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · ECMWF",
+   "url": "https://gomd.pirireis.edu.tr/dalgalar.php",
+   "title_tr": "Dalgalar",
+   "title_en": "Waves",
+   "sum_tr": "10 günlük tahmin ve 1980’den bugüne dalga iklimi.",
+   "sum_en": "A 10-day forecast and wave climate since 1980.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-16",
+   "source": "GOMD · Copernicus Marine",
+   "url": "https://gomd.pirireis.edu.tr/akintilar.php",
+   "title_tr": "Yüzey akıntıları",
+   "title_en": "Surface currents",
+   "sum_tr": "Akdeniz ve Karadeniz’de üç saatte bir, dünyada günlük.",
+   "sum_en": "Every three hours in the Mediterranean and Black Sea, daily worldwide.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · Copernicus CAMS",
+   "url": "https://gomd.pirireis.edu.tr/aerosol.php",
+   "title_tr": "Toz ve duman",
+   "title_en": "Dust and smoke",
+   "sum_tr": "5 günlük tahmin; 2003’ten bugüne ülke ve denizler.",
+   "sum_en": "A 5-day forecast; countries and seas since 2003.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · IPCC AR6",
+   "url": "https://gomd.pirireis.edu.tr/denizseviyesi.php",
+   "title_tr": "Limanlarda deniz seviyesi",
+   "title_en": "Sea level at ports",
+   "sum_tr": "210 liman ve boğaz, 2150’ye kadar.",
+   "sum_en": "210 ports and straits to 2150.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · Copernicus CAMS",
+   "url": "https://gomd.pirireis.edu.tr/limanhava.php",
+   "title_tr": "Limanlarda hava kalitesi",
+   "title_en": "Air quality at ports",
+   "sum_tr": "PM2.5, NO₂ ve SO₂, günlük.",
+   "sum_en": "PM2.5, NO₂ and SO₂, daily.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · NOAA IBTrACS",
+   "url": "https://gomd.pirireis.edu.tr/firtinalar.php",
+   "title_tr": "Tropikal fırtınalar",
+   "title_en": "Tropical storms",
+   "sum_tr": "1980’den bugüne bütün izler.",
+   "sum_en": "Every track since 1980.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · CAMS GFAS, GWIS",
+   "url": "https://gomd.pirireis.edu.tr/yanginlar.php",
+   "title_tr": "Yangınlar ve karbon",
+   "title_en": "Fires and carbon",
+   "sum_tr": "2003’ten bugüne, her gün yenilenir.",
+   "sum_en": "Since 2003, updated daily.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · Global Fishing Watch, Sea Around Us",
+   "url": "https://gomd.pirireis.edu.tr/balikcilik.php",
+   "title_tr": "Balıkçılık",
+   "title_en": "Fishing",
+   "sum_tr": "Kim, nerede avlanıyor?",
+   "sum_en": "Who fishes where?",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "GOMD · Global Mangrove Watch",
+   "url": "https://gomd.pirireis.edu.tr/mangrov.php",
+   "title_tr": "Mangrov ormanları",
+   "title_en": "Mangrove forests",
+   "sum_tr": "1985–2025, ülke ülke.",
+   "sum_en": "1985–2025, by country.",
+   "kicker_tr": "Harita",
+   "kicker_en": "Map"
+  }
+ ],
+ "data_note_tr": "Bütün sayılar 22 Aralık 2026’da GOMD göstergelerinden hesaplandı. Deniz seviyesi 1995–2014 ortalamasına göredir (SSP2-4.5). Akıntı bölgesi, göstergedeki ekvatoral Pasifik kutusudur. Toz, 2016–2025 yıllık optik kalınlık ortalamasıdır; dünya değeri kara ve denizi kapsar. Dalga değeri, 22 Aralık 00:00 UTC başlangıçlı tahminin 12:00 UTC adımındandır.",
+ "data_note_en": "All figures were calculated from GOMD indicators on 22 December 2026. Sea level is relative to the 1995–2014 average (SSP2-4.5). The current region is the indicator’s equatorial Pacific box. Dust is the 2016–2025 mean of annual optical depth; the world value covers land and sea. The wave value is from the 12:00 UTC step of the forecast started at 00:00 UTC on 22 December.",
+ "image": "gundem_veri/img/2026-12-22-dokuz-yeni-harita/kapak.jpg",
+ "card_tr": {
+  "headline": "GOMD’da dokuz yeni harita: okyanusu artık kendiniz izleyin.",
+  "stats": [
+   [
+    "168 cm",
+    "Bangkok’ta 2100 için orta deniz seviyesi tahmini"
+   ],
+   [
+    "189 gün",
+    "İstanbul Limanı’nda NO₂ kılavuz aşımı, 2025"
+   ]
+  ],
+  "note": "Grafik: ekvatoral Pasifik’te doğu-batı akıntısı, 1993–2026 · Copernicus GlobCurrent",
+  "chart": "akinti"
+ },
+ "card_en": {
+  "headline": "Nine new maps on GOMD: explore the ocean yourself.",
+  "stats": [
+   [
+    "168 cm",
+    "median sea-level projection for Bangkok in 2100"
+   ],
+   [
+    "189 days",
+    "above the NO₂ guideline at Istanbul port, 2025"
+   ]
+  ],
+  "note": "Chart: east–west current in the equatorial Pacific, 1993–2026 · Copernicus GlobCurrent",
+  "chart": "akinti"
+ },
+ "share_tr": {
+  "short": "GOMD’da dokuz yeni harita açıldı: dalga, akıntı, toz, fırtına, yangın, liman havası, deniz seviyesi, balıkçılık ve mangrov. Hepsi ücretsiz ve herkese açık.",
+  "hashtags": "#Okyanus #AçıkVeri #GOMD"
+ },
+ "share_en": {
+  "short": "Nine new maps on GOMD: waves, currents, dust, storms, fires, port air, sea level, fishing and mangroves. All free and open to everyone.",
+  "hashtags": "#Ocean #OpenData #GOMD"
+ }
+}
