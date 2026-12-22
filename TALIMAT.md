@@ -72,7 +72,9 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
 
 ## Kurallar
 
-- `id` biçimi: `YYYY-AA-GG-kisa-ad` (küçük harf, rakam, tire); `date` aynı gün; `sira`: 1.
+- `id` biçimi: `YYYY-AA-GG-kisa-ad` (küçük harf, rakam, tire); `date` aynı gün.
+- `sira`: **en son yazı her zaman en üstte olmalı.** Site gün içinde küçük numarayı üste koyar. Günün ilk yazısına 50 ver,
+  sonraki her yazıya bir eksiğini (49, 48…). Aynı güne ait yazıların `sira` değerine `arsiv/` klasöründen bak.
 - Biçim örnekleri: `arsiv/` klasöründeki yazılar. Hesap örneği: `arac/ornek_hesap/`.
 - Haber sitelerinden 15 kelimeden uzun alıntı yok; fotoğraf yok (yalnız kendi grafiklerimiz).
 - Hakem sürecindeki makalelerden, dergi adlarından, yazar adlarından söz etme.
