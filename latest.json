@@ -1,64 +1,221 @@
 {
- "id": "2026-12-24-gemi-yakiti-isinma",
+ "id": "2026-12-24-bering-denizi-balik",
  "date": "2026-12-24",
  "schema": 1,
- "sira": 50,
+ "sira": 49,
  "tr": {
-  "kicker": "Denizcilik ve iklim",
-  "title": "Temiz gemi yakıtının ısıtıcı etkisi üç kat büyük olabilir; ölçümlerde ise iz henüz belirsiz",
-  "dek": "Yeni bir model çalışması, 2020’deki kükürt sınırının dünyayı sanılandan fazla ısıttığını savunuyor. Denizlerin üzerindeki sülfat gerçekten azaldı, ama en yoğun gemi yollarının bulunduğu Kuzey Atlantik’te bu düşüş 2020’den önce başlamıştı.",
-  "body": "Gemiler 2020’den beri çok daha az kükürtlü yakıt kullanıyor. Uluslararası Denizcilik Örgütü’nün (IMO) kuralı hava kirliliğini azaltmak için kondu ve gemilerin kükürt dioksit salımını yaklaşık **%80** düşürdü. Ama kükürdün bir yan etkisi vardı: havada oluşan sülfat parçacıkları bulutları parlatıyor, güneş ışığının bir bölümünü uzaya geri yolluyordu. Parçacıklar azalınca bu serinletici perde de inceldi.\n\nPerde ne kadar inceldi? 3 Aralık’ta yayımlanan bir çalışma, iklim modellerinin bu etkiyi küçümsediğini savunuyor.\n\n## Aynı kükürt, on kat fazla parçacık\n\nÇalışmayı Exeter ve Leeds üniversiteleri ile İngiltere Meteoroloji Ofisi’nden araştırmacılar yaptı. Uçakla gemi dumanında alınan ölçümler, bacadan çıkan sülfat parçacıklarının modellerde varsayılandan daha küçük ve daha çok olduğunu gösteriyor. Küçük ve çok sayıda parçacık, aynı miktar kükürtle bulutları daha fazla parlatır.\n\nAraştırmacılar modeli buna göre ayarlayınca kuralın ısıtıcı etkisi metrekarede 0,10 watttan **0,19–0,41 watta** çıktı. Güncellenmiş deneylerde ulaşılan değer en çok **0,31** watt. Basında geçen “dört kat” ifadesi bu aralığın en üst ucuna denk geliyor; 0,31’e göre etki yaklaşık üç kat.\n\n{{chart:zorlama}}\n\nBu büyüklüğü anlamak için bir karşılaştırma yaptık. Havadaki karbondioksitin 2019’dan 2025’e artışı, yaklaşık **0,20 watt** ek ısınma etkisi yarattı. Yani yeni hesap doğruysa, gemi yakıtındaki tek bir kural altı yıllık CO₂ artışından daha fazla ısı eklemiş olabilir. Önemli bir fark var: kural bir kez uygulandı, CO₂ ise her yıl birikmeye devam ediyor.\n\nBunun derece karşılığı ne? İklim Değişikliği Paneli’nin (IPCC) orta duyarlılık değeriyle kaba bir hesap, eski tahmin için 0,05 °C, 0,31 watt için **0,14 °C** veriyor. Bu bizim hesabımız; çalışmanın bulgusu değil.\n\n## Denizlerin üzerinde sülfat gerçekten azaldı\n\nÖlçümlere dayanan Copernicus verisinde dünya denizlerinin üzerindeki sülfat, 2021–2025’te 2015–2019’a göre **%8,2** daha az. Düşüş yalnız eski eğilimin devamı da değil: 2020 öncesi gidişin **%6,4** altında.\n\n{{chart:sulfat}}\n\nBuraya kadar tablo kuralla uyumlu. Bölgelere inince karışıyor.\n\n## En yoğun yolda fark görünmüyor\n\nDünyanın en işlek gemi yollarından bazıları Kuzey Atlantik’te ve Kuzey Denizi’nde. Bu bölgelerde sülfat %14 ve %21 azaldı. Ne var ki düşüş 2020’de başlamadı. Avrupa ve Kuzey Amerika’da havadaki sülfat 2003’ten beri iniyordu; 2021–2025 değerleri bu inişin devamında, ondan ayrılmıyor.\n\n{{chart:bolgeler}}\n\nEğilimden asıl kopuş Hint Okyanusu’nda (%10,6) ve Güney Atlantik’te (%7,1). Buralarda sülfat 2020’den önce artıyordu, sonra geriledi. Gemi yakıtı bunun nedenlerinden biri olabilir, ama karadaki santrallerin ve yangınların payını bu veriyle ayıramıyoruz.\n\n## Verinin görmediği kural\n\nDaha temel bir sorun da var. Kullandığımız ürün, uydunun ölçtüğü toplam parçacık miktarını bir modelle türlere ayırıyor. Belgelerine göre modelin salım envanteri 2010’da bitiyor, sonrası bir senaryoyla uzatılıyor. Yani model 2020 kuralını büyük olasılıkla bilmiyor; değişimi ancak uydunun gördüğü toplam üzerinden, dolaylı olarak yakalayabiliyor.\n\nBu yüzden sonucumuz iki yönlü. Veri, denizlerin üzerinde serinletici perdenin inceldiğini destekliyor. Ama bunun ne kadarının gemilerden geldiğini ve yeni tahminin doğru olup olmadığını gösteremiyor.\n\n## Bu, kirli yakıta dönelim demek mi?\n\nÇalışmadan böyle bir sonuç çıkmıyor. Kükürt sınırı limanlarda ve kıyılarda solunan havayı temizlemek için kondu. Kükürt perdesi ısınmayı durdurmuyordu, bir bölümünü gizliyordu; parçacıklar havada birkaç gün kalırken CO₂ yüzyıllarca kalıyor. Bulgunun asıl sonucu, son yıllardaki hızlı ısınmanın bir bölümünün buradan gelmiş olabileceği.\n\n## Neyi söyleyemiyoruz\n\nÇalışma tek bir iklim modeline dayanıyor; başka modeller farklı sonuç verebilir. Parçacık boyutu tek bir uçuş kampanyasındaki ölçümlerle sınandı. Bizim sülfat verimizde bulut yok, yalnız parçacık var; asıl etki ise bulutlarda. Eğilim hesabı 17 yıla dayanıyor. 2021–2025 beş yıllık kısa bir dönem ve salgının, yangınların ve Asya’daki temiz hava önlemlerinin etkisini de taşıyor. Derece hesabımız etkinin onlarca yıl içinde ulaşacağı kabaca düzeyi verir; bugüne kadar gerçekleşen ısınma bundan az olmalı."
+  "kicker": "Balıkçılık ve iklim",
+  "title": "Bering Denizi yeniden soğudu, ama Arktik morina geri gelmedi",
+  "dek": "2026’da doğu Bering Denizi’nin tabanı 2013’ten beri en soğuk yılını yaşadı. NOAA’nın 33 yıllık dip trolü verisi, balık topluluğunun buna rağmen eski soğuk yıllarına dönmediğini gösteriyor.",
+  "body": "Alaska ile Rusya arasındaki Bering Denizi, dünyanın en büyük beyaz et balıkçılıklarından birini besliyor. Burada deniz tabanındaki soğuk su, hangi balığın nerede yaşayacağını belirleyen görünmez bir sınır gibi çalışır. Kuzeyin balıkları soğuk suda kalır, güneyinkiler bu suya girmekten kaçınır.\n\nHokkaido Üniversitesi’nin öncülük ettiği yeni bir çalışma, bu denizde 1993–2023 arasında 58 balık grubunu inceledi. Çalışma 30 yılı normal, soğuk ve sıcak olarak üçe ayırıyor ve ısınmayla birlikte topluluğun kuzey–güney ve sığ–derin yönünde yeniden dizildiğini buluyor. Soğuk dönemin simge türü Arktik morina, sıcak döneminki Pasifik okyanus levreği.\n\nÇalışma 2023’te bitiyor. Biz aynı araştırmanın ham verisini 2026’ya kadar çektik ve sonraki soruyu sorduk: deniz yeniden soğuyunca balıklar da geri geliyor mu?\n\n## 2026: on üç yılın en soğuk tabanı\n\nNOAA her yaz aynı istasyonlarda trol çekip hem balığı tartıyor hem dip suyunun sıcaklığını ölçüyor. Ortalama dip sıcaklığı 2019’da 4,5 °C’ye çıkmıştı; bu yaz **1,9 °C**’ye indi. Dip suyunun 2 °C ya da altında olduğu istasyonların payı 2018’de sıfırdı, bu yıl **%57**. Bu, 2012’den beri en yüksek pay.\n\nYani 2026, sıcaklık bakımından eski soğuk yıllara benziyor.\n\n{{chart:soguk}}\n\n## Soğuk su var, Arktik morina yok\n\nArktik morina, yağlı küçük bir balık; fokların ve deniz kuşlarının önemli besini. 2003–2012’de istasyonların ortalama **%15**’inde yakalanıyordu, 2010’da %37’sinde. 2021 ve 2022’de tek bir tane bile çıkmadı. 2026’da oran yalnız **%2**.\n\nSorun, soğuk istasyonların azlığı değil. Bu yaz dip suyu sıfır derece ya da altında olan 48 istasyondan yalnız 5’inde Arktik morina vardı. Benzer soğuklukta olan 2007 ve 2008’de bu istasyonların %80’inden fazlasında çıkıyordu. Uygun su geri geldi, balık onu henüz doldurmadı.\n\n## Topluluğu sıcaklık değil, zaman ayırıyor\n\nTek tür yanıltabilir. Bu yüzden düzenli yakalanan 33 türün birlikte oluşturduğu tabloyu karşılaştırdık. 2026’ya en çok benzeyen yıllar, soğuk 2007–2012 değil, hemen önceki **2024 ve 2025** çıktı.\n\n{{chart:benzer}}\n\nBütün yılları ikişer ikişer karşılaştırınca da aynı sonuç çıkıyor. İki yılın balık topluluğu arasındaki fark, aralarındaki sıcaklık farkıyla ilişkili değil (korelasyon 0,00). Aradan geçen yıl sayısıyla ise belirgin biçimde ilişkili (0,65). Topluluk her yılın sıcaklığına göre ileri geri salınmıyor; yavaş yavaş başka bir yere kayıyor.\n\nBu, sıcaklığın önemsiz olduğu anlamına gelmiyor. Tek tek bakınca Arktik morina sıcak yıllarda belirgin biçimde azalıyor, yılan balığına benzeyen yılan yayını (Lycodes palearis) artıyor. Ama 33 türün yalnız 8’inde böyle bir ilişki gördük.\n\n## Balıkçılık için tablo karışık\n\nTicari açıdan en önemli tür Alaska mezgiti. Birim alandaki miktarı 2026’da 2003–2012 ortalamasının **%39** üzerinde; soğuk yıl ona zarar vermiş görünmüyor. Buna karşılık sarı yüzgeçli dil %24, Alaska pisisi %21, kaya dili %14 daha az. Pasifik morinası da biraz altında.\n\n{{chart:turler}}\n\nToplam ağırlık ise neredeyse aynı kalıyor. 2026’da birim alandaki balık, 2003–2012 ortalamasından yaklaşık %6 fazla. Denizdeki balık azalmadı, bileşimi değişti. Bu da avlanan türe göre kazananı ve kaybedeni değiştiriyor.\n\n## Küçük bir uyarı: “soğuk dönem” tam soğuk değil\n\nÇalışmanın soğuk saydığı 2003–2012’nin ilk üç yılı aslında sıcaktı: 2003–2005’te dip sıcaklığı ortalama 3,5 °C, 2006–2012’de 1,6 °C. On yıllık dönemler tabloyu sadeleştiriyor, ama içlerindeki farkı saklıyor. Biz bu yüzden yılları tek tek de karşılaştırdık.\n\n## Neyi söyleyemiyoruz\n\nTrol araştırması yazın ve dipte yapılıyor; suyun ortasında ya da buzun altında yaşayan Arktik morinayı eksik sayabilir. Tür, araştırmanın kapsamadığı kuzey Bering’de duruyor olabilir. Bir soğuk yıl, bir geri dönüş için kısa bir süre. 2024’ten beri bazı istasyonlar örneklenmiyor; her yıl kullanılan 328 istasyonla tekrarlayınca Arktik morina sonucu değişmedi. Topluluğun zamanla kaymasında ısınmanın, avcılığın ve türler arası ilişkilerin payını ayırmadık. Tür tanımlamasının yıllar içinde iyileşmesi de farkın bir bölümünü açıklıyor olabilir."
  },
  "en": {
-  "kicker": "Shipping and climate",
-  "title": "Cleaner ship fuel may warm three times as much as thought, but its mark in the data is still unclear",
-  "dek": "A new modelling study argues that the 2020 sulphur limit has warmed the planet more than estimated. Sulphate over the oceans has indeed fallen, but in the North Atlantic, home to some of the busiest shipping lanes, the decline began well before 2020.",
-  "body": "Since 2020 ships have burned fuel with far less sulphur. The International Maritime Organization (IMO) rule was brought in to cut air pollution, and it lowered sulphur dioxide from ships by about **80%**. But the sulphur had a side effect. The sulphate particles it formed brightened clouds and sent some sunlight back to space. With fewer particles, that cooling veil has thinned.\n\nBy how much? A study published on 3 December argues that climate models have underestimated the effect.\n\n## The same sulphur, ten times the particles\n\nThe researchers are from the universities of Exeter and Leeds and the UK Met Office. Aircraft measurements in ship exhaust show that the sulphate particles leaving the funnel are smaller and more numerous than models assume. Many small particles brighten clouds more than a few large ones made from the same sulphur.\n\nWhen the researchers adjusted their model, the warming effect of the rule rose from 0.10 watts per square metre to **0.19–0.41 watts**. Their updated experiments reach at most **0.31** watts. The “four times” quoted in the press matches the very top of the range; at 0.31 the effect is about three times larger.\n\n{{chart:zorlama}}\n\nTo put this in scale we made a comparison. The rise in carbon dioxide from 2019 to 2025 added a warming effect of about **0.20 watts**. If the new estimate is right, a single rule on ship fuel may have added more heat than six years of rising CO₂. There is an important difference: the rule took effect once, while CO₂ keeps building up every year.\n\nWhat does that mean in degrees? A rough calculation with the central sensitivity value of the Intergovernmental Panel on Climate Change (IPCC) gives 0.05 °C for the old estimate and **0.14 °C** for 0.31 watts. This is our calculation, not a finding of the study.\n\n## Sulphate over the oceans has indeed fallen\n\nIn Copernicus data, which draw on observations, sulphate over the world ocean was **8.2%** lower in 2021–2025 than in 2015–2019. Nor is this just the old trend continuing: it is **6.4%** below the path followed before 2020.\n\n{{chart:sulfat}}\n\nSo far the picture fits the rule. It gets murkier region by region.\n\n## No break in the busiest lanes\n\nSome of the world’s busiest shipping lanes cross the North Atlantic and the North Sea. Sulphate there fell by 14% and 21%. But the decline did not start in 2020. Sulphate in the air over Europe and North America had been falling since 2003, and the values for 2021–2025 simply continue that descent.\n\n{{chart:bolgeler}}\n\nThe real break from trend is in the Indian Ocean (10.6%) and the South Atlantic (7.1%). There sulphate was rising before 2020 and then fell back. Ship fuel may be one reason, but these data cannot separate it from power plants on land or from fires.\n\n## A rule the data cannot see\n\nThere is a more basic problem. The product we used takes the total amount of particles seen by satellites and splits it into types with a model. According to its documentation, the model’s emissions inventory ends in 2010 and is extended with a scenario. So the model most likely does not know about the 2020 rule. It can pick up the change only indirectly, through the satellite total.\n\nOur conclusion therefore cuts both ways. The data support the idea that the cooling veil over the oceans has thinned. They cannot show how much of that came from ships, or whether the new estimate is right.\n\n## Does this mean going back to dirty fuel?\n\nThe study does not lead there. The sulphur limit was set to clean the air people breathe in ports and along coasts. The sulphur veil was not stopping warming; it was hiding part of it. The particles last days in the air, while CO₂ lasts for centuries. What the finding does suggest is that part of the rapid warming of recent years may have come from this source.\n\n## What we cannot say\n\nThe study rests on a single climate model, and others may give different results. Particle size was tested against measurements from one flight campaign. Our sulphate data cover particles, not clouds, and the main effect is in clouds. The trend is based on 17 years. The 2021–2025 period is short and also carries the effects of the pandemic, fires and clean-air measures in Asia. Our figure in degrees is a rough level reached over decades; the warming so far should be smaller."
+  "kicker": "Fisheries and climate",
+  "title": "The Bering Sea has turned cold again, but the Arctic cod has not come back",
+  "dek": "In 2026 the floor of the eastern Bering Sea had its coldest year since 2013. NOAA trawl survey data covering 33 years show that the fish community has nevertheless not returned to its earlier cold-year state.",
+  "body": "The Bering Sea, between Alaska and Russia, supports one of the world’s largest whitefish fisheries. Cold water on the seabed here works like an invisible border that decides which fish live where. Northern fish stay in the cold water, and southern fish avoid entering it.\n\nA new study led by Hokkaido University examined 58 groups of fish in this sea from 1993 to 2023. It divides the 30 years into normal, cold and warm periods and finds that the community rearranged itself along north–south and shallow–deep lines as the sea warmed. Its emblem of the cold period is the Arctic cod; for the warm period it is the Pacific ocean perch.\n\nThe study ends in 2023. We took the raw data from the same survey up to 2026 and asked the next question: when the sea turns cold again, do the fish come back?\n\n## 2026: the coldest seabed in thirteen years\n\nEvery summer NOAA trawls the same stations, weighing the fish and measuring the temperature at the bottom. Mean bottom temperature had climbed to 4.5 °C in 2019; this summer it fell to **1.9 °C**. The share of stations with bottom water at or below 2 °C was zero in 2018 and **57%** this year, the highest since 2012.\n\nIn temperature, then, 2026 looks like the cold years of the past.\n\n{{chart:soguk}}\n\n## The cold water is there, the Arctic cod is not\n\nThe Arctic cod is a small, oily fish and an important food for seals and seabirds. In 2003–2012 it was caught at **15%** of stations on average, and at 37% in 2010. In 2021 and 2022 not one was caught. In 2026 the share was only **2%**.\n\nThe problem is not a shortage of cold stations. This summer 48 stations had bottom water at or below zero, and Arctic cod turned up at just 5 of them. In 2007 and 2008, similarly cold years, it was found at more than 80% of such stations. The right water has returned, but the fish has not yet filled it.\n\n## Time, not temperature, sets the communities apart\n\nA single species can mislead, so we compared the picture formed by 33 regularly caught species together. The years most like 2026 were not the cold years of 2007–2012 but the two just before it, **2024 and 2025**.\n\n{{chart:benzer}}\n\nComparing every pair of years gives the same answer. The difference between two years’ fish communities is unrelated to the difference in their temperature (correlation 0.00). It is clearly related to how many years lie between them (0.65). The community does not swing back and forth with each year’s temperature; it is slowly drifting somewhere else.\n\nThis does not make temperature unimportant. Taken one by one, the Arctic cod clearly declines in warm years, while the wattled eelpout, an eel-like fish, increases. But we saw such a link in only 8 of the 33 species.\n\n## A mixed picture for fisheries\n\nThe most important commercial species is walleye pollock. In 2026 its weight per unit area was **39%** above the 2003–2012 average, so the cold year does not appear to have hurt it. Yellowfin sole was 24% lower, Alaska plaice 21% and rock sole 14%. Pacific cod was also slightly lower.\n\n{{chart:turler}}\n\nTotal weight has hardly changed. Fish per unit area in 2026 was about 6% above the 2003–2012 average. There are not fewer fish in the sea; the mix is different. That changes who wins and who loses, depending on the species they catch.\n\n## A small caution: the “cold period” was not all cold\n\nThe first three years of 2003–2012, which the study treats as cold, were in fact warm: bottom temperature averaged 3.5 °C in 2003–2005 and 1.6 °C in 2006–2012. Ten-year periods simplify the picture but hide the differences inside them. That is why we also compared the years one by one.\n\n## What we cannot say\n\nThe survey is carried out in summer and on the bottom, so it may undercount Arctic cod living in mid-water or under ice. The species may be staying in the northern Bering Sea, which this survey does not cover. One cold year is a short time for a return. Some stations have not been sampled since 2024; repeating the test with the 328 stations used throughout did not change the Arctic cod result. We did not separate the roles of warming, fishing and interactions between species in the community’s drift. Better species identification over the years may also explain part of the difference."
  },
  "charts": [
   {
-   "id": "zorlama",
-   "type": "bar",
+   "id": "soguk",
+   "type": "line",
    "x": [
-    "Eski model ayarı",
-    "Yeni ayarlar, alt uç",
-    "Yeni ayarlar, güncel deneylerin üst değeri",
-    "Yeni ayarlar, üst uç",
-    "CO₂ artışı, 2019–2025"
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
    ],
-   "x_en": [
-    "Earlier model setting",
-    "New settings, low end",
-    "New settings, top of updated runs",
-    "New settings, high end",
-    "CO₂ rise, 2019–2025"
-   ],
-   "unit": "W/m²",
-   "title_tr": "Temiz gemi yakıtının ısıtıcı etkisi: eski ve yeni model hesabı",
-   "title_en": "Warming effect of cleaner ship fuel: earlier and new model estimates",
-   "y_tr": "W/m²",
-   "y_en": "W/m²",
+   "unit": "%",
+   "title_tr": "Soğuk su geri geldi, Arktik morina gelmedi",
+   "title_en": "The cold water came back; the Arctic cod did not",
+   "y_tr": "istasyonların %’si",
+   "y_en": "% of stations",
    "series": [
     {
-     "name_tr": "Isıtıcı etki",
-     "name_en": "Warming effect",
+     "name_tr": "Dip suyu 2 °C ya da altında",
+     "name_en": "Bottom water at or below 2 °C",
      "data": [
-      0.1,
-      0.19,
-      0.31,
-      0.41,
-      0.2
+      27.1,
+      48.3,
+      55.3,
+      18.7,
+      33.9,
+      19.0,
+      74.8,
+      45.6,
+      31.5,
+      15.9,
+      7.5,
+      15.8,
+      16.2,
+      49.3,
+      58.7,
+      70.1,
+      65.2,
+      56.7,
+      32.6,
+      74.6,
+      53.9,
+      23.6,
+      21.9,
+      14.9,
+      33.1,
+      0.0,
+      1.4,
+      null,
+      9.3,
+      35.1,
+      35.4,
+      29.1,
+      20.0,
+      57.0
+     ],
+     "color": "#0b4f6c"
+    },
+    {
+     "name_tr": "Arktik morina yakalanan",
+     "name_en": "Arctic cod caught",
+     "data": [
+      3.9,
+      24.5,
+      9.8,
+      0.3,
+      4.2,
+      7.0,
+      13.0,
+      5.1,
+      5.4,
+      0.0,
+      2.0,
+      5.1,
+      3.7,
+      14.6,
+      20.2,
+      22.8,
+      10.1,
+      37.4,
+      10.1,
+      26.7,
+      13.2,
+      1.4,
+      5.9,
+      14.0,
+      9.8,
+      0.0,
+      0.3,
+      null,
+      0.0,
+      0.0,
+      0.3,
+      1.2,
+      3.3,
+      2.1
      ],
      "color": "#c2410c"
     }
    ],
-   "source_tr": "Atmospheric Chemistry and Physics, 3 Aralık 2026. CO₂: NOAA küresel yıllık ortalaması, 5,35 × ln(C/C₀) ile GOMD hesabı.",
-   "source_en": "Atmospheric Chemistry and Physics, 3 December 2026. CO₂: NOAA global annual mean, GOMD calculation with 5.35 × ln(C/C₀)."
+   "source_tr": "NOAA Alaska Balıkçılık Bilim Merkezi, doğu Bering Denizi dip trolü araştırması (FOSS veritabanı). GOMD hesabı. 2020’de araştırma yapılmadı.",
+   "source_en": "NOAA Alaska Fisheries Science Center, eastern Bering Sea bottom trawl survey (FOSS database). GOMD calculation. There was no survey in 2020."
   },
   {
-   "id": "sulfat",
-   "type": "line",
+   "id": "turler",
+   "type": "bar",
    "x": [
+    "Arktik morina",
+    "Kaya dili",
+    "Alaska pisisi",
+    "Sarı yüzgeçli dil",
+    "Pasifik morinası",
+    "Alaska mezgiti"
+   ],
+   "x_en": [
+    "Arctic cod",
+    "Rock sole",
+    "Alaska plaice",
+    "Yellowfin sole",
+    "Pacific cod",
+    "Walleye pollock"
+   ],
+   "unit": "%",
+   "title_tr": "2003–2012’ye göre değişim: sıcak dönem ve 2026",
+   "title_en": "Change from 2003–2012: the warm period and 2026",
+   "y_tr": "birim alandaki av ağırlığında değişim, %",
+   "y_en": "change in catch weight per unit area, %",
+   "series": [
+    {
+     "name_tr": "2013–2023",
+     "name_en": "2013–2023",
+     "data": [
+      -95.0,
+      -34.0,
+      -20.0,
+      -4.0,
+      15.0,
+      16.0
+     ],
+     "color": "#c2410c"
+    },
+    {
+     "name_tr": "2026",
+     "name_en": "2026",
+     "data": [
+      -100.0,
+      -14.0,
+      -21.0,
+      -24.0,
+      -5.0,
+      39.0
+     ],
+     "color": "#0b4f6c"
+    }
+   ],
+   "source_tr": "NOAA Alaska Balıkçılık Bilim Merkezi, doğu Bering Denizi dip trolü araştırması (FOSS veritabanı). GOMD hesabı.",
+   "source_en": "NOAA Alaska Fisheries Science Center, eastern Bering Sea bottom trawl survey (FOSS database). GOMD calculation."
+  },
+  {
+   "id": "benzer",
+   "type": "bar",
+   "x": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
     "2003",
     "2004",
     "2005",
@@ -83,208 +240,142 @@
     "2024",
     "2025"
    ],
-   "unit": "",
-   "title_tr": "Dünya denizlerinin üzerindeki sülfat",
-   "title_en": "Sulphate over the world ocean",
-   "y_tr": "optik derinlik (× 1000)",
-   "y_en": "optical depth (× 1000)",
-   "series": [
-    {
-     "name_tr": "Sülfat",
-     "name_en": "Sulphate",
-     "data": [
-      30.5,
-      30.8,
-      32.0,
-      31.3,
-      30.9,
-      31.4,
-      31.5,
-      30.6,
-      30.4,
-      30.6,
-      30.3,
-      29.0,
-      29.9,
-      29.7,
-      30.8,
-      31.0,
-      30.0,
-      29.1,
-      27.8,
-      28.8,
-      27.6,
-      27.5,
-      27.3
-     ],
-     "color": "#0b4f6c"
-    },
-    {
-     "name_tr": "2003–2019 eğilimi",
-     "name_en": "2003–2019 trend",
-     "data": [
-      31.2,
-      31.2,
-      31.1,
-      31.0,
-      30.9,
-      30.9,
-      30.8,
-      30.7,
-      30.6,
-      30.6,
-      30.5,
-      30.4,
-      30.3,
-      30.2,
-      30.2,
-      30.1,
-      30.0,
-      29.9,
-      29.9,
-      29.8,
-      29.7,
-      29.6,
-      29.6
-     ],
-     "color": "#7a8691"
-    }
-   ],
-   "link": "dataset.php?dataset=open&indicator=cams_eac4_aod_sulphate_annual&entity=WAVE_WORLD",
-   "source_tr": "Copernicus CAMS EAC4 (gösterge: cams_eac4_aod_sulphate_annual).",
-   "source_en": "Copernicus CAMS EAC4 (indicator: cams_eac4_aod_sulphate_annual)."
-  },
-  {
-   "id": "bolgeler",
-   "type": "bar",
-   "x": [
-    "Hint Okyanusu",
-    "Güney Atlantik",
-    "Kuzey Pasifik",
-    "Güney Pasifik",
-    "Kuzey Atlantik",
-    "Kuzey Denizi",
-    "Akdeniz"
-   ],
-   "x_en": [
-    "Indian Ocean",
-    "South Atlantic",
-    "North Pacific",
-    "South Pacific",
-    "North Atlantic",
-    "North Sea",
-    "Mediterranean"
-   ],
    "unit": "%",
-   "title_tr": "2021–2025’te sülfat, 2020 öncesi eğilimin ne kadar altında?",
-   "title_en": "How far was 2021–2025 sulphate below its pre-2020 trend?",
-   "y_tr": "eğilimden sapma, %",
-   "y_en": "departure from trend, %",
+   "title_tr": "2026’daki balık topluluğu hangi yıla benziyor?",
+   "title_en": "Which year does the 2026 fish community resemble?",
+   "y_tr": "benzerlik, % (100: aynı)",
+   "y_en": "similarity, % (100: identical)",
    "series": [
     {
-     "name_tr": "Eğilimden sapma",
-     "name_en": "Departure from trend",
+     "name_tr": "Benzerlik",
+     "name_en": "Similarity",
      "data": [
-      -10.6,
-      -7.1,
-      -6.5,
-      -3.3,
-      0.7,
-      2.8,
-      6.4
+      87.7,
+      85.9,
+      87.0,
+      88.1,
+      89.3,
+      88.2,
+      91.4,
+      93.1,
+      92.7,
+      94.7,
+      95.4,
+      95.0,
+      93.9,
+      94.2,
+      93.5,
+      92.6,
+      92.7,
+      93.0,
+      93.4,
+      92.7,
+      93.1,
+      93.6,
+      93.7,
+      93.0,
+      94.2,
+      94.3,
+      94.4,
+      null,
+      94.0,
+      94.2,
+      94.7,
+      96.0,
+      95.5
      ],
      "color": "#0b4f6c"
     }
    ],
-   "source_tr": "Copernicus CAMS EAC4 (gösterge: cams_eac4_aod_sulphate_annual). Eğilim: 2003–2019. GOMD hesabı.",
-   "source_en": "Copernicus CAMS EAC4 (indicator: cams_eac4_aod_sulphate_annual). Trend: 2003–2019. GOMD calculation."
+   "source_tr": "NOAA Alaska Balıkçılık Bilim Merkezi, doğu Bering Denizi dip trolü araştırması (FOSS veritabanı). GOMD hesabı. 33 tür, Bray-Curtis benzerliği.",
+   "source_en": "NOAA Alaska Fisheries Science Center, eastern Bering Sea bottom trawl survey (FOSS database). GOMD calculation. 33 species, Bray-Curtis similarity."
   }
  ],
  "news": [
   {
-   "date": "2026-12-03",
-   "source": "Atmospheric Chemistry and Physics",
-   "url": "https://acp.copernicus.org/articles/26/17187/2026/",
-   "title_tr": "Modeller IMO 2020 kuralının ısıtıcı etkisini küçümsüyor",
-   "title_en": "Modelling studies underestimate the warming from IMO 2020",
-   "sum_tr": "Yeni ayarlarla etki 0,10’dan 0,19–0,41 W/m²’ye çıkıyor.",
-   "sum_en": "With new settings the effect rises from 0.10 to 0.19–0.41 W/m².",
+   "date": "2026-12-14",
+   "source": "Hokkaido University",
+   "url": "https://www.hokudai.ac.jp/news/2026/12/post-2537.html",
+   "title_tr": "Bering Denizi’nde balık topluluğu iklimle nasıl değişti?",
+   "title_en": "How fish communities in the Bering Sea changed with climate",
+   "sum_tr": "1993–2023, 58 balık grubu; normal, soğuk ve sıcak dönemler.",
+   "sum_en": "1993–2023, 58 fish groups; normal, cold and warm periods.",
    "kicker_tr": "Bilim",
    "kicker_en": "Science"
   },
   {
-   "date": "2026-12-23",
-   "source": "NewsNation (Yahoo)",
-   "url": "https://www.yahoo.com/news/science/articles/cleaner-ship-fuels-may-warm-054220516.html",
-   "title_tr": "Temiz gemi yakıtı dünyayı sanılandan fazla ısıtıyor olabilir",
-   "title_en": "Cleaner ship fuels may warm Earth more than thought",
-   "sum_tr": "Haber, etkinin dört kata kadar büyük olabileceğini yazıyor.",
-   "sum_en": "The report says the effect could be up to four times larger.",
+   "date": "2026-12-16",
+   "source": "Japan.co.jp",
+   "url": "https://japan.co.jp/e/reports/hokkaido-university-bering-sea-fish-communities-climate-change-research-2026.html",
+   "title_tr": "Bering Denizi’nin altında otuz yıllık değişim",
+   "title_en": "Thirty years of change beneath the Bering Sea",
+   "sum_tr": "Çalışmanın ayrıntılı özeti.",
+   "sum_en": "A detailed summary of the study.",
    "kicker_tr": "Haber",
    "kicker_en": "News"
   },
   {
-   "date": "2019",
-   "source": "Atmospheric Chemistry and Physics",
-   "url": "https://acp.copernicus.org/articles/19/3515/2019/",
-   "title_tr": "CAMS yeniden analizi nasıl üretiliyor?",
-   "title_en": "How the CAMS reanalysis is made",
-   "sum_tr": "Uydu ölçümleri ve kullanılan salım envanteri.",
-   "sum_en": "Satellite measurements and the emissions inventory used.",
-   "kicker_tr": "Yöntem",
-   "kicker_en": "Method"
+   "date": "2026-08-07",
+   "source": "NOAA Fisheries",
+   "url": "https://www.fisheries.noaa.gov/alaska/science-data/near-real-time-temperatures-2026-bering-sea-bottom-trawl-survey",
+   "title_tr": "2026 dip trolü araştırmasında sıcaklıklar",
+   "title_en": "Temperatures from the 2026 bottom trawl survey",
+   "sum_tr": "Soğuk havuz: dip suyunun 2 °C ya da altında olduğu alan.",
+   "sum_en": "Cold pool: the area where bottom water is at or below 2 °C.",
+   "kicker_tr": "Resmî",
+   "kicker_en": "Official"
   },
   {
-   "date": "2026",
-   "source": "NOAA",
-   "url": "https://gml.noaa.gov/ccgg/trends/global.html",
-   "title_tr": "Küresel ortalama CO₂",
-   "title_en": "Global mean CO₂",
-   "sum_tr": "2019’da 410,1, 2025’te 425,6 ppm.",
-   "sum_en": "410.1 ppm in 2019 and 425.6 ppm in 2025.",
-   "kicker_tr": "Veri",
-   "kicker_en": "Data"
+   "date": "2026-02-04",
+   "source": "SeafoodSource",
+   "url": "https://www.seafoodsource.com/news/supply-trade/bering-sea-surveys-show-positive-signs-for-pollock-and-snow-crab",
+   "title_tr": "2025 araştırması: mezgit ve kar yengeci",
+   "title_en": "The 2025 survey: pollock and snow crab",
+   "sum_tr": "2025’te mezgit miktarı bir yılda %30 düşmüştü.",
+   "sum_en": "Pollock had fallen 30% in a year in 2025.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
   }
  ],
- "data_note_tr": "Sülfat: CAMS EAC4, 550 nm optik derinlik, deniz alanı ortalaması. Eğilim 2003–2019 yıllık değerlerine doğrusal uydurmadır; sapma, 2021–2025 ortalamasının aynı yıllar için uzatılan eğilime oranıdır. CO₂ etkisi: 5,35 × ln(425,63/410,08) W/m². Derece karşılığı: etki × 1,8 °C / 3,93 W/m² (IPCC AR6 geçici iklim tepkisi ve CO₂’nin iki katına çıkmasının etkisi).",
- "data_note_en": "Sulphate: CAMS EAC4, optical depth at 550 nm, mean over sea areas. The trend is a linear fit to annual values for 2003–2019; the departure is the 2021–2025 mean relative to that trend extended to the same years. CO₂ effect: 5.35 × ln(425.63/410.08) W/m². Conversion to degrees: effect × 1.8 °C / 3.93 W/m² (IPCC AR6 transient climate response and the effect of doubled CO₂).",
- "image": "gundem_veri/img/2026-12-24-gemi-yakiti-isinma/kapak.jpg",
+ "data_note_tr": "NOAA FOSS veritabanı, 24 Aralık 2026’da indirildi. Doğu Bering Denizi standart alanı (tabaka 10–62), yılda 330–356 istasyon; 1993–2026, 2020 hariç. Miktar, bir km²’ye düşen av ağırlığının istasyon ortalamasıdır; türün çıkmadığı istasyonlar sıfır sayılır. Topluluk benzerliği, istasyonların %3’ünden fazlasında görülen 31 tür ile Arktik morina ve Pasifik okyanus levreğinin dördüncü kök dönüşümlü yıllık ortalamalarından Bray-Curtis yöntemiyle hesaplandı. Korelasyonlar Spearman; permütasyon testinde yıl farkı için p = 0,001, sıcaklık farkı için p = 0,43. Kaya dili, iki türün ve tür düzeyinde ayrılmamış kayıtların toplamıdır.",
+ "data_note_en": "NOAA FOSS database, downloaded on 24 December 2026. Standard eastern Bering Sea area (strata 10–62), 330–356 stations a year; 1993–2026 without 2020. Amounts are the station mean of catch weight per km²; stations without the species count as zero. Community similarity uses the Bray-Curtis method on fourth-root annual means of 33 species that occur regularly, including the Arctic cod and the Pacific ocean perch. Correlations are Spearman; in a permutation test p = 0.001 for the gap in years and p = 0.43 for the gap in temperature. Rock sole combines two species and records not separated to species.",
+ "image": "gundem_veri/img/2026-12-24-bering-denizi-balik/kapak.jpg",
  "card_tr": {
-  "headline": "Temiz gemi yakıtının ısıtıcı etkisi sanılanın üç katı olabilir.",
+  "headline": "Bering Denizi yeniden soğudu, ama Arktik morina geri gelmedi.",
   "stats": [
    [
-    "0,31 W/m²",
-    "yeni model deneylerinde en yüksek etki; eski hesap 0,10"
+    "%2",
+    "Arktik morina yakalanan istasyonlar, 2026; 2003–2012’de %15"
    ],
    [
-    "−%8,2",
-    "denizlerin üzerindeki sülfat, 2021–2025; 2015–2019’a göre"
+    "%57",
+    "dip suyu 2 °C ya da altında olan istasyonlar; 2018’de 0"
    ]
   ],
-  "note": "Grafik: dünya denizlerinin üzerindeki sülfat · Copernicus CAMS",
-  "chart": "sulfat"
+  "note": "Grafik: soğuk dip suyu ve Arktik morina, 1993–2026 · NOAA",
+  "chart": "soguk"
  },
  "card_en": {
-  "headline": "Cleaner ship fuel may warm the planet three times as much as thought.",
+  "headline": "The Bering Sea has turned cold again, but the Arctic cod has not come back.",
   "stats": [
    [
-    "0.31 W/m²",
-    "top of the updated model runs; earlier figure 0.10"
+    "2%",
+    "stations with Arctic cod in 2026; 15% in 2003–2012"
    ],
    [
-    "−8.2%",
-    "sulphate over the oceans, 2021–2025 against 2015–2019"
+    "57%",
+    "stations with bottom water at or below 2 °C in 2026; zero in 2018"
    ]
   ],
-  "note": "Chart: sulphate over the world ocean · Copernicus CAMS",
-  "chart": "sulfat"
+  "note": "Chart: cold bottom water and Arctic cod, 1993–2026 · NOAA",
+  "chart": "soguk"
  },
  "share_tr": {
-  "short": "Temiz gemi yakıtının ısıtıcı etkisi sanılanın üç katı olabilir. Denizlerin üzerindeki sülfat %8 azaldı, ama ne kadarının gemilerden geldiği belirsiz.",
-  "hashtags": "#Denizcilik #İklim #GOMD"
+  "short": "Bering Denizi’nin tabanı 2013’ten beri en soğuk yılını yaşadı, ama Arktik morina geri gelmedi: istasyonların yalnız %2’sinde yakalandı, eskiden %15’ti.",
+  "hashtags": "#Balıkçılık #İklim #GOMD"
  },
  "share_en": {
-  "short": "Cleaner ship fuel may warm the planet three times as much as thought. Sulphate over the oceans is down 8%, but how much of that is due to ships is unclear.",
-  "hashtags": "#Shipping #Climate #GOMD"
+  "short": "The Bering Sea floor had its coldest year since 2013, but the Arctic cod has not come back: it was caught at just 2% of stations, down from 15%.",
+  "hashtags": "#Fisheries #Climate #GOMD"
  }
 }
