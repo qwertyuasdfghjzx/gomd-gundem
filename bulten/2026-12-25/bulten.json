@@ -1,0 +1,397 @@
+{
+ "schema": 1,
+ "id": "2026-12-25",
+ "no": 1,
+ "from": "2026-12-19",
+ "to": "2026-12-25",
+ "range_tr": "19–25 Aralık 2026",
+ "range_en": "19–25 December 2026",
+ "ozet_id": "2026-12-25-haftanin-deniz-gundemi",
+ "items": [
+  {
+   "id": "2026-12-25-haftanin-deniz-gundemi",
+   "date": "2026-12-25",
+   "img": "k-2026-12-25-haftanin-deniz-gundemi.jpg",
+   "tr": {
+    "kicker": "Haftanın özeti",
+    "title": "Haftanın deniz gündemi: vurulan tankerler, rekor El Niño, eksilen deniz buzu",
+    "dek": "Basra açıklarından Romanya kıyısına gemiler hedefte. Pasifik’te ısınma ölçülen bütün haftaları geçti; deniz buzu ortalamanın 3 milyon km² altında. Haftanın haberlerini veriyle sınadık.",
+    "stats": [
+     [
+      "3,6 °C",
+      "El Niño bölgesinde sapma; eski haftalık rekor 3,0"
+     ],
+     [
+      "22",
+      "gemilere yönelik olay, 14–20 Aralık"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Week in review",
+    "title": "The week at sea: tankers hit, a record El Niño and shrinking sea ice",
+    "dek": "Ships are under fire from the waters off Basra to the coast of Romania. Warming in the Pacific has passed every week on record, and sea ice is 3 million km² below average. We tested the week’s news against the data.",
+    "stats": [
+     [
+      "3.6 °C",
+      "anomaly in the El Niño region; old weekly record 3.0"
+     ],
+     [
+      "22",
+      "incidents against ships, 14–20 December"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-okyanus-karbon-yontem",
+   "date": "2026-12-24",
+   "img": "k-2026-12-24-okyanus-karbon-yontem.jpg",
+   "tr": {
+    "kicker": "Karbon döngüsü",
+    "title": "Okyanus ne kadar karbon emiyor? Cevap, suyun hangi sıcaklığını kullandığınıza bağlı",
+    "dek": "Aynı gemi ölçümlerinden üç ayrı hesap yapınca okyanusun yıllık karbon alımı 2,90’dan 3,84 milyar tona çıkıyor. Sıcaklık seçimi, sekiz harita yöntemi arasındaki farkın iki katı kadar fark yaratıyor.",
+    "stats": [
+     [
+      "3,84",
+      "milyar ton karbon/yıl, iki düzeltmeyle (2014–2023)"
+     ],
+     [
+      "2,90",
+      "milyar ton karbon/yıl, yaygın hesapla"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Carbon cycle",
+    "title": "How much carbon does the ocean absorb? It depends on which water temperature you use",
+    "dek": "Three calculations from the same ship measurements put the ocean’s yearly carbon uptake anywhere from 2.90 to 3.84 billion tonnes. The choice of temperature matters twice as much as the choice among eight mapping methods.",
+    "stats": [
+     [
+      "3.84",
+      "billion tonnes of carbon a year with both corrections (2014–2023)"
+     ],
+     [
+      "2.90",
+      "billion tonnes of carbon a year, usual calculation"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-bering-denizi-balik",
+   "date": "2026-12-24",
+   "img": "k-2026-12-24-bering-denizi-balik.jpg",
+   "tr": {
+    "kicker": "Balıkçılık ve iklim",
+    "title": "Bering Denizi yeniden soğudu, ama Arktik morina geri gelmedi",
+    "dek": "2026’da doğu Bering Denizi’nin tabanı 2013’ten beri en soğuk yılını yaşadı. NOAA’nın 33 yıllık dip trolü verisi, balık topluluğunun buna rağmen eski soğuk yıllarına dönmediğini gösteriyor.",
+    "stats": [
+     [
+      "%2",
+      "Arktik morina yakalanan istasyonlar, 2026; 2003–2012’de %15"
+     ],
+     [
+      "%57",
+      "dip suyu 2 °C ya da altında olan istasyonlar; 2018’de 0"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Fisheries and climate",
+    "title": "The Bering Sea has turned cold again, but the Arctic cod has not come back",
+    "dek": "In 2026 the floor of the eastern Bering Sea had its coldest year since 2013. NOAA trawl survey data covering 33 years show that the fish community has nevertheless not returned to its earlier cold-year state.",
+    "stats": [
+     [
+      "2%",
+      "stations with Arctic cod in 2026; 15% in 2003–2012"
+     ],
+     [
+      "57%",
+      "stations with bottom water at or below 2 °C in 2026; zero in 2018"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-24-gemi-yakiti-isinma",
+   "date": "2026-12-24",
+   "img": "k-2026-12-24-gemi-yakiti-isinma.jpg",
+   "tr": {
+    "kicker": "Denizcilik ve iklim",
+    "title": "Temiz gemi yakıtının ısıtıcı etkisi üç kat büyük olabilir; ölçümlerde ise iz henüz belirsiz",
+    "dek": "Yeni bir model çalışması, 2020’deki kükürt sınırının dünyayı sanılandan fazla ısıttığını savunuyor. Denizlerin üzerindeki sülfat gerçekten azaldı, ama en yoğun gemi yollarının bulunduğu Kuzey Atlantik’te bu düşüş 2020’den önce başlamıştı.",
+    "stats": [
+     [
+      "0,31 W/m²",
+      "yeni model deneylerinde en yüksek etki; eski hesap 0,10"
+     ],
+     [
+      "−%8,2",
+      "denizlerin üzerindeki sülfat, 2021–2025; 2015–2019’a göre"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Shipping and climate",
+    "title": "Cleaner ship fuel may warm three times as much as thought, but its mark in the data is still unclear",
+    "dek": "A new modelling study argues that the 2020 sulphur limit has warmed the planet more than estimated. Sulphate over the oceans has indeed fallen, but in the North Atlantic, home to some of the busiest shipping lanes, the decline began well before 2020.",
+    "stats": [
+     [
+      "0.31 W/m²",
+      "top of the updated model runs; earlier figure 0.10"
+     ],
+     [
+      "−8.2%",
+      "sulphate over the oceans, 2021–2025 against 2015–2019"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-pasifik-akintisi-1997",
+   "date": "2026-12-23",
+   "img": "k-2026-12-23-pasifik-akintisi-1997.jpg",
+   "tr": {
+    "kicker": "Pasifik",
+    "title": "Pasifik’te ekvator akıntısı tersine döndü: 2.461 veri serisi 1997’yi gösteriyor",
+    "dek": "Normalde batıya akan su Nisan’dan beri doğuya akıyor; 1997’den bu yana ilk kez bu kadar uzun ve o yıldan daha hızlı. GOMD’da iki yılı da kapsayan 50 göstergeyi taradık: 2026’ya en çok benzeyen yıl 1997, ama benzerlik tropiklerde güçlü, Akdeniz’de yok.",
+    "stats": [
+     [
+      "35 cm/sn",
+      "doğuya akış, Ekim 2026; 1993’ten beri en yüksek"
+     ],
+     [
+      "26 cm/sn",
+      "1997’deki zirve"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Pacific",
+    "title": "The Pacific’s equatorial current has reversed, and 2,461 data series point to 1997",
+    "dek": "Water that normally flows west has been flowing east since April, for longer than in any year since 1997 and faster than it did then. We scanned the 50 GOMD indicators that cover both years. 1997 is the year most like 2026, but the likeness is strong in the tropics and absent in the Mediterranean.",
+    "stats": [
+     [
+      "35 cm/s",
+      "eastward flow, October 2026, the highest since 1993"
+     ],
+     [
+      "26 cm/s",
+      "the peak in 1997"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-dokuz-yeni-harita",
+   "date": "2026-12-22",
+   "img": "k-2026-12-22-dokuz-yeni-harita.jpg",
+   "tr": {
+    "kicker": "GOMD’da yeni",
+    "title": "GOMD’da dokuz yeni harita: Pasifik’te akıntı yön değiştirdi, Bangkok’ta deniz 168 santim yükselebilir",
+    "dek": "Dalgalar, akıntılar, fırtınalar, toz, yangın, liman havası, balıkçılık, mangrovlar ve deniz seviyesi. Hepsi herkese açık. Her birini açıp verisine tek bir soru sorduk.",
+    "stats": [
+     [
+      "168 cm",
+      "Bangkok’ta 2100 için orta deniz seviyesi tahmini"
+     ],
+     [
+      "189 gün",
+      "İstanbul Limanı’nda NO₂ kılavuz aşımı, 2025"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "New on GOMD",
+    "title": "Nine new maps on GOMD: a Pacific current has reversed, and the sea at Bangkok could rise 168 cm",
+    "dek": "Waves, currents, storms, dust, fires, port air, fishing, mangroves and sea level. All are open to everyone. We opened each one and asked its data a single question.",
+    "stats": [
+     [
+      "168 cm",
+      "median sea-level projection for Bangkok in 2100"
+     ],
+     [
+      "189 days",
+      "above the NO₂ guideline at Istanbul port, 2025"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-marmara-musilaj",
+   "date": "2026-12-22",
+   "img": "k-2026-12-22-marmara-musilaj.jpg",
+   "tr": {
+    "kicker": "Marmara",
+    "title": "Marmara’da müsilaj yeniden: bu kez deniz olağandışı sıcak değil, kirlilik ise yerinde duruyor",
+    "dek": "Gemlik’te balıkçılar ağ atamıyor. Uydu verisi, Marmara yüzeyinin bu ay normaline yakın olduğunu gösteriyor. Müsilajın üç tetikleyicisinden insanın denetleyebildiği tek etkende, atık su arıtımında, dört yılda alınan yol 0,7 puan.",
+    "stats": [
+     [
+      "+0,5 °C",
+      "yüzeyin normalden farkı, 11 Kasım – 20 Aralık 2026"
+     ],
+     [
+      "+0,7 puan",
+      "ileri arıtılan evsel atık su payındaki artış, 2021–2025"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Sea of Marmara",
+    "title": "Mucilage is back in the Sea of Marmara: the water is not unusually warm, and pollution has not moved",
+    "dek": "Fishers in Gemlik cannot cast their nets. Satellite data show the surface of the Sea of Marmara close to normal this month. Of the three triggers of mucilage, wastewater treatment is the only one people control, and it gained 0.7 points in four years.",
+    "stats": [
+     [
+      "+0.5 °C",
+      "surface vs normal, 11 Nov – 20 Dec 2026"
+     ],
+     [
+      "+0.7 points",
+      "rise in share of wastewater with advanced treatment, 2021–2025"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-deniz-ustu-ruzgar",
+   "date": "2026-12-22",
+   "img": "k-2026-12-22-deniz-ustu-ruzgar.jpg",
+   "tr": {
+    "kicker": "Deniz enerjisi",
+    "title": "Ørsted Baltık’taki santralden çıkıyor: AB’nin deniz üstü rüzgârda hedefi için dokuz kat hız gerek",
+    "dek": "Danimarkalı şirket Polonya’daki 1 GW’lık Baltica 3’ün yarısını satıyor. AB son beş yılda yılda ortalama 1,4 GW kurdu; ülkelerin 2030 hedefi yılda yaklaşık 13 GW istiyor. Çin aynı sürede Avrupa’nın 2,8 katını ekledi.",
+    "stats": [
+     [
+      "1,4 GW",
+      "AB’de yılda eklenen kapasite, 2021–2025"
+     ],
+     [
+      "12,9 GW",
+      "2030 hedefi için yılda gereken"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Ocean energy",
+    "title": "Ørsted leaves a Baltic wind farm: the EU must build nine times faster to meet its offshore goal",
+    "dek": "The Danish company is selling its half of the 1 GW Baltica 3 project in Poland. The EU added 1.4 GW a year on average over the past five years; governments’ 2030 goal needs about 13 GW a year. China added 2.8 times as much as Europe in the same period.",
+    "stats": [
+     [
+      "1.4 GW",
+      "added per year in the EU, 2021–2025"
+     ],
+     [
+      "12.9 GW",
+      "needed per year for the 2030 goal"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-karbon-yutaklari-el-nino",
+   "date": "2026-12-21",
+   "img": "k-2026-12-21-karbon-yutaklari-el-nino.jpg",
+   "tr": {
+    "kicker": "Karbon ve iklim",
+    "title": "“Koruma kalkanı” çöküyor mu? El Niño’da kara yutağı zayıflıyor, okyanus dayanıyor",
+    "dek": "Okyanus ve kara, salımların yarısına yakınını 1960’lardan beri emiyor; bu pay düşmedi. Ama El Niño yıllarında kara yutağı belirgin zayıflıyor. Türkiye’nin altı kıyı kentinde ise El Niño ile kış yağışı arasında anlamlı bir ilişki bulamadık.",
+    "stats": [
+     [
+      "%48,4",
+      "salımların okyanus ve kara tarafından emilen payı, 2016–2025"
+     ],
+     [
+      "%48,0",
+      "aynı pay, 1960’larda"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Carbon and climate",
+    "title": "Is Earth’s “protective shield” collapsing? In El Niño years the land sink weakens and the ocean holds",
+    "dek": "The ocean and land have absorbed close to half of emissions since the 1960s, and that share has not fallen. But the land sink weakens markedly in El Niño years. In six Turkish coastal cities we found no significant link between El Niño and winter rainfall.",
+    "stats": [
+     [
+      "48.4%",
+      "share of emissions absorbed by ocean and land, 2016–2025"
+     ],
+     [
+      "48.0%",
+      "the same share in the 1960s"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-peru-hamsi-el-nino",
+   "date": "2026-12-21",
+   "img": "k-2026-12-21-peru-hamsi-el-nino.jpg",
+   "tr": {
+    "kicker": "Balıkçılık",
+    "title": "El Niño dünyanın en büyük tek tür avını vurdu; balık unu bir yılda %56 pahalandı",
+    "dek": "Peru, kuzey-orta kıyısında ikinci anchoveta sezonunu açmadı. 1950’den bu yana kıyının en sıcak olduğu altı yılın beşinde av düştü, ama toparlanma süresi bir yıldan onlarca yıla kadar değişti.",
+    "stats": [
+     [
+      "%25",
+      "Peru’da ilk sezon kotasının avlanabilen kısmı, 2026"
+     ],
+     [
+      "−%90",
+      "El Niño yılı 1983’te Peru’nun anchoveta avındaki düşüş"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Fisheries",
+    "title": "El Niño has hit the world’s largest single-species fishery, and fishmeal costs 56% more",
+    "dek": "Peru did not open its second anchoveta season off the north-central coast. Catches fell in five of the six warmest years on that coast since 1950, but recovery has taken anything from one year to decades.",
+    "stats": [
+     [
+      "25%",
+      "share of Peru’s first-season quota caught, 2026"
+     ],
+     [
+      "−90%",
+      "fall in Peru’s anchoveta catch in El Niño year 1983"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-abd-konteyner-akini",
+   "date": "2026-12-21",
+   "img": "k-2026-12-21-abd-konteyner-akini.jpg",
+   "tr": {
+    "kicker": "Deniz ticareti",
+    "title": "ABD’ye konteyner akını: artışın %95’i yeni vergi listesindeki 14 ekonomiden",
+    "dek": "Los Angeles Limanı yıllık rekora koşuyor; sektör bunu kısmen yeni vergilerden önce mal yığmaya bağlıyor. Gümrük verisi bu açıklamayla uyumlu, ama artışın yaklaşık yarısı geçen yılki düşük düzeyden geliyor.",
+    "stats": [
+     [
+      "+%20,5",
+      "listedeki 14 ekonomiden gelen yük, Ekim 2026, yıllık"
+     ],
+     [
+      "+%3,4",
+      "diğer bütün ülkelerden gelen yük, aynı dönem"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Seaborne trade",
+    "title": "US container surge: 95% of the rise comes from 14 economies on the new tariff list",
+    "dek": "The Port of Los Angeles is heading for an annual record, which the industry partly puts down to stockpiling before new tariffs. Customs data fit that explanation, but about half of the rise reflects a weak month a year earlier.",
+    "stats": [
+     [
+      "+20.5%",
+      "cargo from the 14 listed economies, October 2026, year on year"
+     ],
+     [
+      "+3.4%",
+      "cargo from all other countries, same period"
+     ]
+    ]
+   }
+  }
+ ]
+}

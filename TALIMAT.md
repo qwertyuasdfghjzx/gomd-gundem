@@ -70,6 +70,19 @@ denetler ve geçerliyse yayımlar. Geçersiz bir dosya yayımlanmaz.
    `latest.json`, `arsiv/<id>.json`, `img/<id>/` klasöründeki kapak ve kart görselleri ve `tarama/<tarih>.md`.
    Yazı gönderilmeyen günlerde de tarama dosyasını, nedenini yazarak it.
 
+## Haftalık bülten (her cuma, haftanın özeti yazısı yayımlandıktan sonra)
+
+`arac/bulten.py`, o gün dahil son 7 günün bütün yazılarından iki sütunlu, arkalı önlü tek yaprak (A4) TR ve EN PDF üretir.
+
+1. `pip install --break-system-packages segno pypdf pillow playwright`; Chromium yoksa `playwright install chromium`.
+2. `python3 arac/bulten.py <YYYY-AA-GG>` (cumanın tarihi). `TAMAM` yazmalı. Araç metin ya da sayı üretmez; yazıların başlık, özet ve kart sayılarını kullanır.
+3. İki PDF'in iki yüzüne de bak: taşan, kesilen ya da üst üste binen yazı olmamalı.
+4. `bulten/` klasörünü tek commit ile `main` dalına it. Sunucu 20 dakikada bir `bulten/index.json` dosyasına bakar, sha256 denetiminden sonra
+   https://gomd.pirireis.edu.tr/bulten.php sayfasında yayımlar ve cuma 15.00'ten sonra yalnız onaylamış abonelere e-posta gönderir.
+5. E-postası gitmiş bir sayının başlığını değiştirme; yalnız açık bir hata varsa yeniden üret (sayı numarası aynı kalır).
+
+Haftanın özeti `id`'si `<tarih>-haftanin-deniz-gundemi` olmalı; bülten onu manşet yapar. Özet yoksa bülten yine üretilir, manşet boş kalır.
+
 ## Kurallar
 
 - `id` biçimi: `YYYY-AA-GG-kisa-ad` (küçük harf, rakam, tire); `date` aynı gün.

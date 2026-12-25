@@ -1,0 +1,26 @@
+{
+ "issues": [
+  {
+   "id": "2026-12-25",
+   "no": 1,
+   "files": {
+    "bulten.json": "f8b9a304c3ed34773d9393b155a69c65b4aa76e3b5ae00a7eed6cc39422660cb",
+    "gomd-bulten-2026-12-25-en.pdf": "9edaf5e44e3ebafae2087a94edca306f2e1e029327bc9d3b795014306f809eed",
+    "gomd-bulten-2026-12-25-tr.pdf": "0b3f268826ab80d74997e5e1a846a9a339294aaaa0f34b56ee5608a2b4b30ef9",
+    "k-2026-12-21-abd-konteyner-akini.jpg": "ff483718af1d13672696bc5435e9ee0c867f224b9cb60ccb0fda7ff85a4658e4",
+    "k-2026-12-21-karbon-yutaklari-el-nino.jpg": "4541c8b4d56ea4080324b997bf9adc82002cc9deb06fac7a1864d33cbcbf2e29",
+    "k-2026-12-21-peru-hamsi-el-nino.jpg": "4ac024f13b9228d38520d957d9abd256daff3fa0f1f8e338cab6a8256ed7d7a7",
+    "k-2026-12-22-deniz-ustu-ruzgar.jpg": "d2306e8af025223e0b2fb49660eec1fad0cb5aae24191f21fc2a90a878722d39",
+    "k-2026-12-22-dokuz-yeni-harita.jpg": "65a8f94010603485b66e09b6c1d8410ca230517e2da060fa355c7a0ff06efdb5",
+    "k-2026-12-22-marmara-musilaj.jpg": "33165984327b723ea53e2c2ea97e329554f0abed6e46e5187c5fbf1a91a535df",
+    "k-2026-12-23-pasifik-akintisi-1997.jpg": "d735eaef258d35ab6bcc5ad51054453b4c3966eadb5d5d835a50c7f2676f66ce",
+    "k-2026-12-24-bering-denizi-balik.jpg": "5d3ad953bab9b560cdb0dc9bf89ab8aed9ec40f59edac18b197c1188abf21100",
+    "k-2026-12-24-gemi-yakiti-isinma.jpg": "3f72ddb97c1bafad14b568245acea333640a6c06b87418aab84b234b6c45c247",
+    "k-2026-12-24-okyanus-karbon-yontem.jpg": "bd79a7e43609c27d55cb4633a836af7e3b17ebdd8f76026982eb60ef1450708c",
+    "k-2026-12-25-haftanin-deniz-gundemi.jpg": "aad4be3e72fe54dc3d888a03540ea9541ddc70465119815e9bee4345233c5793",
+    "onizleme-en.jpg": "272107f1998a38f19bcb617108aca08e48742f0863419d479c3f18e446041ada",
+    "onizleme-tr.jpg": "810902489e5ff730e4fd7cd703d427377e6ee6a3d20623570876ed175671816d"
+   }
+  }
+ ]
+}
