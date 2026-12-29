@@ -1,0 +1,331 @@
+{
+ "id": "2026-12-29-golge-filo-kablolar",
+ "date": "2026-12-29",
+ "schema": 1,
+ "sira": 50,
+ "tr": {
+  "kicker": "Denizcilik ve güvenlik",
+  "title": "Gölge filo Faroe kablosunun başında: listede 655 gemi var, kasıt kararı ise başka bir gemiye",
+  "dek": "Faroe açığında dolaşan iki tanker de İngiltere’nin yaptırım listesinde. Liste 2025’te 431 gemi büyüdü, 2026’da yavaşladı. Baltık’ta gemi şüphelisi olan 5 kablo olayında mahkeme yalnız bir kez kasıt buldu; o gemi listede yok.",
+  "body": "Faroe Adaları açığında iki tanker, 25–27 Aralık arasında aynı noktada günlerce zikzak çizdi. Bölgeden İngiltere’ye uzanan SHEFA-2 fiber kablosu geçiyor. Gemi takip firmalarına göre iki tanker 28 Aralık’ta konum sinyallerini kapattı. Kabloda hasar bildirilmedi. İngiltere Savunma Bakanlığı yalnız genel bir açıklama yaptı: kritik deniz altı altyapısını korumayı ciddiye aldığını, operasyonlar hakkında yorum yapmadığını söyledi.\n\nGemilerin tam olarak ne yaptığını açık veriyle sınayamıyoruz: gemi takip (AIS) verisi açık değil ve haberler bile gemilerin kablonun tam üstünden geçip geçmediği konusunda ayrışıyor. Ama iki soruyu resmî kayıtlarla sınayabiliyoruz: gölge filo ne kadar büyüdü ve kablo olaylarında gemiler hakkında ne kanıtlandı?\n\n## İki tanker de İngiltere’nin listesinde\n\nİngiltere Dışişleri Bakanlığı’nın 23 Aralık tarihli yaptırım dosyasına baktık. **Listiga** 15 Ekim 2025’te, **Prisma** 24 Şubat 2026’da Rusya yaptırımları kapsamında listeye alınmış. Prisma için kayıtta Sierra Leone bayrağı ve 2005 yapımı petrol tankeri bilgisi var. AB listesinde olup olmadıklarını resmî bir kayıtta doğrulayamadık.\n\nAynı dosyada Rusya rejimi altında toplam **655 gemi** var. Bunların **337**’si petrol tankeri. Yapım yılı belli olan 444 geminin ortanca yapım yılı **2006**; yani tipik gemi 20 yaşında.\n\n{{chart:ingiltere}}\n\nListenin büyük kısmı 2025’te oluştu: **431** gemi o yıl eklendi. 2026’da ise yalnız **114** gemi eklendi.\n\n## AB’de de aynı yavaşlama\n\nAB’nin liman ve hizmet yasağı listesi benzer bir yol izliyor. Resmî açıklamalara göre 2025’teki adımlarla **526** gemi eklendi; Mayıs 2025’teki 17. paket tek başına 189 gemiyle listeyi 342’ye çıkardı. 2026’daki üç paketle eklenen gemi sayısı ise **161**. 17 Aralık’taki 22. paketle AB toplamı Komisyon’a göre **735’in üzerinde**.\n\n{{chart:ab_paketler}}\n\nToplamlar tam örtüşmüyor, çünkü bazı gemiler listeden çıkarılıyor: 20. pakette 11 gemi çıkarıldı, 22. paketteki çıkarılanların sayısı açıklanmadı.\n\n## Kablolarda ne kanıtlandı?\n\nEkim 2023’ten bu yana Baltık’ta bir geminin şüpheli olduğu **5** kablo ve boru hattı olayını mahkeme ve resmî kurum kararlarıyla derledik.\n\n{{chart:davalar}}\n\nYalnız birinde mahkeme kasıt buldu: 31 Aralık 2025’te Finlandiya Körfezi’nde iki telekom kablosuna zarar veren **Fitburg**. Helsinki Bölge Mahkemesi 5 Kasım’da kaptana 3 yıl 6 ay, lostromoya 2 yıl 10 ay hapis verdi; karar kesinleşmedi. Fitburg bir yük gemisi ve İngiltere’nin listesinde yok.\n\nGölge filoyla ilişkilendirilen tek gemi **Eagle S**. 2024 Noel’inde Estlink 2 enerji kablosunu ve telekom kablolarını kopardı; olaydan sonra, Temmuz 2025’te İngiltere’nin listesine alındı. Ama savcılık kasıt değil, bozuk çapa vincini bilerek yola çıkmaktan doğan ihmal iddia etti. Bölge mahkemesi davayı yargı yetkisi olmadığı gerekçesiyle düşürdü; istinaf mahkemesi Ağustos 2026’da bu kararı bozdu ve dava yeniden açıldı.\n\nOcak 2025’te Letonya–İsveç kablosunu koparan Vezhen için İsveç savcılığı sabotaj olmadığını, kaza olduğunu açıkladı. 2024’te iki kabloyu koparan Çin’e ait dökme yük gemisi Yi Peng 3 için İsveç kaza kurumu kastın kesin olarak belirlenemediğini yazdı. 2023’teki Balticconnector boru hattı olayında Hong Kong’daki dava sürüyor.\n\nYani veriler şunu söylüyor: listelenen gemi sayısı hızla büyüdü, ama kablo olaylarında suçlanan gemilerin çoğu bu listede değil. Mahkemede kasıt kanıtlanan tek dava da bir gölge filo tankerine ait değil.\n\n## Neyi söyleyemiyoruz\n\nFaroe’deki tankerlerin hareketini bağımsız olarak doğrulayamadık; bilgiler gazete haberlerine ve takip firmalarına dayanıyor. İngiltere dosyası yalnız bugün listede olan gemileri gösterir; çıkarılanlar sayıma girmez. Gemilerin üçte birinde yapım yılı yok. AB toplamlarını resmî açıklamalardan aldık, gemi gemi saymadık. Beş olaylık küçük bir örnekten genel bir oran çıkarılamaz; bazı soruşturmalar sürüyor ve kararlar kesinleşmedi. Bir geminin listede olmaması, olayla ilgisiz olduğu anlamına gelmez."
+ },
+ "en": {
+  "kicker": "Shipping and security",
+  "title": "The shadow fleet at the Faroe cable: 655 ships are listed, yet the one intent ruling hit another vessel",
+  "dek": "Both tankers loitering off the Faroes are on the UK sanctions list. The list grew by 431 ships in 2025 and slowed in 2026. In 5 Baltic cable incidents with a suspect ship, a court found intent only once, and that ship is not on the list.",
+  "body": "Off the Faroe Islands, two tankers zigzagged in the same spot for days between 25 and 27 December. The SHEFA-2 fibre cable runs from the islands to Britain through the area. According to ship-tracking firms, both tankers switched off their location signals on 28 December. No damage to the cable has been reported. The UK Ministry of Defence gave only a general statement: it takes the protection of undersea infrastructure seriously and does not comment on operations.\n\nWe cannot test what the ships were doing with open data: ship-tracking (AIS) data is not openly available, and even news reports disagree on whether the ships passed directly over the cable. But two questions can be tested against official records: how much has the shadow fleet grown, and what has been proven about ships in cable incidents?\n\n## Both tankers are on the UK list\n\nWe checked the UK Foreign Office sanctions file dated 23 December. **Listiga** was designated on 15 October 2025 and **Prisma** on 24 February 2026, both under the Russia sanctions regime. Prisma’s entry lists a Sierra Leone flag and a 2005-built oil tanker. We could not confirm from an official record whether they are on the EU list.\n\nThe same file holds **655 ships** under the Russia regime, of which **337** are oil tankers. For the 444 ships with a known build year, the median is **2006**: the typical vessel is 20 years old.\n\n{{chart:ingiltere}}\n\nMost of the list was built in 2025, when **431** ships were added. In 2026 only **114** were added.\n\n## The same slowdown in the EU\n\nThe EU’s port and services ban list follows a similar path. According to official statements, steps taken in 2025 added **526** vessels; the 17th package in May 2025 alone added 189, taking the list to 342. The three packages of 2026 added **161**. After the 22nd package on 17 December, the Commission puts the EU total at **over 735**.\n\n{{chart:ab_paketler}}\n\nThe totals do not add up exactly because some vessels are delisted: 11 were removed in the 20th package, and the 22nd gives no count.\n\n## What has been proven about the cables?\n\nWe compiled court and official decisions on the **5** Baltic cable and pipeline incidents since October 2023 in which a ship was suspected.\n\n{{chart:davalar}}\n\nA court found intent in only one: **Fitburg**, which damaged two telecom cables in the Gulf of Finland on 31 December 2025. On 5 November the Helsinki District Court sentenced the captain to 3 years 6 months and the boatswain to 2 years 10 months; the ruling is not final. Fitburg is a cargo ship and is not on the UK list.\n\nThe only ship linked to the shadow fleet is **Eagle S**. At Christmas 2024 it broke the Estlink 2 power cable and telecom cables; it was added to the UK list afterwards, in July 2025. But prosecutors alleged negligence, sailing with a faulty anchor winch, not intent. The district court dismissed the case for lack of jurisdiction; the Court of Appeal overturned that in August 2026 and the case was reopened.\n\nFor Vezhen, which broke a Latvia–Sweden cable in January 2025, Swedish prosecutors said it was an accident, not sabotage. For the Chinese bulk carrier Yi Peng 3, which broke two cables in 2024, Sweden’s accident investigators wrote that intent could not be determined with certainty. The Hong Kong case over the 2023 Balticconnector pipeline damage is still going on.\n\nSo the data say this: the number of listed ships grew fast, but most ships accused in cable incidents are not on these lists, and the only case where a court found intent did not involve a shadow fleet tanker.\n\n## What we cannot say\n\nWe could not independently verify the movements of the tankers off the Faroes; the information rests on press reports and tracking firms. The UK file only shows ships listed today; delisted ships are not counted. A third of the ships lack a build year. EU totals come from official statements; we did not count vessel by vessel. No general rate can be drawn from five incidents; some investigations continue and rulings are not final. A ship’s absence from a list does not mean it had nothing to do with an incident."
+ },
+ "charts": [
+  {
+   "id": "ingiltere",
+   "type": "line",
+   "x": [
+    "07.2024",
+    "08.2024",
+    "09.2024",
+    "10.2024",
+    "11.2024",
+    "12.2024",
+    "01.2025",
+    "02.2025",
+    "03.2025",
+    "04.2025",
+    "05.2025",
+    "06.2025",
+    "07.2025",
+    "08.2025",
+    "09.2025",
+    "10.2025",
+    "11.2025",
+    "12.2025",
+    "01.2026",
+    "02.2026",
+    "03.2026",
+    "04.2026",
+    "05.2026",
+    "06.2026",
+    "07.2026",
+    "08.2026",
+    "09.2026",
+    "10.2026",
+    "11.2026",
+    "12.2026"
+   ],
+   "unit": "gemi",
+   "title_tr": "İngiltere’nin Rusya yaptırım listesindeki gemiler",
+   "title_en": "Ships on the UK’s Russia sanctions list",
+   "y_tr": "toplam gemi (birikimli)",
+   "y_en": "total ships (cumulative)",
+   "series": [
+    {
+     "name_tr": "Listedeki gemi sayısı",
+     "name_en": "Ships listed",
+     "data": [
+      17,
+      17,
+      37,
+      59,
+      90,
+      110,
+      110,
+      150,
+      150,
+      150,
+      267,
+      287,
+      422,
+      422,
+      493,
+      541,
+      541,
+      541,
+      541,
+      590,
+      590,
+      590,
+      590,
+      617,
+      617,
+      623,
+      623,
+      643,
+      654,
+      655
+     ],
+     "color": "#0b4f6c"
+    }
+   ],
+   "source_tr": "İngiltere Dışişleri Bakanlığı (FCDO), UK Sanctions List, 23 Aralık 2026 sürümü; Rusya yaptırım rejimi, “Ship” kayıtları, eşsiz kimlik başına bir gemi, listeye alınma tarihine göre birikimli. Listeden çıkarılan gemiler dosyada yer almaz. GOMD hesabı.",
+   "source_en": "UK Foreign, Commonwealth and Development Office (FCDO), UK Sanctions List, 23 December 2026 edition; Russia regime, “Ship” entries, one vessel per unique ID, cumulative by designation date. Delisted ships are not in the file. GOMD calculation."
+  },
+  {
+   "id": "ab_paketler",
+   "type": "bar",
+   "x": [
+    "15. paket 12.2024",
+    "16. paket 02.2025",
+    "17. paket 05.2025",
+    "18. paket 07.2025",
+    "19. paket 10.2025",
+    "Ara liste 12.2025",
+    "20. paket 04.2026",
+    "21. paket 07.2026",
+    "22. paket 12.2026"
+   ],
+   "x_en": [
+    "15th pkg 12.2024",
+    "16th pkg 02.2025",
+    "17th pkg 05.2025",
+    "18th pkg 07.2025",
+    "19th pkg 10.2025",
+    "Interim 12.2025",
+    "20th pkg 04.2026",
+    "21st pkg 07.2026",
+    "22nd pkg 12.2026"
+   ],
+   "unit": "gemi",
+   "title_tr": "AB’nin liman yasağı listesine her adımda eklenen gölge filo gemileri",
+   "title_en": "Shadow fleet vessels added to the EU port ban list at each step",
+   "y_tr": "eklenen gemi",
+   "y_en": "vessels added",
+   "series": [
+    {
+     "name_tr": "Eklenen gemi",
+     "name_en": "Vessels added",
+     "data": [
+      52,
+      74,
+      189,
+      105,
+      117,
+      41,
+      46,
+      41,
+      74
+     ],
+     "color": "#0b4f6c"
+    }
+   ],
+   "source_tr": "AB Konseyi yaptırım paketleri zaman çizelgesi ve basın açıklamaları; Avrupa Komisyonu 20. ve 22. paket duyuruları. Brüt eklemeler; 20. pakette 11 gemi listeden çıkarıldı, 22. pakette çıkarılan sayısı açıklanmadı. 14. paketteki ilk listenin sayısı resmî sayfalarda verilmiyor.",
+   "source_en": "Council of the EU sanctions timeline and press releases; European Commission notices on the 20th and 22nd packages. Gross additions; 11 vessels were delisted in the 20th package, the 22nd gives no delisting count. The size of the first listing (14th package) is not given on the official pages."
+  },
+  {
+   "id": "davalar",
+   "type": "bar",
+   "x": [
+    "İlk derecede kasıt bulundu",
+    "Kaza dendi",
+    "Yargı yetkisi tartışması, dava yeniden açıldı",
+    "Kasıt belirlenemedi, süreç açık"
+   ],
+   "x_en": [
+    "Intent found at first instance",
+    "Ruled an accident",
+    "Jurisdiction dispute, case reopened",
+    "Intent undetermined, still open"
+   ],
+   "unit": "olay",
+   "title_tr": "Baltık’ta gemi şüphelisi olan kablo ve boru hattı olayları: sonuçlar",
+   "title_en": "Baltic cable and pipeline incidents with a suspect ship: outcomes",
+   "y_tr": "olay sayısı, Ekim 2023–Aralık 2026",
+   "y_en": "incidents, October 2023–December 2026",
+   "series": [
+    {
+     "name_tr": "Olay",
+     "name_en": "Incidents",
+     "data": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "color": "#c2410c"
+    }
+   ],
+   "source_tr": "GOMD derlemesi: Helsinki Bölge Mahkemesi (Eagle S, 3.10.2025), Helsinki İstinaf Mahkemesi (Ağustos 2026), Helsinki Bölge Mahkemesi (Fitburg, 5.11.2026), İsveç savcılığı (Vezhen, 3.2.2025), İsveç Kaza Araştırma Kurumu (Yi Peng 3, Nisan 2025), Hong Kong davası (Newnew Polar Bear). Aynı geminin aynı geceki birden çok hasarı tek olay sayıldı. Kararlar kesinleşmedi.",
+   "source_en": "GOMD compilation: Helsinki District Court (Eagle S, 3 Oct 2025), Helsinki Court of Appeal (August 2026), Helsinki District Court (Fitburg, 5 Nov 2026), Swedish prosecutor (Vezhen, 3 Feb 2025), Swedish Accident Investigation Authority (Yi Peng 3, April 2025), Hong Kong case (Newnew Polar Bear). Several breaks by one ship in one episode count as one incident. Rulings are not final."
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-28",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/news/uk/2026/12/28/russian-shadow-fleet-tankers-go-dark-near-north-atlantic-deep-sea-cable/",
+   "title_tr": "Rus gölge filo tankerleri Kuzey Atlantik kablosu yakınında sinyal kapattı",
+   "title_en": "Russian shadow fleet tankers go dark near North Atlantic deep-sea cable",
+   "sum_tr": "Listiga ve Prisma’nın Faroe açığındaki hareketi; Savunma Bakanlığı açıklaması.",
+   "sum_en": "Listiga and Prisma off the Faroes; Ministry of Defence statement.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-28",
+   "source": "Marine Insight",
+   "url": "https://www.marineinsight.com/shadow-fleet-tankers-shefa-2-cable-faroe/",
+   "title_tr": "İki tanker SHEFA-2 kablosu üzerinde dolaştı",
+   "title_en": "Two tankers spotted circling over the SHEFA-2 cable",
+   "sum_tr": "Kablo, rota ve hasar bildirilmediği bilgisi.",
+   "sum_en": "Cable, route and no reported damage.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-23",
+   "source": "FCDO",
+   "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv",
+   "title_tr": "İngiltere yaptırım listesi (23 Aralık 2026)",
+   "title_en": "UK Sanctions List (23 December 2026)",
+   "sum_tr": "Gemi sayımlarımızın kaynağı olan resmî dosya.",
+   "sum_en": "The official file behind our ship counts.",
+   "kicker_tr": "Veri",
+   "kicker_en": "Data"
+  },
+  {
+   "date": "2026-12-17",
+   "source": "Avrupa Komisyonu",
+   "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+   "title_tr": "AB 22. yaptırım paketini kabul etti",
+   "title_en": "EU adopts 22nd package of sanctions against Russia",
+   "sum_tr": "74 gemi daha liman yasağına alındı; toplam 735’in üzerinde.",
+   "sum_en": "74 more vessels under port ban; total over 735.",
+   "kicker_tr": "Kurum",
+   "kicker_en": "Institution"
+  },
+  {
+   "date": "2026-12-28",
+   "source": "AB Konseyi",
+   "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-packages-sanctions-since-february-2022/",
+   "title_tr": "Rusya’ya yaptırım paketlerinin zaman çizelgesi",
+   "title_en": "Timeline of sanctions packages against Russia",
+   "sum_tr": "Paketlere göre gölge filo gemi eklemeleri.",
+   "sum_en": "Shadow fleet vessel additions by package.",
+   "kicker_tr": "Kurum",
+   "kicker_en": "Institution"
+  },
+  {
+   "date": "2026-11-05",
+   "source": "Splash247",
+   "url": "https://splash247.com/finland-jails-captain-and-crew-member-over-baltic-cable-sabotage/",
+   "title_tr": "Finlandiya, kablo davasında Fitburg kaptanını ve portayı hapse mahkûm etti",
+   "title_en": "Finland jails captain and crew member over Baltic cable sabotage",
+   "sum_tr": "Mahkeme kastı kabul etti; karar kesinleşmedi.",
+   "sum_en": "Court found intent; ruling not final.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2025-10-03",
+   "source": "Helsinki Bölge Mahkemesi",
+   "url": "https://tuomioistuimet.fi/material/sites/oikeus_karajaoikeudet_helsinginkarajaoikeus/tiedotteet/spinbijpv/ratkaisutiedote_R_706-2025-12270_EN.pdf",
+   "title_tr": "Eagle S davasında karar: yargı yetkisi yok",
+   "title_en": "Eagle S ruling: no jurisdiction",
+   "sum_tr": "Suçlama ihmaldi, kasıt iddia edilmedi; dava düşürüldü.",
+   "sum_en": "Charge was negligence, no intent alleged; case dismissed.",
+   "kicker_tr": "Kurum",
+   "kicker_en": "Institution"
+  },
+  {
+   "date": "2026-09-08",
+   "source": "The Maritime Executive",
+   "url": "https://maritime-executive.com/article/tanker-anchor-dragging-case-reopened-by-helsinki-appeals-court",
+   "title_tr": "İstinaf mahkemesi Eagle S davasını yeniden açtı",
+   "title_en": "Tanker anchor-dragging case reopened by Helsinki appeals court",
+   "sum_tr": "Bölge mahkemesinin yetkisizlik kararı bozuldu.",
+   "sum_en": "The district court’s jurisdiction ruling was overturned.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-11-18",
+   "source": "Triple Frontiers",
+   "url": "https://www.triplefrontiers.com/investigations/baltic-sea-cable-cuts-investigations/",
+   "title_tr": "Baltık kablo olayları: soruşturmalar neyi kanıtladı",
+   "title_en": "Baltic Sea cable cuts: what investigators proved, 2023–26",
+   "sum_tr": "Olay tablomuz için çapraz kontrol kaynağı.",
+   "sum_en": "Cross-check source for our incident table.",
+   "kicker_tr": "Analiz",
+   "kicker_en": "Analysis"
+  }
+ ],
+ "data_note_tr": "İngiltere: FCDO UK Sanctions List CSV (rapor tarihi 23.12.2026); “Designation Type = Ship” ve rejim adı Russia olan kayıtlar, Unique ID başına bir gemi (655). Yıllara göre: 2024: 110, 2025: 431, 2026: 114. Gemi türü: 337 petrol tankeri, 31 kimyasal/ürün tankeri, 26 LNG tankeri, 249 boş. Yapım yılı 444 gemide var; ortanca 2006, %58’i 2006 ve öncesi. AB: 2025 eklemeleri 74+189+105+117+41=526; 2026: 46+41+74=161 (brüt). Kablo olayları: Newnew Polar Bear (Ekim 2023), Yi Peng 3 (Kasım 2024), Eagle S (Aralık 2024), Vezhen (Ocak 2025), Fitburg (Aralık 2025). Gemisi belirsiz olaylar (C-Lion1 Ocak 2025, Liepāja Ocak 2026) sayılmadı.",
+ "data_note_en": "UK: FCDO UK Sanctions List CSV (report date 23 Dec 2026); entries with “Designation Type = Ship” under the Russia regime, one ship per Unique ID (655). By year: 2024: 110, 2025: 431, 2026: 114. Ship type: 337 oil tankers, 31 chemical/products, 26 LNG, 249 blank. Build year known for 444; median 2006, 58% built in 2006 or earlier. EU: 2025 additions 74+189+105+117+41=526; 2026: 46+41+74=161 (gross). Cable incidents: Newnew Polar Bear (Oct 2023), Yi Peng 3 (Nov 2024), Eagle S (Dec 2024), Vezhen (Jan 2025), Fitburg (Dec 2025). Incidents without an identified ship (C-Lion1 Jan 2025, Liepāja Jan 2026) not counted.",
+ "image": "gundem_veri/img/2026-12-29-golge-filo-kablolar/kapak.jpg",
+ "card_tr": {
+  "headline": "İngiltere’nin Rusya yaptırım listesinde 655 gemi var; Baltık kablo davalarında kasıt bulunan tek gemi listede yok.",
+  "stats": [
+   [
+    "655",
+    "İngiltere’nin Rusya yaptırım listesindeki gemi"
+   ],
+   [
+    "1 / 5",
+    "gemi şüphelisi olan kablo olayında mahkemenin kasıt bulduğu"
+   ]
+  ],
+  "note": "Grafik: İngiltere listesindeki gemiler, 2024–2026 · FCDO",
+  "chart": "ingiltere"
+ },
+ "card_en": {
+  "headline": "655 ships are on the UK’s Russia sanctions list; the one ship found to have acted intentionally in a Baltic cable case is not.",
+  "stats": [
+   [
+    "655",
+    "ships on the UK’s Russia sanctions list"
+   ],
+   [
+    "1 / 5",
+    "cable incidents with a suspect ship where a court found intent"
+   ]
+  ],
+  "note": "Chart: ships on the UK list, 2024–2026 · FCDO",
+  "chart": "ingiltere"
+ },
+ "share_tr": {
+  "short": "Faroe kablosunun başındaki iki tanker de yaptırım listesinde. Liste 655 gemi; ama Baltık’taki 5 kablo olayında kasıt bulunan tek gemi listede değil.",
+  "hashtags": "#GölgeFilo #DenizAltıKablo #GOMD"
+ },
+ "share_en": {
+  "short": "Both tankers loitering at the Faroe cable are sanctioned. 655 ships are listed, yet the only ship a court found acted intentionally in 5 Baltic cable cases is not.",
+  "hashtags": "#ShadowFleet #SubseaCables #GOMD"
+ }
+}
