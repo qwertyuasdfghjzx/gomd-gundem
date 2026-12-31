@@ -1,296 +1,214 @@
 {
- "id": "2026-12-30-el-nino-deniz-canlilari",
- "date": "2026-12-30",
+ "id": "2026-12-31-dogu-akdeniz-yasasi",
+ "date": "2026-12-31",
  "schema": 1,
- "sira": 48,
+ "sira": 50,
  "tr": {
-  "kicker": "Ekosistem",
-  "title": "El Niño deniz canlılarını kuzeye taşıdı: Kaliforniya’da tropik kaplumbağa ve ahtapot kayıtları katlandı",
-  "dek": "Zeytin kaplumbağası Kaliforniya’da 2026’da 19 kez görüldü; önceki on yılın toplamı 18’di. Argonot Oregon’da ilk kez kayda geçti, pelikanlar Washington’da on yılın en yükseğinde. Kaliforniya açıkları ise sıcak ama 2015’in rekorunun altında.",
-  "body": "Rekor kıran El Niño’nun etkisi yalnız hava durumunda değil, denizdeki canlılarda da görülüyor. Kaliforniya kıyısında tropik deniz kaplumbağaları yuva yapıyor, pelikanlar her zamankinden kuzeyde. Peru’da ise binlerce deniz aslanı ve deniz kuşu öldü. Bu haberlerin çoğu bilim insanlarının gözlemlerine ve yurttaş bilimi kayıtlarına dayanıyor. Biz de iddiaların sınanabilen kısmını kayıtlarla saydık.\n\n## Kayıtlar ne diyor?\n\nHaberlerde en sık geçen kaynak iNaturalist: dünyanın her yerinden insanların fotoğrafla tür kaydı girdiği ve uzmanların doğruladığı bir platform. Platform her yıl büyüdüğü için ham sayılar yanıltıcı olabilir. Bu yüzden her türün kaydını aynı eyaletteki bütün gözlemlerin sayısına böldük.\n\n{{chart:turler}}\n\nSonuçlar haberleri büyük ölçüde destekliyor:\n\n- **Zeytin kaplumbağası** (olive ridley) Kaliforniya’da 2026’da **19** kez kaydedildi. 2016–2025 arasındaki on yılın toplamı 18’di. Gözlem sayısına oranlayınca 2026, önceki on yılın ortalamasının **3,4 katı**. ABD Ulusal Okyanus ve Atmosfer Dairesi’ne (NOAA) göre bu tür ABD’de ilk kez yuva yaptı.\n- **Argonot**, yani kabuklu açık deniz ahtapotu, Kaliforniya’da **71** kez görüldü; oranı önceki on yılın **10 katı**. Oregon’da iNaturalist’te bu yıla kadar hiç kaydı yoktu, 2026’da **12** kayıt var.\n- Tropik sularda yaşayan **sarı karınlı deniz yılanı** Kaliforniya’da **7** kez kaydedildi. 2010–2025 arasında yalnız üç kayıt vardı; ikisi 2015 El Niño’su sırasında.\n\n## Pelikanlar kuzeye kaydı\n\nHaberlere göre yüzlerce kahverengi pelikan, Seattle yakınlarındaki Puget Sound’da kışı geçiriyor; bazıları iç kesimlerde, Idaho’da bulundu. Bu tür normalde kışın güneye iner. Washington eyaletindeki kayıtlar bunu doğruluyor: 2026’da **595** kayıt var. Gözlem başına oran, 2014’ten bu yana en yüksek ve son on yılın ortalamasının **2,7 katı**.\n\n{{chart:pelikan}}\n\nBir kayıt, kuşun sağlıklı olduğunu göstermez. Kuş kurtarma kuruluşları, yüzlerce zayıf düşmüş pelikan ve murre (bir tür deniz kuşu) tedavi ettiklerini bildiriyor; nedeni balıkların daha serin ve derin sulara çekilmesi.\n\n## Deniz rekor sıcak mı?\n\nHaberlerde Kaliforniya kıyı sularının “ölçülen en sıcak” düzeyde olduğu söyleniyor. NOAA’nın aylık deniz yüzeyi sıcaklığı verisiyle Kaliforniya açıklarındaki bir kutuya baktık. Temmuz–kasım 2026 ortalaması 1991–2020’den **1,39 °C** sıcak. Bu yüksek, ama rekor değil: 2015 (+1,87 °C) ve 2014 (+1,55 °C) daha sıcaktı. Kasım ayı ise farklı: Kasım 2026’daki **+2,12 °C**, bu kutuda 1982’den bu yana en yüksek kasım değeri.\n\n{{chart:kaliforniya}}\n\nYani “rekor” ifadesi aya ve bölgeye göre doğru ya da yanlış olabilir. Hayvanların göçünü yalnız sıcaklık değil, akıntılar ve besin de belirliyor.\n\n## Peru’daki ölümler\n\nHaberlere göre Peru’da **10.000**’den fazla deniz aslanı ve **7.000** deniz kuşu öldü; çoğu açlıktan. Bu sayıyı veren resmî kurumun adını ve sayımın tarihini bulamadık, bu yüzden bağımsız olarak doğrulayamadık.\n\n## Neyi söyleyemiyoruz\n\niNaturalist kayıtları bilimsel bir sayım değildir: gözlemciler kıyıda ve kalabalık yerlerde yoğunlaşır, nadir bir tür haber olunca daha çok aranır. Bu yüzden kayıt artışı, gerçek artışı olduğundan büyük gösterebilir. Balina köpekbalığı ve çekiç başlı köpekbalığı gibi tek tük görülen türler için kayıt sayısı anlamlı bir sonuç vermez. 2° çözünürlüklü sıcaklık verisi kıyıya çok yakın ayrıntıyı göstermez. Canlıların yer değiştirmesini El Niño’ya mı, uzun dönemli ısınmaya mı bağlamak gerektiğini bu veriler ayıramaz."
+  "kicker": "Deniz politikası",
+  "title": "ABD’nin Doğu Akdeniz yasası: Türkiye tanımda yok, limanları dört ortağın toplamından fazla yük taşıyor",
+  "dek": "Trump’ın imzaladığı yasa Yunanistan, Güney Kıbrıs, İsrail ve Mısır’ı Doğu Akdeniz ortağı sayıyor. Uydu verisine göre Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ortağın toplamı 337 milyon ton.",
+  "body": "ABD Başkanı Donald Trump, Kongre’nin Aralık ortasında kabul ettiği Doğu Akdeniz Geçidi Yasası’nı (Eastern Mediterranean Gateway Act, H.R. 3307) imzaladı. Yunan basınına göre imza 28 Aralık’ta atıldı ve Beyaz Saray tarafından duyuruldu. Türk basını yasayı “Türkiye’yi dışlayan” bir düzenleme olarak gördü. Yasanın ne içerdiğini haberlerden derledik, “Doğu Akdeniz” tanımını da deniz ticareti verisiyle karşılaştırdık.\n\n## Yasa ne getiriyor?\n\nHaberlere göre yasa, Dışişleri Bakanı’ndan Doğu Akdeniz’i dış politikada öncelikli hale getirmesini istiyor; vurgu enerji güvenliği ve savunma işbirliği. Temsilciler Meclisi yasayı 16 Aralık’ta sesli oyla, Senato 20 Aralık’ta kabul etti.\n\nYasada adı geçen ortaklar dört ülke: **Yunanistan**, **Güney Kıbrıs** (Kıbrıs Cumhuriyeti), **İsrail** ve **Mısır**. Türkiye bu tanımda yok. Yasa ayrıca Yunanistan–Güney Kıbrıs–İsrail ile ABD’nin bir araya geldiği “3+1” toplantılarının yeniden canlandırılmasını istiyor, ama bağlayıcı bir tarih koymuyor.\n\nEnerji tarafında Yunanistan–Kıbrıs–İsrail elektrik bağlantısı (Great Sea Interconnector), Yunanistan–Mısır elektrik hattı (GREGY), Yunanistan–Bulgaristan gaz bağlantısı ve bölgedeki LNG terminalleri anılıyor. Haberlere göre bu projelere doğrudan bir finansman ayrılmıyor. Yasa daha çok bir öncelik belirleme ve raporlama düzenlemesi: Dışişleri Bakanlığı’nın Kongre’ye düzenli raporlar sunması isteniyor. Bölgenin, Hindistan–Orta Doğu–Avrupa Ekonomik Koridoru’ndaki (IMEC) rolünün güçlendirilmesi de hedefler arasında. IMEC, Hindistan’dan Körfez’e, oradan İsrail ve Yunanistan üzerinden Avrupa’ya uzanması planlanan bir ticaret ve enerji koridoru; Türkiye bu güzergâhın da dışında kalıyor.\n\nTürkiye Dışişleri Bakanlığı’nın yasa hakkında resmî bir açıklamasını bulamadık.\n\n## Veri ne söylüyor?\n\nYasanın Doğu Akdeniz tanımını bölgedeki deniz ticaretiyle karşılaştırdık. IMF PortWatch’ın uydu verisine göre 2025’te Türkiye limanlarından **452** milyon ton yük geçti. Yasanın ortak saydığı dört ülkenin toplamı **337** milyon ton. Yani Türkiye’nin limanları tek başına dört ortağın toplamından yaklaşık üçte bir fazla yük taşıdı. 2026’da da tablo değişmedi: 25 Aralık’a kadar Türkiye limanlarından **428** milyon ton, dört ortağın limanlarından toplam **363** milyon ton yük geçti. Bu yıl Mısır’ın payı artarken Türkiye’nin hacmi biraz geriledi, ama fark sürüyor.\n\n{{chart:deniz_ticareti}}\n\nGemi uğraklarında fark daha da büyük. Türkiye limanlarına 2025’te **50.009** yük gemisi uğradı; dört ortağın toplamı **35.416**.\n\n{{chart:liman_ugrak}}\n\nBu karşılaştırmanın bir sınırı var: Türkiye’nin sayısına Karadeniz ve Marmara limanları da giriyor, Mısır’ınkine de Kızıldeniz limanları. Yani bu sayılar yalnız Doğu Akdeniz’i göstermiyor. Yine de veri şunu açıkça söylüyor: bölgenin deniz ticaretinde Türkiye’nin limanları belirleyici bir ağırlığa sahip ve yasanın tanımı bu ağırlığı yansıtmıyor.\n\n## Neden şimdi?\n\nHürriyet Daily News’e göre yasa, Libya Temsilciler Meclisi’nin Ekim’de Türkiye ile 2019’da imzalanan deniz yetki alanı anlaşmasını onaylamasından sonra hız kazandı. Bu anlaşmaya Yunanistan, Güney Kıbrıs, İsrail ve Mısır itiraz ediyor; yani yasanın ortak saydığı ülkelerin tamamı.\n\n## Neyi söyleyemiyoruz\n\nYasa metnini doğrudan okuyamadık; içerik bilgisi birden çok haber kaynağına dayanıyor ve imza tarihini yalnız bir kaynak veriyor. Yasanın ne kadar uygulanacağı, bütçe ayrılıp ayrılmayacağı ve ilk raporların ne söyleyeceği henüz belli değil. PortWatch verisi gemi sinyallerinden yapılan bir tahmindir; resmî liman istatistikleriyle birebir aynı değildir. Deniz ticaretindeki ağırlık, bir ülkenin siyasi ya da hukuki konumu hakkında tek başına bir şey söylemez."
  },
  "en": {
-  "kicker": "Ecosystems",
-  "title": "El Niño has carried sea life north: records of tropical turtles and octopuses off California have multiplied",
-  "dek": "The olive ridley turtle was seen 19 times in California in 2026; the previous ten years totalled 18. The argonaut was recorded in Oregon for the first time, and pelicans hit a decade high in Washington. Waters off California are warm, but below the 2015 record.",
-  "body": "The record-breaking El Niño is showing up not only in the weather but in ocean wildlife. Tropical sea turtles are nesting on the California coast and pelicans are further north than usual. In Peru, thousands of sea lions and seabirds have died. Most of these reports rest on scientists’ observations and citizen-science records. We counted the parts of these claims that can be tested.\n\n## What do the records say?\n\nThe source cited most often is iNaturalist, a platform where people around the world log species with photos and experts verify them. Because the platform grows every year, raw counts can mislead. So we divided each species’ records by the number of all observations in the same state.\n\n{{chart:turler}}\n\nThe results largely support the reports:\n\n- The **olive ridley turtle** was recorded **19** times in California in 2026. The total for the ten years 2016–2025 was 18. Adjusted for the number of observations, 2026 is **3.4 times** the previous decade’s average. According to the US National Oceanic and Atmospheric Administration (NOAA), this is the first time the species has nested in the United States.\n- The **argonaut**, a shelled open-ocean octopus, was seen **71** times in California, a rate **10 times** that of the previous decade. In Oregon, iNaturalist had no record of it before this year; 2026 has **12**.\n- The tropical **yellow-bellied sea snake** was recorded **7** times in California. There were only three records between 2010 and 2025, two of them during the 2015 El Niño.\n\n## Pelicans have moved north\n\nAccording to news reports, hundreds of brown pelicans are wintering in Puget Sound near Seattle; some have turned up inland, in Idaho. The species normally moves south in winter. Records from Washington State confirm this: 2026 has **595** records. The rate per observation is the highest since 2014 and **2.7 times** the average of the past decade.\n\n{{chart:pelikan}}\n\nA record does not mean the bird is healthy. Bird rescue groups report treating hundreds of emaciated pelicans and murres, because fish have moved to cooler, deeper water.\n\n## Is the sea at a record?\n\nReports say California’s coastal waters are the “hottest ever recorded”. We looked at a box off California in NOAA’s monthly sea surface temperature data. The July–November 2026 mean is **1.39 °C** above 1991–2020. That is high, but not a record: 2015 (+1.87 °C) and 2014 (+1.55 °C) were warmer. November is different: **+2.12 °C** in November 2026 is the highest November value in this box since 1982.\n\n{{chart:kaliforniya}}\n\nSo the word “record” can be right or wrong depending on the month and the area. Animal movements are driven not only by temperature but by currents and food.\n\n## Deaths in Peru\n\nAccording to news reports, more than **10,000** sea lions and **7,000** seabirds have died in Peru, many of starvation. We could not find the name of the official body behind this figure or the date of the count, so we could not verify it independently.\n\n## What we cannot say\n\niNaturalist records are not a scientific census: observers cluster on coasts and in busy places, and a rare species attracts more searching once it makes the news. So a rise in records can exaggerate a real rise. For species seen only now and then, such as whale sharks and hammerheads, record counts say nothing meaningful. Temperature data on a 2° grid miss detail close to the coast. These data cannot separate the role of El Niño from long-term warming in moving species."
+  "kicker": "Maritime policy",
+  "title": "The US Eastern Mediterranean law: Türkiye is left out, yet its ports carry more cargo than all four partners combined",
+  "dek": "The law Trump signed names Greece, Cyprus, Israel and Egypt as Eastern Mediterranean partners. Satellite data show 452 million tonnes of cargo through Türkiye’s ports in 2025; the four partners totalled 337 million.",
+  "body": "US President Donald Trump has signed the Eastern Mediterranean Gateway Act (H.R. 3307), which Congress passed in mid-December. According to Greek media, he signed it on 28 December and the White House announced it. Turkish media read the law as one that “excludes Türkiye”. We compiled what the law contains from news reports and compared its definition of the “Eastern Mediterranean” with seaborne trade data.\n\n## What does the law do?\n\nAccording to reports, the law asks the Secretary of State to make the Eastern Mediterranean a foreign-policy priority, with emphasis on energy security and defence cooperation. The House passed it on 16 December by voice vote, and the Senate on 20 December.\n\nThe law names four partners: **Greece**, the **Republic of Cyprus**, **Israel** and **Egypt**. Türkiye is not in that definition. The law also calls for reviving the “3+1” meetings of Greece, Cyprus and Israel with the United States, but sets no binding date.\n\nOn energy it mentions the Greece–Cyprus–Israel power link (Great Sea Interconnector), the Greece–Egypt power line (GREGY), a Greece–Bulgaria gas link and LNG terminals in the region. According to reports, no direct funding is set aside for these projects. The law is mainly about priorities and reporting: the State Department is asked to report to Congress regularly. Strengthening the region’s role in the India–Middle East–Europe Economic Corridor (IMEC) is also among its goals.\n\nWe found no official statement on the law from Türkiye’s foreign ministry.\n\n## What do the data say?\n\nWe compared the law’s definition of the Eastern Mediterranean with the region’s seaborne trade. According to IMF PortWatch satellite data, **452** million tonnes of cargo passed through Türkiye’s ports in 2025. The four countries the law names as partners totalled **337** million tonnes. Türkiye’s ports alone moved about a third more cargo than all four partners combined. The picture did not change in 2026: up to 25 December, **428** million tonnes passed through Türkiye’s ports and **363** million through those of the four partners. Egypt’s share grew this year while Türkiye’s volume fell slightly, but the gap remains.\n\n{{chart:deniz_ticareti}}\n\nThe gap is even larger in port calls. Türkiye’s ports received **50,009** cargo ship calls in 2025; the four partners together had **35,416**.\n\n{{chart:liman_ugrak}}\n\nThis comparison has a limit: Türkiye’s figure includes its Black Sea and Marmara ports, and Egypt’s includes its Red Sea ports. So these numbers do not show the Eastern Mediterranean alone. Still, the data are clear on one point: Türkiye’s ports carry decisive weight in the region’s seaborne trade, and the law’s definition does not reflect it.\n\n## Why now?\n\nAccording to Hürriyet Daily News, the law gained momentum after Libya’s House of Representatives in October approved the 2019 maritime boundary deal with Türkiye. Greece, Cyprus, Israel and Egypt all contest that deal; that is, every country the law names as a partner.\n\n## What we cannot say\n\nWe could not read the law’s text directly; its content rests on several news reports, and only one gives the signing date. How far the law will be implemented, whether funds will follow and what the first reports will say are not yet known. PortWatch data are estimates from ship signals and are not identical to official port statistics. A country’s weight in seaborne trade says nothing on its own about its political or legal position."
  },
  "charts": [
   {
-   "id": "turler",
+   "id": "deniz_ticareti",
    "type": "bar",
    "x": [
-    "Zeytin kaplumbağası (Kaliforniya)",
-    "Argonot (Kaliforniya)",
-    "Argonot (Oregon)",
-    "Sarı karınlı deniz yılanı (Kaliforniya)"
+    "Türkiye",
+    "Mısır",
+    "Yunanistan",
+    "Libya",
+    "İsrail",
+    "Güney Kıbrıs",
+    "Lübnan",
+    "Suriye"
    ],
    "x_en": [
-    "Olive ridley turtle (California)",
-    "Argonaut (California)",
-    "Argonaut (Oregon)",
-    "Yellow-bellied sea snake (California)"
+    "Türkiye",
+    "Egypt",
+    "Greece",
+    "Libya",
+    "Israel",
+    "Cyprus (Republic)",
+    "Lebanon",
+    "Syria"
    ],
-   "unit": "kayıt / milyon gözlem",
-   "title_tr": "Güneyden gelen deniz canlılarının kayıtları",
-   "title_en": "Records of marine species arriving from the south",
-   "y_tr": "her 1 milyon iNaturalist gözlemi başına kayıt",
-   "y_en": "records per 1 million iNaturalist observations",
+   "unit": "milyon ton",
+   "title_tr": "Doğu Akdeniz ülkelerinin limanlarından geçen yük, 2025",
+   "title_en": "Cargo through the ports of Eastern Mediterranean countries, 2025",
+   "y_tr": "milyon ton (ithalat + ihracat)",
+   "y_en": "million tonnes (imports + exports)",
    "series": [
     {
-     "name_tr": "2016–2025 yıllık ortalama",
-     "name_en": "2016–2025 annual mean",
+     "name_tr": "Deniz yoluyla ticaret",
+     "name_en": "Seaborne trade",
      "data": [
-      1.23,
-      1.47,
-      0.0,
-      0.27
-     ],
-     "color": "#9aa6b0"
-    },
-    {
-     "name_tr": "2026",
-     "name_en": "2026",
-     "data": [
-      4.13,
-      15.44,
-      15.04,
-      1.52
-     ],
-     "color": "#c2410c"
-    }
-   ],
-   "source_tr": "iNaturalist API, doğrulanabilir gözlemler, gözlem yılına göre (30 Aralık 2026’da sorgulandı). Tür kaydı sayısı, aynı eyaletteki bütün gözlemlerin sayısına bölündü; böylece platformun büyümesi düzeltildi. Argonot: Argonautidae ailesi. GOMD hesabı.",
-   "source_en": "iNaturalist API, verifiable observations, by year observed (queried 30 December 2026). Species records divided by all observations in the same state to correct for platform growth. Argonaut: family Argonautidae. GOMD calculation."
-  },
-  {
-   "id": "pelikan",
-   "type": "line",
-   "x": [
-    "2014",
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "unit": "kayıt / milyon gözlem",
-   "title_tr": "Washington eyaletinde kahverengi pelikan kayıtları",
-   "title_en": "Brown pelican records in Washington State",
-   "y_tr": "her 1 milyon gözlem başına kayıt",
-   "y_en": "records per 1 million observations",
-   "series": [
-    {
-     "name_tr": "Kahverengi pelikan",
-     "name_en": "Brown pelican",
-     "data": [
-      378.5,
-      158.8,
-      229.8,
-      159.6,
-      89.9,
-      203.0,
-      261.3,
-      223.2,
-      295.7,
-      329.7,
-      197.9,
-      226.2,
-      596.4
+      452.0,
+      188.8,
+      105.6,
+      37.4,
+      30.0,
+      12.6,
+      11.8,
+      4.5
      ],
      "color": "#0b4f6c"
     }
    ],
-   "source_tr": "iNaturalist API, Pelecanus occidentalis, Washington (ABD), doğrulanabilir gözlemler; eyaletteki bütün gözlemlere oranlandı. 2026: 595 kayıt. GOMD hesabı.",
-   "source_en": "iNaturalist API, Pelecanus occidentalis, Washington (US), verifiable observations; normalised by all observations in the state. 2026: 595 records. GOMD calculation."
+   "source_tr": "IMF PortWatch, günlük liman verisi (AIS uydu verisinden tahmin), 2025 toplamı; ithalat + ihracat. Ülkenin bütün limanları dahildir: Türkiye’de Karadeniz ve Marmara, Mısır’da Kızıldeniz limanları da sayıma girer. GOMD hesabı.",
+   "source_en": "IMF PortWatch, daily port data (estimated from satellite AIS), 2025 total; imports + exports. All of a country’s ports are included: Black Sea and Marmara ports for Türkiye, Red Sea ports for Egypt. GOMD calculation."
   },
   {
-   "id": "kaliforniya",
+   "id": "liman_ugrak",
    "type": "bar",
    "x": [
-    "1991",
-    "1992",
-    "1993",
-    "1994",
-    "1995",
-    "1996",
-    "1997",
-    "1998",
-    "1999",
-    "2000",
-    "2001",
-    "2002",
-    "2003",
-    "2004",
-    "2005",
-    "2006",
-    "2007",
-    "2008",
-    "2009",
-    "2010",
-    "2011",
-    "2012",
-    "2013",
-    "2014",
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
+    "Türkiye",
+    "Mısır",
+    "Yunanistan",
+    "Libya",
+    "İsrail",
+    "Güney Kıbrıs",
+    "Lübnan",
+    "Suriye"
    ],
-   "unit": "°C",
-   "title_tr": "Kaliforniya açıklarında temmuz–kasım deniz yüzeyi sıcaklığı farkı",
-   "title_en": "July–November sea surface temperature anomaly off California",
-   "y_tr": "1991–2020’ye göre fark, °C",
-   "y_en": "difference from 1991–2020, °C",
+   "x_en": [
+    "Türkiye",
+    "Egypt",
+    "Greece",
+    "Libya",
+    "Israel",
+    "Cyprus (Republic)",
+    "Lebanon",
+    "Syria"
+   ],
+   "unit": "uğrak",
+   "title_tr": "Doğu Akdeniz ülkelerinin limanlarına gemi uğrakları, 2025",
+   "title_en": "Ship port calls in Eastern Mediterranean countries, 2025",
+   "y_tr": "yıllık gemi uğrağı",
+   "y_en": "port calls per year",
    "series": [
     {
-     "name_tr": "Temmuz–kasım ortalaması",
-     "name_en": "July–November mean",
+     "name_tr": "Gemi uğrağı",
+     "name_en": "Port calls",
      "data": [
-      -0.86,
-      0.87,
-      -0.1,
-      -0.09,
-      0.15,
-      -0.28,
-      1.19,
-      -0.13,
-      -0.9,
-      -0.51,
-      -0.55,
-      -0.83,
-      0.14,
-      0.33,
-      -0.34,
-      -0.05,
-      -0.18,
-      -0.44,
-      -0.35,
-      -1.12,
-      -0.69,
-      -0.71,
-      -0.41,
-      1.55,
-      1.87,
-      0.2,
-      0.56,
-      0.6,
-      0.56,
-      0.53,
-      -0.05,
-      0.54,
-      0.35,
-      0.26,
-      0.69,
-      1.39
+      50009,
+      11503,
+      15810,
+      2818,
+      4717,
+      3386,
+      2194,
+      815
      ],
      "color": "#c2410c"
     }
    ],
-   "source_tr": "NOAA ERSST v5 (2°, aylık), 30–40°K, 126–118°B kutusu (23 hücre), alan ağırlıklı; temmuz–kasım ortalama farkı. GOMD hesabı.",
-   "source_en": "NOAA ERSST v5 (2°, monthly), 30–40°N, 126–118°W box (23 cells), area-weighted; mean July–November anomaly. GOMD calculation."
+   "source_tr": "IMF PortWatch, günlük liman verisi, 2025 toplamı; yük gemileri (konteyner, dökme, genel kargo, ro-ro, tanker). Bütün limanlar dahil. GOMD hesabı.",
+   "source_en": "IMF PortWatch, daily port data, 2025 total; cargo vessels (container, dry bulk, general cargo, ro-ro, tanker). All ports included. GOMD calculation."
   }
  ],
  "news": [
   {
-   "date": "2026-12-23",
-   "source": "Grist",
-   "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
-   "title_tr": "Dev El Niño hayvanlar âlemini nasıl karıştırıyor",
-   "title_en": "How this monster El Niño is scrambling the animal kingdom",
-   "sum_tr": "Kaplumbağalar, pelikanlar, argonotlar; Peru’daki ölümler.",
-   "sum_en": "Turtles, pelicans, argonauts; deaths in Peru.",
+   "date": "2026-12-31",
+   "source": "Greek City Times",
+   "url": "https://greekcitytimes.com/2026/12/31/us-eastern-mediterranean-act-boosts-greece-and-cyprus/",
+   "title_tr": "Doğu Akdeniz yasası Yunanistan ve Kıbrıs’ı güçlendiriyor",
+   "title_en": "US Eastern Mediterranean act boosts Greece and Cyprus",
+   "sum_tr": "İmza tarihi (28 Aralık) ve dört ortak ülke tanımı.",
+   "sum_en": "Signing date (28 December) and the four-partner definition.",
    "kicker_tr": "Haber",
    "kicker_en": "News"
   },
   {
-   "date": "2026-10-02",
-   "source": "IFLScience",
-   "url": "https://www.iflscience.com/the-supercharged-el-nino-is-having-an-unusual-impact-on-wildlife-across-the-world-84830",
-   "title_tr": "Güçlenen El Niño dünyada yaban hayatını etkiliyor",
-   "title_en": "The supercharged El Niño is having an unusual impact on wildlife",
-   "sum_tr": "NOAA’ya göre ABD’de ilk deniz kaplumbağası yuvası.",
-   "sum_en": "NOAA: first sea turtle nesting in the US.",
+   "date": "2026-12-20",
+   "source": "To Vima",
+   "url": "https://www.tovima.com/politics/congress-clears-gateway-act-to-deepen-u-s-ties-with-greece-and-cyprus/",
+   "title_tr": "Kongre Doğu Akdeniz Geçidi Yasası’nı kabul etti",
+   "title_en": "Congress clears Gateway Act to deepen US ties with Greece and Cyprus",
+   "sum_tr": "Oylama tarihleri, enerji projeleri, 3+1 formatı.",
+   "sum_en": "Vote dates, energy projects, the 3+1 format.",
    "kicker_tr": "Haber",
    "kicker_en": "News"
   },
   {
-   "date": "2026-12-30",
-   "source": "iNaturalist",
-   "url": "https://www.inaturalist.org/observations",
-   "title_tr": "iNaturalist gözlem kayıtları",
-   "title_en": "iNaturalist observation records",
-   "sum_tr": "Tür sayımlarımızın kaynağı (API ile sorgulandı).",
-   "sum_en": "Source of our species counts (queried via API).",
-   "kicker_tr": "Veri",
-   "kicker_en": "Data"
+   "date": "2026-12-22",
+   "source": "Hürriyet Daily News",
+   "url": "https://www.hurriyetdailynews.com/us-congress-backs-eastmed-bill-excluding-turkiye-230886",
+   "title_tr": "ABD Kongresi Türkiye’yi dışlayan Doğu Akdeniz tasarısını destekledi",
+   "title_en": "US Congress backs EastMed bill excluding Türkiye",
+   "sum_tr": "Türkiye’nin ortaklar arasında olmaması ve Libya anlaşması bağlamı.",
+   "sum_en": "Türkiye’s absence from partners and the Libya deal context.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
   },
   {
-   "date": "2026-12-30",
-   "source": "NOAA NCEI",
-   "url": "https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/netcdf/",
-   "title_tr": "ERSST v5 aylık deniz yüzeyi sıcaklığı",
-   "title_en": "ERSST v5 monthly sea surface temperature",
-   "sum_tr": "Kaliforniya sıcaklık hesabının verisi.",
-   "sum_en": "Data for the California temperature calculation.",
+   "date": "2026-12-21",
+   "source": "Greek Reporter",
+   "url": "https://greekreporter.com/2026/12/21/u-s-senate-passes-eastern-mediterranean-gateway-act/",
+   "title_tr": "ABD Senatosu Doğu Akdeniz Geçidi Yasası’nı kabul etti",
+   "title_en": "US Senate passes Eastern Mediterranean Gateway Act",
+   "sum_tr": "Yasa numarası H.R. 3307.",
+   "sum_en": "Bill number H.R. 3307.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "IMF PortWatch",
+   "url": "https://portwatch.imf.org/",
+   "title_tr": "Günlük liman verisi",
+   "title_en": "Daily port data",
+   "sum_tr": "Deniz ticareti ve uğrak sayılarının kaynağı.",
+   "sum_en": "Source of trade and port call figures.",
    "kicker_tr": "Veri",
    "kicker_en": "Data"
   }
  ],
- "data_note_tr": "iNaturalist API, /observations/histogram, interval=year, verifiable=true. Kayıt / eyaletteki bütün gözlemler. 2026 / 2016–2025 ortalaması (milyon gözlem başına): zeytin kaplumbağası CA 4,13/1,23; argonot CA 15,44/1,47; argonot OR 15,04/0; deniz yılanı CA 1,52/0,27; pelikan WA 596/222. Kaliforniya ERSST kutusu temmuz–kasım: 2015 +1,87; 2014 +1,55; 2026 +1,39; kasım 2026 +2,12 °C.",
- "data_note_en": "iNaturalist API, /observations/histogram, interval=year, verifiable=true. Records / all observations in state. 2026 / 2016–2025 mean (per million observations): olive ridley CA 4.13/1.23; argonaut CA 15.44/1.47; argonaut OR 15.04/0; sea snake CA 1.52/0.27; pelican WA 596/222. California ERSST box July–November: 2015 +1.87; 2014 +1.55; 2026 +1.39; November 2026 +2.12 °C.",
- "image": "gundem_veri/img/2026-12-30-el-nino-deniz-canlilari/kapak.jpg",
+ "data_note_tr": "IMF PortWatch Daily_Ports_Data. yıl=2025. ülke toplamları (ithalat+ihracat. ton). Türkiye 452.0; Mısır 188.8; Yunanistan 105.6; Libya 37.4; İsrail 30.0; Güney Kıbrıs 12.6; Lübnan 11.8; Suriye 4.5 milyon ton. Dört ortak toplamı 336.9 milyon ton. Uğrak: Türkiye 50.009; dört ortak 35.416.",
+ "data_note_en": "IMF PortWatch Daily_Ports_Data, year=2025, country totals (imports+exports, tonnes). Türkiye 452.0; Egypt 188.8; Greece 105.6; Libya 37.4; Israel 30.0; Cyprus 12.6; Lebanon 11.8; Syria 4.5 million tonnes. Four partners 336.9 million tonnes. Port calls: Türkiye 50,009; four partners 35,416.",
+ "image": "gundem_veri/img/2026-12-31-dogu-akdeniz-yasasi/kapak.jpg",
  "card_tr": {
-  "headline": "Zeytin kaplumbağası Kaliforniya’da 2026’da 19 kez görüldü; önceki on yılın toplamı 18’di.",
+  "headline": "ABD’nin Doğu Akdeniz yasasında Türkiye yok; Türkiye limanları ise dört ortağın toplamından fazla yük taşıyor.",
   "stats": [
    [
-    "10 kat",
-    "Kaliforniya’da argonot kayıt oranı, önceki on yıla göre"
+    "452 Mt",
+    "Türkiye limanlarından geçen yük, 2025"
    ],
    [
-    "2,7 kat",
-    "Washington’da pelikan kayıt oranı, on yıllık ortalamaya göre"
+    "337 Mt",
+    "yasanın dört ortağının toplamı"
    ]
   ],
-  "note": "Grafik: Washington’da pelikan kayıtları, milyon gözlem başına, 2014–2026 · iNaturalist",
-  "chart": "pelikan"
+  "note": "Grafik: limanlardan geçen yük, 2025 · IMF PortWatch",
+  "chart": "deniz_ticareti"
  },
  "card_en": {
-  "headline": "The olive ridley turtle was seen 19 times in California in 2026; the previous ten years totalled 18.",
+  "headline": "Türkiye is left out of the US Eastern Mediterranean law, yet its ports carry more cargo than all four partners.",
   "stats": [
    [
-    "10×",
-    "argonaut record rate in California vs the past decade"
+    "452 Mt",
+    "cargo through Türkiye’s ports, 2025"
    ],
    [
-    "2.7×",
-    "pelican record rate in Washington vs the decade average"
+    "337 Mt",
+    "total for the law’s four partners"
    ]
   ],
-  "note": "Chart: brown pelican records in Washington per million observations, 2014–2026 · iNaturalist",
-  "chart": "pelikan"
+  "note": "Chart: cargo through ports, 2025 · IMF PortWatch",
+  "chart": "deniz_ticareti"
  },
  "share_tr": {
-  "short": "El Niño deniz canlılarını kuzeye taşıdı: zeytin kaplumbağası Kaliforniya’da bu yıl 19 kez görüldü, önceki on yılın toplamı 18’di.",
-  "hashtags": "#ElNiño #DenizCanlıları #GOMD"
+  "short": "ABD’nin Doğu Akdeniz yasası Türkiye’yi ortak saymıyor. Ama Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ortağın toplamı 337 milyon ton.",
+  "hashtags": "#DoğuAkdeniz #Denizcilik #GOMD"
  },
  "share_en": {
-  "short": "El Niño has carried sea life north: olive ridley turtles were seen 19 times in California this year, more than in the previous ten years combined.",
-  "hashtags": "#ElNino #MarineLife #GOMD"
+  "short": "The US Eastern Mediterranean law leaves Türkiye out. Yet 452 million tonnes moved through its ports in 2025, against 337 million for the four partners.",
+  "hashtags": "#EastMed #Shipping #GOMD"
  }
 }
