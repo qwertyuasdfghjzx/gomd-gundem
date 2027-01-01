@@ -1,47 +1,43 @@
 {
- "id": "2026-12-31-dogu-akdeniz-yasasi",
- "date": "2026-12-31",
+ "id": "2027-01-01-dogu-akdeniz-turkiye",
+ "date": "2027-01-01",
  "schema": 1,
  "sira": 50,
  "tr": {
-  "kicker": "Deniz politikası",
-  "title": "Doğu Akdeniz’in en büyük liman ülkesi Türkiye, ABD’nin yeni yasasında yer almıyor",
-  "dek": "Trump’ın imzaladığı yasa Yunanistan, Güney Kıbrıs, İsrail ve Mısır’ı Doğu Akdeniz ortağı sayıyor. Oysa Karadeniz’den Akdeniz’e Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ülkenin toplamı 337 milyon ton.",
-  "body": "ABD Başkanı Donald Trump, Kongre’nin Aralık ortasında kabul ettiği Doğu Akdeniz Geçidi Yasası’nı (Eastern Mediterranean Gateway Act, H.R. 3307) imzaladı. Yunan basınına göre imza 28 Aralık’ta atıldı ve Beyaz Saray tarafından duyuruldu. Türk basını yasayı “Türkiye’yi dışlayan” bir düzenleme olarak gördü. Yasanın ne içerdiğini haberlerden derledik, “Doğu Akdeniz” tanımını da deniz ticareti verisiyle karşılaştırdık.\n\n## Yasa ne getiriyor?\n\nHaberlere göre yasa, Dışişleri Bakanı’ndan Doğu Akdeniz’i dış politikada öncelikli hale getirmesini istiyor; vurgu enerji güvenliği ve savunma işbirliği. Temsilciler Meclisi yasayı 16 Aralık’ta sesli oyla, Senato 20 Aralık’ta kabul etti.\n\nYasada adı geçen ortaklar dört ülke: **Yunanistan**, **Güney Kıbrıs** (Kıbrıs Cumhuriyeti), **İsrail** ve **Mısır**. Türkiye bu tanımda yok. Yasa ayrıca Yunanistan–Güney Kıbrıs–İsrail ile ABD’nin bir araya geldiği “3+1” toplantılarının yeniden canlandırılmasını istiyor, ama bağlayıcı bir tarih koymuyor.\n\nEnerji tarafında Yunanistan–Kıbrıs–İsrail elektrik bağlantısı (Great Sea Interconnector), Yunanistan–Mısır elektrik hattı (GREGY), Yunanistan–Bulgaristan gaz bağlantısı ve bölgedeki LNG terminalleri anılıyor. Haberlere göre bu projelere doğrudan bir finansman ayrılmıyor. Yasa daha çok bir öncelik belirleme ve raporlama düzenlemesi: Dışişleri Bakanlığı’nın Kongre’ye düzenli raporlar sunması isteniyor. Bölgenin, Hindistan–Orta Doğu–Avrupa Ekonomik Koridoru’ndaki (IMEC) rolünün güçlendirilmesi de hedefler arasında. IMEC, Hindistan’dan Körfez’e, oradan İsrail ve Yunanistan üzerinden Avrupa’ya uzanması planlanan bir ticaret ve enerji koridoru; Türkiye bu güzergâhın da dışında kalıyor.\n\nTürkiye Dışişleri Bakanlığı’nın yasa hakkında resmî bir açıklamasını bulamadık.\n\n## Veri ne söylüyor?\n\nYasanın Doğu Akdeniz tanımını bölgedeki deniz ticaretiyle karşılaştırdık. IMF PortWatch’ın uydu verisine göre 2025’te Türkiye limanlarından **452** milyon ton yük geçti. Yasanın ortak saydığı dört ülkenin toplamı **337** milyon ton. Yani Türkiye’nin limanları tek başına dört ortağın toplamından yaklaşık üçte bir fazla yük taşıdı. 2026’da da tablo değişmedi: 25 Aralık’a kadar Türkiye limanlarından **428** milyon ton, dört ortağın limanlarından toplam **363** milyon ton yük geçti. Bu yıl Mısır’ın payı artarken Türkiye’nin hacmi biraz geriledi, ama fark sürüyor.\n\n{{chart:deniz_ticareti}}\n\nGemi uğraklarında fark daha da büyük. Türkiye limanlarına 2025’te **50.009** yük gemisi uğradı; dört ortağın toplamı **35.416**.\n\n{{chart:liman_ugrak}}\n\nBu karşılaştırmanın bir sınırı var: Türkiye’nin sayısına Karadeniz ve Marmara limanları da giriyor, Mısır’ınkine de Kızıldeniz limanları. Yani bu sayılar yalnız Doğu Akdeniz’i göstermiyor. Yine de veri şunu açıkça söylüyor: bölgenin deniz ticaretinde Türkiye’nin limanları belirleyici bir ağırlığa sahip ve yasanın tanımı bu ağırlığı yansıtmıyor.\n\n## Neden şimdi?\n\nHürriyet Daily News’e göre yasa, Libya Temsilciler Meclisi’nin Ekim’de Türkiye ile 2019’da imzalanan deniz yetki alanı anlaşmasını onaylamasından sonra hız kazandı. Bu anlaşmaya Yunanistan, Güney Kıbrıs, İsrail ve Mısır itiraz ediyor; yani yasanın ortak saydığı ülkelerin tamamı.\n\n## Neyi söyleyemiyoruz\n\nYasa metnini doğrudan okuyamadık; içerik bilgisi birden çok haber kaynağına dayanıyor ve imza tarihini yalnız bir kaynak veriyor. Yasanın ne kadar uygulanacağı, bütçe ayrılıp ayrılmayacağı ve ilk raporların ne söyleyeceği henüz belli değil. PortWatch verisi gemi sinyallerinden yapılan bir tahmindir; resmî liman istatistikleriyle birebir aynı değildir. Deniz ticaretindeki ağırlık, bir ülkenin siyasi ya da hukuki konumu hakkında tek başına bir şey söylemez."
+  "kicker": "Stratejik değerlendirme",
+  "title": "Doğu Akdeniz yasası Türkiye için ne anlama geliyor?",
+  "dek": "ABD yasasının ne bütçesi ne takvimi var. Akdeniz ve Ege kıyısında en çok yükü Türkiye taşıyor; bölgenin en büyük 12 limanından beşi de Türkiye’de. Sonucu Libya anlaşması, Mısır’la yakınlaşma, Kıbrıs kablosu ve koridor yarışı belirleyecek.",
+  "body": "ABD’nin 28 Aralık’ta yasalaşan Doğu Akdeniz Geçidi Yasası, Türkiye’de “dışlanma” olarak okundu. Ama yasanın etkisi, metnin kendisinden çok bölgede aynı anda ilerleyen başka süreçlere bağlı: Libya ile deniz yetki alanı anlaşması, Mısır’la yakınlaşma, Yunanistan–Kıbrıs elektrik kablosu ve Körfez’den Avrupa’ya uzanan koridor yarışı. Bu yazıda yasanın neyi değiştirdiğini, verinin Türkiye’nin konumu hakkında ne söylediğini ve önümüzdeki dönemde neye bakılması gerektiğini değerlendiriyoruz.\n\n## Yasa neyi değiştiriyor, neyi değiştirmiyor?\n\nYasa, Yunanistan, Güney Kıbrıs, İsrail ve Mısır’ı Doğu Akdeniz’deki ortaklar olarak tanımlıyor ve ABD Dışişleri Bakanlığı’ndan bölgeyi öncelikli hale getirmesini istiyor. Ancak haberlere göre adı geçen enerji projelerine doğrudan bütçe ayırmıyor, bağlayıcı bir takvim de koymuyor. İlk somut çıktısı, bir yıl içinde Kongre’ye sunulacak rapor. Kıbrıs’a silah ambargosunun kaldırılması gibi daha sert adımlar bu yasada değil, ayrı bir savunma bütçesi yasasında tartışılıyor.\n\nYani yasa bugün için bir niyet beyanı. Asıl ağırlığı, ABD’nin bölgedeki tercihini resmî bir metne dökmesinden geliyor.\n\n## Veri ne söylüyor?\n\nKaradeniz ve Marmara dahil bütün limanlarıyla Türkiye, dört ortağın toplamından fazla yük taşıyor. Yalnız Akdeniz ve Ege kıyısına bakıldığında da en büyük ülke Türkiye. 2025’te Türkiye’nin bu kıyıdaki limanlarından **209** milyon ton yük geçti. Bu, bölgedeki en büyük tek ülke payı: Mısır **152**, Yunanistan **106** milyon ton. Dört ortağın toplamı **299** milyon ton; Türkiye tek başına bunun yaklaşık **%70**’i kadar yük taşıyor.\n\n{{chart:akdeniz_kiyisi}}\n\nLiman bazında da Türkiye güçlü: bölgenin en büyük on iki limanından beşi Türkiye’de. Aliağa’daki Nemrut Körfezi, Pire’den yalnız bir milyon ton geride.\n\n{{chart:limanlar}}\n\nSonuç olarak Türkiye, Doğu Akdeniz ticaretinin vazgeçilmez bir parçası: bu kıyıda en çok yük taşıyan ülke, bütün limanlarıyla da dört ortağın toplamının önünde.\n\n## Yasanın dışında ilerleyen dört süreç\n\n**Libya.** Doğu Libya’daki Temsilciler Meclisi, 20 Ekim’de Türkiye ile 2019’da imzalanan deniz yetki alanı mutabakatını onayladı. Yunanistan, Mısır, Güney Kıbrıs ve AB mutabakatı “hükümsüz” ilan etti; ABD Dışişleri Bakanlığı kararı “yardımcı olmayan ve kışkırtıcı” buldu. Türkiye ise kararın uluslararası hukuka dayandığını savunuyor.\n\n**Mısır.** Yasanın ortak saydığı Mısır, aynı dönemde Türkiye’ye yaklaşıyor. İki ülkenin savunma bakanları 15 Aralık’ta Kahire’de bir savunma işbirliği yol haritası imzaladı; içeriği açıklanmadı. Türk yetkililer Mısır’la bir deniz yetki alanı anlaşmasına hazır olduklarını söylüyor; Kahire henüz net bir yanıt vermedi.\n\n**Elektrik kablosu.** Yunanistan ile Kıbrıs’ı bağlayacak, yaklaşık 1,9 milyar avroluk Great Sea Interconnector, Türkiye’nin güzergâha itirazları ve finansman sorunları yüzünden gecikiyor. Yunan iletim şirketi tamamlanma tarihini 2031 olarak veriyor. Deniz tabanı etütlerinin Mart 2027’de bitirilmesi hedefleniyor.\n\n**Koridorlar.** Yasanın desteklediği Hindistan–Orta Doğu–Avrupa Koridoru (IMEC), Gazze ve İran savaşları nedeniyle fiilen askıda. Türkiye ise Irak’la, Basra’dan Mersin’e uzanacak Kalkınma Yolu için 23 Aralık’ta bir finansman ön anlaşması imzaladı; inşaatın 2027’nin ilk aylarında başlaması hedefleniyor.\n\n## Önümüzdeki dönem için üç olası yol\n\n**Yasa sembolik kalır.** Bütçe ayrılmaz, kablo gecikmeye devam eder, IMEC askıda kalırsa yasanın sahadaki etkisi sınırlı olur. Türkiye için asıl belirleyici Libya ve Mısır’la ilişkiler olur.\n\n**Ortaklar bloğu kurumsallaşır.** Yunanistan–Güney Kıbrıs–İsrail–ABD toplantıları düzenli hale gelir, kablo inşaatı başlar ve Kıbrıs ambargosu kalkarsa, Doğu Akdeniz’de iki karşıt eksen netleşir. Bu durumda deniz yetki alanı anlaşmazlıklarının sertleşmesi ve sahadaki gerilimin artması beklenir.\n\n**Mısır dengeyi değiştirir.** Türkiye–Mısır yakınlaşması bir deniz yetki alanı anlaşmasına dönüşürse, yasanın tanımladığı dörtlü ortaklık kendi içinde zayıflar. Bu, Türkiye’nin en çok kazanacağı ama gerçekleşmesi en belirsiz yol.\n\n## Neye bakmalı?\n\nABD Dışişleri Bakanlığı’nın Kongre’ye sunacağı ilk rapor; 3+1 toplantısının tarihi; kablonun etüt takvimi ve Avrupa Yatırım Bankası’nın finansman kararı; savunma bütçesindeki Kıbrıs maddesi; Türkiye’nin hazırladığı deniz yetki alanı yasası; Kalkınma Yolu’nun nihai anlaşması ve Mısır’ın deniz sınırı konusundaki tutumu.\n\n## Neyi söyleyemiyoruz\n\nYasa metnini doğrudan okuyamadık; içerik haberlere dayanıyor. Liman sayıları gemi sinyallerinden yapılan tahminlerdir. Türkiye–Mısır yol haritasının içeriği açıklanmadı; Mısır’la olası bir anlaşmaya dair bilgiler yalnız Türk tarafının açıklamalarına dayanıyor. Bu üç yol bir tahmin değil, izlenecek işaretleri düzenlemenin bir yoludur; olasılıklarını sayıyla veremeyiz."
  },
  "en": {
-  "kicker": "Maritime policy",
-  "title": "Türkiye, the Eastern Mediterranean’s largest port nation, is missing from the new US law",
-  "dek": "The law Trump signed names Greece, Cyprus, Israel and Egypt as Eastern Mediterranean partners. Yet from the Black Sea to the Mediterranean, Türkiye’s ports handled 452 million tonnes of cargo in 2025; the four countries together handled 337 million.",
-  "body": "US President Donald Trump has signed the Eastern Mediterranean Gateway Act (H.R. 3307), which Congress passed in mid-December. According to Greek media, he signed it on 28 December and the White House announced it. Turkish media read the law as one that “excludes Türkiye”. We compiled what the law contains from news reports and compared its definition of the “Eastern Mediterranean” with seaborne trade data.\n\n## What does the law do?\n\nAccording to reports, the law asks the Secretary of State to make the Eastern Mediterranean a foreign-policy priority, with emphasis on energy security and defence cooperation. The House passed it on 16 December by voice vote, and the Senate on 20 December.\n\nThe law names four partners: **Greece**, the **Republic of Cyprus**, **Israel** and **Egypt**. Türkiye is not in that definition. The law also calls for reviving the “3+1” meetings of Greece, Cyprus and Israel with the United States, but sets no binding date.\n\nOn energy it mentions the Greece–Cyprus–Israel power link (Great Sea Interconnector), the Greece–Egypt power line (GREGY), a Greece–Bulgaria gas link and LNG terminals in the region. According to reports, no direct funding is set aside for these projects. The law is mainly about priorities and reporting: the State Department is asked to report to Congress regularly. Strengthening the region’s role in the India–Middle East–Europe Economic Corridor (IMEC) is also among its goals.\n\nWe found no official statement on the law from Türkiye’s foreign ministry.\n\n## What do the data say?\n\nWe compared the law’s definition of the Eastern Mediterranean with the region’s seaborne trade. According to IMF PortWatch satellite data, **452** million tonnes of cargo passed through Türkiye’s ports in 2025. The four countries the law names as partners totalled **337** million tonnes. Türkiye’s ports alone moved about a third more cargo than all four partners combined. The picture did not change in 2026: up to 25 December, **428** million tonnes passed through Türkiye’s ports and **363** million through those of the four partners. Egypt’s share grew this year while Türkiye’s volume fell slightly, but the gap remains.\n\n{{chart:deniz_ticareti}}\n\nThe gap is even larger in port calls. Türkiye’s ports received **50,009** cargo ship calls in 2025; the four partners together had **35,416**.\n\n{{chart:liman_ugrak}}\n\nThis comparison has a limit: Türkiye’s figure includes its Black Sea and Marmara ports, and Egypt’s includes its Red Sea ports. So these numbers do not show the Eastern Mediterranean alone. Still, the data are clear on one point: Türkiye’s ports carry decisive weight in the region’s seaborne trade, and the law’s definition does not reflect it.\n\n## Why now?\n\nAccording to Hürriyet Daily News, the law gained momentum after Libya’s House of Representatives in October approved the 2019 maritime boundary deal with Türkiye. Greece, Cyprus, Israel and Egypt all contest that deal; that is, every country the law names as a partner.\n\n## What we cannot say\n\nWe could not read the law’s text directly; its content rests on several news reports, and only one gives the signing date. How far the law will be implemented, whether funds will follow and what the first reports will say are not yet known. PortWatch data are estimates from ship signals and are not identical to official port statistics. A country’s weight in seaborne trade says nothing on its own about its political or legal position."
+  "kicker": "Strategic assessment",
+  "title": "What does the Eastern Mediterranean law mean for Türkiye?",
+  "dek": "The US law has neither a budget nor a timetable. Türkiye handles the most cargo on the Mediterranean and Aegean coast and has five of the region’s 12 largest ports. The Libya deal, ties with Egypt, the Cyprus cable and the corridor race will decide the outcome.",
+  "body": "The US Eastern Mediterranean Gateway Act, which became law on 28 December, was read in Türkiye as “exclusion”. But the law’s impact depends less on its text than on other processes moving in the region at the same time: the maritime boundary deal with Libya, rapprochement with Egypt, the Greece–Cyprus power cable and the race between corridors from the Gulf to Europe. This piece assesses what the law changes, what the data say about Türkiye’s position and what to watch next.\n\n## What does the law change, and what not?\n\nThe law names Greece, the Republic of Cyprus, Israel and Egypt as partners in the Eastern Mediterranean and asks the State Department to make the region a priority. According to reports, it sets aside no direct funding for the energy projects it names and sets no binding timetable. Its first concrete output is a report to Congress within a year. Tougher steps, such as lifting the arms embargo on Cyprus, are not in this law but are debated in a separate defence budget bill.\n\nFor now the law is a statement of intent. Its weight comes from putting the US preference in the region into an official text.\n\n## What do the data say?\n\nCounting all its ports, Black Sea and Marmara included, Türkiye carries more cargo than the four partners combined. On the Mediterranean and Aegean coast alone it is also the largest country. In 2025 **209** million tonnes of cargo passed through Türkiye’s ports on this coast, the largest single-country share in the region: Egypt had **152** and Greece **106** million tonnes. The four partners together had **299** million tonnes; Türkiye alone carried about **70%** of that amount.\n\n{{chart:akdeniz_kiyisi}}\n\nTürkiye is also strong port by port: five of the twelve largest ports in the region are Turkish. Nemrut Bay at Aliağa is just one million tonnes behind Piraeus.\n\n{{chart:limanlar}}\n\nIn short, Türkiye is an indispensable part of Eastern Mediterranean trade: it carries the most cargo of any country on this coast and, counting all its ports, more than the four partners combined.\n\n## Four processes moving outside the law\n\n**Libya.** On 20 October the House of Representatives in eastern Libya approved the 2019 maritime boundary memorandum with Türkiye. Greece, Egypt, Cyprus and the EU declared it “null and void”; the US State Department called the decision “unhelpful and provocative”. Türkiye says the decision rests on international law.\n\n**Egypt.** Egypt, one of the law’s partners, is moving closer to Türkiye. On 15 December the two defence ministers signed a defence cooperation roadmap in Cairo; its contents were not disclosed. Turkish officials say they are ready for a maritime boundary deal with Egypt; Cairo has not given a clear answer.\n\n**The power cable.** The Great Sea Interconnector, a roughly €1.9 billion link between Greece and Cyprus, is delayed by Türkiye’s objections to its route and by financing problems. The Greek grid operator gives 2031 as the completion date. Seabed surveys are due to finish by March 2027.\n\n**Corridors.** The India–Middle East–Europe Corridor (IMEC), which the law supports, is effectively on hold because of the wars in Gaza and Iran. Türkiye, meanwhile, signed a preliminary financing deal with Iraq on 23 December for the Development Road from Basra to Mersin; construction is due to start in the first months of 2027.\n\n## Three possible paths ahead\n\n**The law stays symbolic.** If no funds follow, the cable keeps slipping and IMEC stays on hold, the law’s effect on the ground will be limited. For Türkiye, relations with Libya and Egypt would matter more.\n\n**The partner bloc becomes institutional.** If Greece–Cyprus–Israel–US meetings become regular, cable construction starts and the Cyprus embargo is lifted, two opposing axes would harden in the Eastern Mediterranean. Maritime boundary disputes would likely sharpen and tension at sea rise.\n\n**Egypt tips the balance.** If the Türkiye–Egypt rapprochement leads to a maritime boundary deal, the four-way partnership the law defines would weaken from within. This is the path Türkiye would gain most from, and the most uncertain.\n\n## What to watch\n\nThe State Department’s first report to Congress; the date of the 3+1 meeting; the cable’s survey timetable and the European Investment Bank’s financing decision; the Cyprus provision in the defence budget; the maritime jurisdiction law Türkiye is preparing; the final Development Road agreement; and Egypt’s position on a sea boundary.\n\n## What we cannot say\n\nWe could not read the law’s text directly; its content rests on news reports. Port figures are estimates from ship signals. The contents of the Türkiye–Egypt roadmap were not disclosed, and information on a possible deal with Egypt rests only on Turkish statements. The three paths are not a forecast but a way of organising the signs to watch; we cannot give their probabilities as numbers."
  },
  "charts": [
   {
-   "id": "deniz_ticareti",
+   "id": "akdeniz_kiyisi",
    "type": "bar",
    "x": [
     "Türkiye",
     "Mısır",
     "Yunanistan",
-    "Libya",
     "İsrail",
     "Güney Kıbrıs",
-    "Lübnan",
-    "Suriye"
+    "Kıbrıs’ın kuzeyi"
    ],
    "x_en": [
     "Türkiye",
     "Egypt",
     "Greece",
-    "Libya",
     "Israel",
     "Cyprus (Republic)",
-    "Lebanon",
-    "Syria"
+    "Northern Cyprus"
    ],
    "unit": "milyon ton",
-   "title_tr": "Doğu Akdeniz ülkelerinin limanlarından geçen yük, 2025",
-   "title_en": "Cargo through the ports of Eastern Mediterranean countries, 2025",
+   "title_tr": "Yalnız Akdeniz ve Ege kıyısındaki limanlardan geçen yük, 2025",
+   "title_en": "Cargo through Mediterranean and Aegean ports only, 2025",
    "y_tr": "milyon ton (ithalat + ihracat)",
    "y_en": "million tonnes (imports + exports)",
    "series": [
@@ -49,166 +45,231 @@
      "name_tr": "Deniz yoluyla ticaret",
      "name_en": "Seaborne trade",
      "data": [
-      452.0,
-      188.8,
+      209.1,
+      152.3,
       105.6,
-      37.4,
-      30.0,
-      12.6,
-      11.8,
-      4.5
+      29.6,
+      11.9,
+      0.7
      ],
      "color": "#0b4f6c"
     }
    ],
-   "source_tr": "IMF PortWatch, günlük liman verisi (AIS uydu verisinden tahmin), 2025 toplamı; ithalat + ihracat. Ülkenin bütün limanları dahildir: Türkiye’de Karadeniz ve Marmara, Mısır’da Kızıldeniz limanları da sayıma girer. GOMD hesabı.",
-   "source_en": "IMF PortWatch, daily port data (estimated from satellite AIS), 2025 total; imports + exports. All of a country’s ports are included: Black Sea and Marmara ports for Türkiye, Red Sea ports for Egypt. GOMD calculation."
+   "source_tr": "IMF PortWatch, günlük liman verisi (AIS uydu verisinden tahmin), 2025 toplamı, ithalat + ihracat. Yalnız Akdeniz ve Ege kıyısındaki limanlar: Türkiye’nin Karadeniz ve Marmara, Mısır’ın Kızıldeniz, İsrail’in Eilat limanı dışarıda. Kıbrıs’ın kuzeyi: Girne ve Gazimağusa. GOMD hesabı.",
+   "source_en": "IMF PortWatch, daily port data (estimated from satellite AIS), 2025 total, imports + exports. Mediterranean and Aegean ports only: Türkiye’s Black Sea and Marmara ports, Egypt’s Red Sea ports and Israel’s Eilat are excluded. Northern Cyprus: Kyrenia and Famagusta. GOMD calculation."
   },
   {
-   "id": "liman_ugrak",
+   "id": "limanlar",
    "type": "bar",
    "x": [
-    "Türkiye",
-    "Mısır",
-    "Yunanistan",
-    "Libya",
-    "İsrail",
-    "Güney Kıbrıs",
-    "Lübnan",
-    "Suriye"
+    "İskenderiye · Mısır",
+    "Pire · Yunanistan",
+    "Nemrut Körfezi (Aliağa) · Türkiye",
+    "Yakacık (İskenderun Körfezi) · Türkiye",
+    "BOTAŞ Ceyhan · Türkiye",
+    "Dimyat · Mısır",
+    "El Dekheila · Mısır",
+    "Mersin · Türkiye",
+    "Sidi Kerir · Mısır",
+    "Aliağa · Türkiye",
+    "Agioi Theodoroi · Yunanistan",
+    "Ashdod · İsrail"
    ],
    "x_en": [
-    "Türkiye",
-    "Egypt",
-    "Greece",
-    "Libya",
-    "Israel",
-    "Cyprus (Republic)",
-    "Lebanon",
-    "Syria"
+    "Alexandria · Egypt",
+    "Piraeus · Greece",
+    "Nemrut Bay (Aliağa) · Türkiye",
+    "Yakacık (Gulf of İskenderun) · Türkiye",
+    "BOTAŞ Ceyhan · Türkiye",
+    "Damietta · Egypt",
+    "El Dekheila · Egypt",
+    "Mersin · Türkiye",
+    "Sidi Kerir · Egypt",
+    "Aliağa · Türkiye",
+    "Agioi Theodoroi · Greece",
+    "Ashdod · Israel"
    ],
-   "unit": "uğrak",
-   "title_tr": "Doğu Akdeniz ülkelerinin limanlarına gemi uğrakları, 2025",
-   "title_en": "Ship port calls in Eastern Mediterranean countries, 2025",
-   "y_tr": "yıllık gemi uğrağı",
-   "y_en": "port calls per year",
+   "unit": "milyon ton",
+   "title_tr": "Doğu Akdeniz’in en büyük 12 limanı, 2025",
+   "title_en": "The 12 largest ports of the Eastern Mediterranean, 2025",
+   "y_tr": "milyon ton (ithalat + ihracat)",
+   "y_en": "million tonnes (imports + exports)",
    "series": [
     {
-     "name_tr": "Gemi uğrağı",
-     "name_en": "Port calls",
+     "name_tr": "Yük",
+     "name_en": "Cargo",
      "data": [
-      50009,
-      11503,
-      15810,
-      2818,
-      4717,
-      3386,
-      2194,
-      815
+      56.4,
+      51.3,
+      50.4,
+      43.2,
+      33.2,
+      31.9,
+      31.8,
+      30.2,
+      27.7,
+      21.7,
+      15.2,
+      14.6
      ],
      "color": "#c2410c"
     }
    ],
-   "source_tr": "IMF PortWatch, günlük liman verisi, 2025 toplamı; yük gemileri (konteyner, dökme, genel kargo, ro-ro, tanker). Bütün limanlar dahil. GOMD hesabı.",
-   "source_en": "IMF PortWatch, daily port data, 2025 total; cargo vessels (container, dry bulk, general cargo, ro-ro, tanker). All ports included. GOMD calculation."
+   "source_tr": "IMF PortWatch, günlük liman verisi (AIS uydu verisinden tahmin), 2025 toplamı, ithalat + ihracat. Yalnız Akdeniz ve Ege kıyısındaki limanlar: Türkiye’nin Karadeniz ve Marmara, Mısır’ın Kızıldeniz, İsrail’in Eilat limanı dışarıda. Kıbrıs’ın kuzeyi: Girne ve Gazimağusa. GOMD hesabı.",
+   "source_en": "IMF PortWatch, daily port data (estimated from satellite AIS), 2025 total, imports + exports. Mediterranean and Aegean ports only: Türkiye’s Black Sea and Marmara ports, Egypt’s Red Sea ports and Israel’s Eilat are excluded. Northern Cyprus: Kyrenia and Famagusta. GOMD calculation."
   }
  ],
  "news": [
+  {
+   "date": "2026-10-20",
+   "source": "Al-Monitor / Reuters",
+   "url": "https://www.al-monitor.com/originals/2026/10/eastern-libya-parliament-approves-maritime-deal-turkey-drawing-greek-rejection",
+   "title_tr": "Doğu Libya meclisi Türkiye ile deniz anlaşmasını onayladı",
+   "title_en": "Eastern Libya parliament approves maritime deal with Turkey",
+   "sum_tr": "Onay, Yunanistan’ın tepkisi ve analistlerin yorumları.",
+   "sum_en": "Approval, Greek reaction and analysts’ views.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-10-25",
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/580879.aspx",
+   "title_tr": "ABD: Türkiye–Libya anlaşmasının onayı “kışkırtıcı”",
+   "title_en": "US calls ratification of Turkey-Libya deal “unhelpful and provocative”",
+   "sum_tr": "ABD Dışişleri Bakanlığı’nın tepkisi.",
+   "sum_en": "US State Department reaction.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-10-20",
+   "source": "Türkiye Today",
+   "url": "https://www.turkiyetoday.com/nation/turkiye-hails-libyan-parliaments-approval-of-2019-maritime-memorandum-3230720",
+   "title_tr": "Türkiye Libya meclisinin onayını memnuniyetle karşıladı",
+   "title_en": "Türkiye hails Libyan parliament’s approval of 2019 memorandum",
+   "sum_tr": "Dışişleri Bakanlığı açıklaması ve AB’nin tepkisi.",
+   "sum_en": "Foreign ministry statement and EU reaction.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-18",
+   "source": "Euronews",
+   "url": "https://parsi.euronews.com/2026/12/18/turkey-egypt-defense-agreement-eastern-mediterranean-power-balance",
+   "title_tr": "Türkiye ve Mısır savunma işbirliği yol haritası imzaladı",
+   "title_en": "Türkiye and Egypt sign defence cooperation roadmap",
+   "sum_tr": "15 Aralık’ta Kahire’de imzalandı; içeriği açıklanmadı.",
+   "sum_en": "Signed in Cairo on 15 December; contents undisclosed.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-08-19",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/08/19/eu-backed-electricity-link-to-cyprus-stalls-amid-regional-tensions",
+   "title_tr": "AB destekli Kıbrıs elektrik bağlantısı duraksadı",
+   "title_en": "EU-backed electricity link to Cyprus stalls amid regional tensions",
+   "sum_tr": "Maliyet, finansman ve güzergâh anlaşmazlığı.",
+   "sum_en": "Cost, financing and route dispute.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-11-14",
+   "source": "Cyprus Mail",
+   "url": "https://cyprus-mail.com/2026/11/14/greece-cyprus-interconnector-to-be-complete-by-end-of-2031-admie-says",
+   "title_tr": "Yunanistan–Kıbrıs kablosu 2031 sonunda tamamlanacak",
+   "title_en": "Greece–Cyprus interconnector to be complete by end of 2031",
+   "sum_tr": "Yunan iletim şirketinin takvimi.",
+   "sum_en": "The Greek grid operator’s timetable.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-24",
+   "source": "Middle East Monitor",
+   "url": "https://middleeastmonitor.com/20261224-turkiye-iraq-sign-historic-accord-to-advance-development-road-project",
+   "title_tr": "Türkiye ve Irak Kalkınma Yolu için anlaşma imzaladı",
+   "title_en": "Türkiye and Iraq sign accord to advance Development Road",
+   "sum_tr": "Finansman ön anlaşması; inşaat 2027 başında.",
+   "sum_en": "Preliminary financing deal; construction in early 2027.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-06-03",
+   "source": "Middle East Institute",
+   "url": "https://mei.edu/wp-content/uploads/2026/06/IMEC_Backgrounder_2026_final.pdf",
+   "title_tr": "IMEC: 2026 durum değerlendirmesi",
+   "title_en": "IMEC backgrounder 2026",
+   "sum_tr": "Koridorun bölgesel istikrarsızlık nedeniyle askıda olduğu değerlendirmesi.",
+   "sum_en": "Assessment that the corridor is on hold due to regional instability.",
+   "kicker_tr": "Analiz",
+   "kicker_en": "Analysis"
+  },
   {
    "date": "2026-12-31",
    "source": "Greek City Times",
    "url": "https://greekcitytimes.com/2026/12/31/us-eastern-mediterranean-act-boosts-greece-and-cyprus/",
    "title_tr": "Doğu Akdeniz yasası Yunanistan ve Kıbrıs’ı güçlendiriyor",
    "title_en": "US Eastern Mediterranean act boosts Greece and Cyprus",
-   "sum_tr": "İmza tarihi (28 Aralık) ve dört ortak ülke tanımı.",
-   "sum_en": "Signing date (28 December) and the four-partner definition.",
+   "sum_tr": "İmza tarihi ve raporlama takvimi.",
+   "sum_en": "Signing date and reporting schedule.",
    "kicker_tr": "Haber",
    "kicker_en": "News"
   },
   {
-   "date": "2026-12-20",
-   "source": "To Vima",
-   "url": "https://www.tovima.com/politics/congress-clears-gateway-act-to-deepen-u-s-ties-with-greece-and-cyprus/",
-   "title_tr": "Kongre Doğu Akdeniz Geçidi Yasası’nı kabul etti",
-   "title_en": "Congress clears Gateway Act to deepen US ties with Greece and Cyprus",
-   "sum_tr": "Oylama tarihleri, enerji projeleri, 3+1 formatı.",
-   "sum_en": "Vote dates, energy projects, the 3+1 format.",
-   "kicker_tr": "Haber",
-   "kicker_en": "News"
-  },
-  {
-   "date": "2026-12-22",
-   "source": "Hürriyet Daily News",
-   "url": "https://www.hurriyetdailynews.com/us-congress-backs-eastmed-bill-excluding-turkiye-230886",
-   "title_tr": "ABD Kongresi Türkiye’yi dışlayan Doğu Akdeniz tasarısını destekledi",
-   "title_en": "US Congress backs EastMed bill excluding Türkiye",
-   "sum_tr": "Türkiye’nin ortaklar arasında olmaması ve Libya anlaşması bağlamı.",
-   "sum_en": "Türkiye’s absence from partners and the Libya deal context.",
-   "kicker_tr": "Haber",
-   "kicker_en": "News"
-  },
-  {
-   "date": "2026-12-21",
-   "source": "Greek Reporter",
-   "url": "https://greekreporter.com/2026/12/21/u-s-senate-passes-eastern-mediterranean-gateway-act/",
-   "title_tr": "ABD Senatosu Doğu Akdeniz Geçidi Yasası’nı kabul etti",
-   "title_en": "US Senate passes Eastern Mediterranean Gateway Act",
-   "sum_tr": "Yasa numarası H.R. 3307.",
-   "sum_en": "Bill number H.R. 3307.",
-   "kicker_tr": "Haber",
-   "kicker_en": "News"
-  },
-  {
-   "date": "2026-12-25",
+   "date": "2026-12-31",
    "source": "IMF PortWatch",
    "url": "https://portwatch.imf.org/",
    "title_tr": "Günlük liman verisi",
    "title_en": "Daily port data",
-   "sum_tr": "Deniz ticareti ve uğrak sayılarının kaynağı.",
-   "sum_en": "Source of trade and port call figures.",
+   "sum_tr": "Liman karşılaştırmalarının kaynağı.",
+   "sum_en": "Source of the port comparisons.",
    "kicker_tr": "Veri",
    "kicker_en": "Data"
   }
  ],
- "data_note_tr": "IMF PortWatch Daily_Ports_Data. yıl=2025. ülke toplamları (ithalat+ihracat. ton). Türkiye 452.0; Mısır 188.8; Yunanistan 105.6; Libya 37.4; İsrail 30.0; Güney Kıbrıs 12.6; Lübnan 11.8; Suriye 4.5 milyon ton. Dört ortak toplamı 336.9 milyon ton. Uğrak: Türkiye 50.009; dört ortak 35.416.",
- "data_note_en": "IMF PortWatch Daily_Ports_Data, year=2025, country totals (imports+exports, tonnes). Türkiye 452.0; Egypt 188.8; Greece 105.6; Libya 37.4; Israel 30.0; Cyprus 12.6; Lebanon 11.8; Syria 4.5 million tonnes. Four partners 336.9 million tonnes. Port calls: Türkiye 50,009; four partners 35,416.",
- "image": "gundem_veri/img/2026-12-31-dogu-akdeniz-yasasi/kapak.jpg",
+ "data_note_tr": "IMF PortWatch Daily_Ports_Data, 2025, liman bazında ithalat+ihracat. Akdeniz ve Ege kıyısı: Türkiye 13 liman (Aliağa, Çeşme, Güllük, İskenderun, İzmir, Mersin, Nemrut Körfezi, Port Akdeniz, Taşucu, Toros Gübre, Yakacık, BOTAŞ, Delta Terminal) 209.1 Mt; Mısır 6 liman 152.3; Yunanistan bütün limanlar 105.6; İsrail (Eilat hariç) 29.6; Güney Kıbrıs 11.9; Kıbrıs’ın kuzeyi 0.7 Mt. Dört ortak toplamı 299.4 Mt.",
+ "data_note_en": "IMF PortWatch Daily_Ports_Data, 2025, port-level imports+exports. Mediterranean and Aegean coast: Türkiye 13 ports (Aliağa, Çeşme, Güllük, İskenderun, İzmir, Mersin, Nemrut Bay, Port Akdeniz, Taşucu, Toros Gübre, Yakacık, BOTAŞ, Delta Terminal) 209.1 Mt; Egypt 6 ports 152.3; Greece all ports 105.6; Israel (excl. Eilat) 29.6; Cyprus (Republic) 11.9; Northern Cyprus 0.7 Mt. Four partners 299.4 Mt.",
+ "image": "gundem_veri/img/2027-01-01-dogu-akdeniz-turkiye/kapak.jpg",
  "card_tr": {
-  "headline": "Doğu Akdeniz’in en büyük liman ülkesi Türkiye, ABD’nin yeni yasasında yer almıyor.",
+  "headline": "Doğu Akdeniz’de sonucu Libya, Mısır, Kıbrıs kablosu ve koridor yarışı belirleyecek.",
   "stats": [
    [
-    "452 Mt",
-    "Türkiye limanlarından geçen yük, 2025"
+    "209 Mt",
+    "Türkiye’nin Akdeniz ve Ege limanları, 2025"
    ],
    [
-    "337 Mt",
-    "yasanın dört ortağının toplamı"
+    "5 / 12",
+    "bölgenin en büyük 12 limanından Türkiye’de olanlar"
    ]
   ],
-  "note": "Grafik: ülkelerin bütün limanlarından geçen yük, 2025 · IMF PortWatch",
-  "chart": "deniz_ticareti"
+  "note": "Grafik: Akdeniz ve Ege kıyısındaki limanlardan geçen yük, 2025 · IMF PortWatch",
+  "chart": "akdeniz_kiyisi"
  },
  "card_en": {
-  "headline": "Türkiye, the Eastern Mediterranean’s largest port nation, is missing from the new US law.",
+  "headline": "Libya, Egypt, the Cyprus cable and the corridor race will decide the Eastern Mediterranean’s future.",
   "stats": [
    [
-    "452 Mt",
-    "cargo through Türkiye’s ports, 2025"
+    "209 Mt",
+    "Türkiye’s Mediterranean and Aegean ports, 2025"
    ],
    [
-    "337 Mt",
-    "the law’s four partners combined"
+    "5 / 12",
+    "of the region’s largest ports are in Türkiye"
    ]
   ],
-  "note": "Chart: cargo through all ports of each country, 2025 · IMF PortWatch",
-  "chart": "deniz_ticareti"
+  "note": "Chart: cargo through Mediterranean and Aegean ports, 2025 · IMF PortWatch",
+  "chart": "akdeniz_kiyisi"
  },
  "share_tr": {
-  "short": "ABD’nin Doğu Akdeniz yasası Türkiye’yi ortak saymıyor. Ama Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ortağın toplamı 337 milyon ton.",
-  "hashtags": "#DoğuAkdeniz #Denizcilik #GOMD"
+  "short": "ABD’nin Doğu Akdeniz yasası bütçesiz bir niyet beyanı. Türkiye’nin Akdeniz limanları en büyük tek payı taşıyor; asıl belirleyici Libya, Mısır ve koridorlar.",
+  "hashtags": "#DoğuAkdeniz #Türkiye #GOMD"
  },
  "share_en": {
-  "short": "The US Eastern Mediterranean law leaves Türkiye out. Yet 452 million tonnes moved through its ports in 2025, against 337 million for the four partners.",
-  "hashtags": "#EastMed #Shipping #GOMD"
+  "short": "The US Eastern Mediterranean law is a statement of intent without a budget. Türkiye’s Mediterranean ports carry the largest single share; Libya, Egypt and corridors will decide.",
+  "hashtags": "#EastMed #Türkiye #GOMD"
  }
 }
