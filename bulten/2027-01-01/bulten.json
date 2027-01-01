@@ -1,0 +1,362 @@
+{
+ "schema": 1,
+ "id": "2027-01-01",
+ "no": 2,
+ "from": "2026-12-26",
+ "to": "2027-01-01",
+ "range_tr": "26 Aralık 2026 – 1 Ocak 2027",
+ "range_en": "26 December 2026 – 1 January 2027",
+ "ozet_id": "2027-01-01-haftanin-deniz-gundemi",
+ "items": [
+  {
+   "id": "2027-01-01-haftanin-deniz-gundemi",
+   "date": "2027-01-01",
+   "img": "k-2027-01-01-haftanin-deniz-gundemi.jpg",
+   "tr": {
+    "kicker": "Haftanın özeti",
+    "title": "Haftanın deniz gündemi: karanlıkta geçen tankerler, sağlamlaşan buz rekoru, Türkiye’siz Doğu Akdeniz",
+    "dek": "Hürmüz’de uydular günde 3 gemi görüyor, gerçek trafik sinyalsiz geçiyor. Arktik buzu beş gün üst üste kaydın en düşüğünde. ABD’nin Doğu Akdeniz yasası yürürlükte; aynı denizde göçmen ölümleri 2015’ten beri en yüksek düzeyde.",
+    "stats": [
+     [
+      "252 bin km²",
+      "Arktik buzu önceki en düşük değerin altında, 30 Aralık"
+     ],
+     [
+      "640",
+      "Doğu Akdeniz’de ölen ve kaybolan göçmen, 2026"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Week in review",
+    "title": "The week at sea: tankers running dark, a firming ice record and an Eastern Mediterranean without Türkiye",
+    "dek": "Satellites see 3 ships a day in Hormuz while real traffic passes without signals. Arctic sea ice set a record low five days running. The US Eastern Mediterranean law is in force, and migrant deaths in the same sea are the highest since 2015.",
+    "stats": [
+     [
+      "252,000 km²",
+      "Arctic ice below the previous record low, 30 December"
+     ],
+     [
+      "640",
+      "migrants dead or missing in the Eastern Mediterranean, 2026"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2027-01-01-dogu-akdeniz-turkiye",
+   "date": "2027-01-01",
+   "img": "k-2027-01-01-dogu-akdeniz-turkiye.jpg",
+   "tr": {
+    "kicker": "Stratejik değerlendirme",
+    "title": "Doğu Akdeniz yasası Türkiye için ne anlama geliyor? Belirleyici olan metin değil, Libya, Mısır ve koridorlar",
+    "dek": "ABD yasası bütçe ve takvim koymayan bir niyet beyanı. Akdeniz kıyısında Türkiye limanları en büyük tek ülke payını taşıyor, ama dört ortağın toplamı daha büyük. Yasanın etkisini Libya anlaşması, Mısır’la yakınlaşma, Kıbrıs kablosu ve koridor yarışı belirleyecek.",
+    "stats": [
+     [
+      "209 Mt",
+      "Türkiye’nin Akdeniz ve Ege limanlarından geçen yük, 2025"
+     ],
+     [
+      "299 Mt",
+      "yasanın dört ortağının Akdeniz limanları toplamı"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Strategic assessment",
+    "title": "What does the Eastern Mediterranean law mean for Türkiye? Libya, Egypt and the corridors matter more than the text",
+    "dek": "The US law is a statement of intent with no budget or timetable. On the Mediterranean coast Türkiye’s ports carry the largest single-country share, but the four partners combined are larger. Its effect will depend on the Libya deal, ties with Egypt, the Cyprus cable and the corridor race.",
+    "stats": [
+     [
+      "209 Mt",
+      "cargo through Türkiye’s Mediterranean and Aegean ports, 2025"
+     ],
+     [
+      "299 Mt",
+      "the four partners’ Mediterranean ports combined"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-denizde-olen-gocmenler",
+   "date": "2026-12-31",
+   "img": "k-2026-12-31-denizde-olen-gocmenler.jpg",
+   "tr": {
+    "kicker": "Göç ve deniz",
+    "title": "Denizde ölen göçmenler: IOM kayıtları 4.400’ün altında, Doğu Akdeniz ise 2015’ten beri en ölümcül yılında",
+    "dek": "IOM verisine göre 2026’da Avrupa’ya giden dört deniz rotasında 3.395 kişi öldü ya da kayboldu. Doğu Akdeniz’de 640 kişi; 2015’ten bu yana en yüksek sayı. Ölümlerin çoğu Ege’de değil, Libya’dan Girit’e uzanan yolda.",
+    "stats": [
+     [
+      "640",
+      "Doğu Akdeniz’de ölen ve kaybolan, 2026"
+     ],
+     [
+      "3.395",
+      "Avrupa’ya giden dört deniz rotasında, 2026"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Migration at sea",
+    "title": "Migrants lost at sea: IOM records fall short of 4,400, while the Eastern Mediterranean had its deadliest year since 2015",
+    "dek": "IOM data show 3,395 people dead or missing on the four sea routes to Europe in 2026. On the Eastern Mediterranean the toll was 640, the highest since 2015. Most deaths came not in the Aegean but on the passage from Libya to Crete.",
+    "stats": [
+     [
+      "640",
+      "dead and missing in the Eastern Mediterranean, 2026"
+     ],
+     [
+      "3,395",
+      "on the four sea routes to Europe, 2026"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-31-dogu-akdeniz-yasasi",
+   "date": "2026-12-31",
+   "img": "k-2026-12-31-dogu-akdeniz-yasasi.jpg",
+   "tr": {
+    "kicker": "Deniz politikası",
+    "title": "ABD’nin Doğu Akdeniz yasası: Türkiye tanımda yok, limanları dört ortağın toplamından fazla yük taşıyor",
+    "dek": "Trump’ın imzaladığı yasa Yunanistan, Güney Kıbrıs, İsrail ve Mısır’ı Doğu Akdeniz ortağı sayıyor. Uydu verisine göre Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ortağın toplamı 337 milyon ton.",
+    "stats": [
+     [
+      "452 Mt",
+      "Türkiye limanlarından geçen yük, 2025"
+     ],
+     [
+      "337 Mt",
+      "yasanın dört ortağının toplamı"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Maritime policy",
+    "title": "The US Eastern Mediterranean law: Türkiye is left out, yet its ports carry more cargo than all four partners combined",
+    "dek": "The law Trump signed names Greece, Cyprus, Israel and Egypt as Eastern Mediterranean partners. Satellite data show 452 million tonnes of cargo through Türkiye’s ports in 2025; the four partners totalled 337 million.",
+    "stats": [
+     [
+      "452 Mt",
+      "cargo through Türkiye’s ports, 2025"
+     ],
+     [
+      "337 Mt",
+      "total for the law’s four partners"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-el-nino-deniz-canlilari",
+   "date": "2026-12-30",
+   "img": "k-2026-12-30-el-nino-deniz-canlilari.jpg",
+   "tr": {
+    "kicker": "Ekosistem",
+    "title": "El Niño deniz canlılarını kuzeye taşıdı: Kaliforniya’da tropik kaplumbağa ve ahtapot kayıtları katlandı",
+    "dek": "Zeytin kaplumbağası Kaliforniya’da 2026’da 19 kez görüldü; önceki on yılın toplamı 18’di. Argonot Oregon’da ilk kez kayda geçti, pelikanlar Washington’da on yılın en yükseğinde. Kaliforniya açıkları ise sıcak ama 2015’in rekorunun altında.",
+    "stats": [
+     [
+      "10 kat",
+      "Kaliforniya’da argonot kayıt oranı, önceki on yıla göre"
+     ],
+     [
+      "2,7 kat",
+      "Washington’da pelikan kayıt oranı, on yıllık ortalamaya göre"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Ecosystems",
+    "title": "El Niño has carried sea life north: records of tropical turtles and octopuses off California have multiplied",
+    "dek": "The olive ridley turtle was seen 19 times in California in 2026; the previous ten years totalled 18. The argonaut was recorded in Oregon for the first time, and pelicans hit a decade high in Washington. Waters off California are warm, but below the 2015 record.",
+    "stats": [
+     [
+      "10×",
+      "argonaut record rate in California vs the past decade"
+     ],
+     [
+      "2.7×",
+      "pelican record rate in Washington vs the decade average"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-wwa-2026-raporu",
+   "date": "2026-12-30",
+   "img": "k-2026-12-30-wwa-2026-raporu.jpg",
+   "tr": {
+    "kicker": "İklim",
+    "title": "WWA’nın 2026 karnesi: El Niño yılın yalnız bir parçası, La Niña ayları bile 1998’in zirvesinden sıcak",
+    "dek": "Eşiği aşan 142 aşırı olaydan 24’ü incelendi, 19’unda iklim değişikliği izi bulundu. Veriye göre küresel okyanus 2026’da 1982’den beri en sıcak; La Niña’lı Ocak 2026 bile 1997–98 El Niño’sunun zirvesini geçiyor. Akdeniz’de temmuz rekor.",
+    "stats": [
+     [
+      "19 / 24",
+      "WWA’nın iklim değişikliği izi bulduğu inceleme"
+     ],
+     [
+      "+0,55 °C",
+      "2026’da küresel okyanus, 1982’den beri en yüksek"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Climate",
+    "title": "WWA’s 2026 report card: El Niño was only part of the year, and even La Niña months beat the 1998 peak",
+    "dek": "Of 142 extreme events that met the threshold, 24 were studied and 19 showed a climate change signal. The data show the global ocean at its warmest since 1982 in 2026; even La Niña January 2026 beat the peak of the 1997–98 El Niño. July set a record in the Mediterranean.",
+    "stats": [
+     [
+      "19 / 24",
+      "WWA studies that found a climate change signal"
+     ],
+     [
+      "+0.55 °C",
+      "global ocean in 2026, highest since 1982"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-deniz-savaslari-ozeti",
+   "date": "2026-12-30",
+   "img": "k-2026-12-30-deniz-savaslari-ozeti.jpg",
+   "tr": {
+    "kicker": "Deniz güvenliği",
+    "title": "Üç denizde savaş: Hürmüz’de uydular günde 3 gemi görüyor, Karadeniz’de olayların çoğu bu yıl",
+    "dek": "JMIC’e göre Mart’tan bu yana bölgede 251 deniz olayı yaşandı. Hürmüz’ün uydudan görülen trafiği bir yılda günde 55 geçişten 3’e indi; asıl trafik daha yüksek ama karanlıkta. Karadeniz’de kayıtlı 187 gemi olayının 147’si 2026’da.",
+    "stats": [
+     [
+      "251",
+      "JMIC’e göre 1 Mart’tan bu yana bölgedeki deniz olayı"
+     ],
+     [
+      "147",
+      "Karadeniz’de 2026’da kayda geçen gemi olayı (9 Aralık’a kadar)"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Maritime security",
+    "title": "War in three seas: satellites see 3 ships a day in Hormuz, and most Black Sea incidents came this year",
+    "dek": "JMIC counts 251 maritime incidents in the region since March. Hormuz traffic visible from space fell from 55 transits a day to 3 in a year; real traffic is higher but dark. Of 187 recorded Black Sea ship incidents, 147 came in 2026.",
+    "stats": [
+     [
+      "251",
+      "maritime incidents in the region since 1 March (JMIC)"
+     ],
+     [
+      "147",
+      "Black Sea ship incidents recorded in 2026 (to 9 Dec)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-golge-filo-kablolar",
+   "date": "2026-12-29",
+   "img": "k-2026-12-29-golge-filo-kablolar.jpg",
+   "tr": {
+    "kicker": "Denizcilik ve güvenlik",
+    "title": "Gölge filo Faroe kablosunun başında: listede 655 gemi var, kasıt kararı ise başka bir gemiye",
+    "dek": "Faroe açığında dolaşan iki tanker de İngiltere’nin yaptırım listesinde. Liste 2025’te 431 gemi büyüdü, 2026’da yavaşladı. Baltık’ta gemi şüphelisi olan 5 kablo olayında mahkeme yalnız bir kez kasıt buldu; o gemi listede yok.",
+    "stats": [
+     [
+      "655",
+      "İngiltere’nin Rusya yaptırım listesindeki gemi"
+     ],
+     [
+      "1 / 5",
+      "gemi şüphelisi olan kablo olayında mahkemenin kasıt bulduğu"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Shipping and security",
+    "title": "The shadow fleet at the Faroe cable: 655 ships are listed, yet the one intent ruling hit another vessel",
+    "dek": "Both tankers loitering off the Faroes are on the UK sanctions list. The list grew by 431 ships in 2025 and slowed in 2026. In 5 Baltic cable incidents with a suspect ship, a court found intent only once, and that ship is not on the list.",
+    "stats": [
+     [
+      "655",
+      "ships on the UK’s Russia sanctions list"
+     ],
+     [
+      "1 / 5",
+      "cable incidents with a suspect ship where a court found intent"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-barents-buz-acigi",
+   "date": "2026-12-28",
+   "img": "k-2026-12-28-barents-buz-acigi.jpg",
+   "tr": {
+    "kicker": "Buz ve iklim",
+    "title": "Arktik buzundaki rekor açığın üçte biri tek bir denizden: Barents neredeyse buzsuz",
+    "dek": "Arktik buzu 26 Aralık’ta o gün için kayıtların en düşüğünde, ama yalnız 28 bin km² farkla. Açığın %37’si Barents’ten geliyor: denizde normal buzun yalnız %18’i var, su da ekim–kasımda 1982’den beri hiç olmadığı kadar ılık.",
+    "stats": [
+     [
+      "%37",
+      "Arktik buz açığında Barents’in payı, 26 Aralık"
+     ],
+     [
+      "+2,3 °C",
+      "Barents’te ekim–kasım deniz sıcaklığı farkı, 1982’den beri en yüksek"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Ice and climate",
+    "title": "A third of the Arctic’s record ice deficit comes from one sea: the Barents is almost ice-free",
+    "dek": "Arctic ice on 26 December was the lowest on record for the date, but only by 28,000 km². The Barents Sea supplies 37% of the deficit: it holds just 18% of its normal ice, and its October–November water was the warmest since 1982.",
+    "stats": [
+     [
+      "37%",
+      "Barents share of the Arctic ice deficit, 26 December"
+     ],
+     [
+      "+2.3 °C",
+      "Barents October–November sea temperature anomaly, highest since 1982"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2026-12-28-dogu-gronland-balina",
+   "date": "2026-12-28",
+   "img": "k-2026-12-28-dogu-gronland-balina.jpg",
+   "tr": {
+    "kicker": "Ekosistem ve iklim",
+    "title": "Doğu Grönland’a balinalar geldi: 16.000 tahmini ne kadar sağlam?",
+    "dek": "Kambur balina 2001’e kadar gemili sayımlarda hiç görülmüyordu, 2024’te 150’den fazla kayıt var. Ama uçak sayımları 2015’ten sonra belirgin bir artış göstermiyor; deniz de özette yazıldığı gibi 2 °C değil, yaklaşık 1 °C ısınmış.",
+    "stats": [
+     [
+      "150+",
+      "kambur balina kaydı, 2024 gemili sayımı; 2007’de 7"
+     ],
+     [
+      "+1 °C",
+      "yaz ısınması; basın özetinde 2 °C yazıyor"
+     ]
+    ]
+   },
+   "en": {
+    "kicker": "Ecosystems and climate",
+    "title": "Whales have arrived in East Greenland: how solid is the figure of 16,000?",
+    "dek": "Ship surveys saw no humpback whales here up to 2001; in 2024 they recorded more than 150. But aerial surveys show no clear increase since 2015, and the sea has warmed by about 1 °C, not the 2 °C given in the press summary.",
+    "stats": [
+     [
+      "150+",
+      "humpback records in the 2024 ship survey; 7 in 2007"
+     ],
+     [
+      "+1 °C",
+      "summer warming; press summary: 2 °C"
+     ]
+    ]
+   }
+  }
+ ]
+}

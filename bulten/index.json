@@ -1,6 +1,27 @@
 {
  "issues": [
   {
+   "id": "2027-01-01",
+   "no": 2,
+   "files": {
+    "bulten.json": "548b0b4ca38500ee6e5d4e78e726c059447bf4a1a84a9d1c2d2a59e3987b4c71",
+    "gomd-bulten-2027-01-01-en.pdf": "019629c9594d6fb9444ab4571feb9d7a1a50d2bac228341a8baa5e0fabbeccb4",
+    "gomd-bulten-2027-01-01-tr.pdf": "b9168c5862b17c1843c3869676a7e984b6b18a2779986f96ab46696bea84c0b8",
+    "k-2026-12-28-barents-buz-acigi.jpg": "b0b61f890e89669305cf65bb34065860bd23ebeab86b258b172f53cc7eee9d94",
+    "k-2026-12-28-dogu-gronland-balina.jpg": "03958098dd59726025fa8f30f895fa79eb38bd10ee976542abb863277931a74a",
+    "k-2026-12-29-golge-filo-kablolar.jpg": "4c77b36cbe8b39259f5f458ea7cf53fb4bfb0e726ffb18285d2fd9f7f6bb1884",
+    "k-2026-12-30-deniz-savaslari-ozeti.jpg": "064db10eab55ebadf45dda0b410a479449bb2785cc16c6f8cf65be439499c5ed",
+    "k-2026-12-30-el-nino-deniz-canlilari.jpg": "df838191a8f8e25ab788ee19803260fd7ea9d9a55c3865ebc5158c48e373d4f5",
+    "k-2026-12-30-wwa-2026-raporu.jpg": "3fa5feb7a78a0d93a742cf562450d32f43e315760a5f51b80344f3a810507ec5",
+    "k-2026-12-31-denizde-olen-gocmenler.jpg": "a09ab7297c2ffb260bb6677420f64d780c2a7405e29f0788f78022449964ed8f",
+    "k-2026-12-31-dogu-akdeniz-yasasi.jpg": "8c7d76ec5a88da14ba06f2b2e133817eba0ec813517a3080041330b9f828c8ba",
+    "k-2027-01-01-dogu-akdeniz-turkiye.jpg": "4c0234f6c9f708c8a323cb56912391ceb85a239e64d280dcf1e266b779b5ecb3",
+    "k-2027-01-01-haftanin-deniz-gundemi.jpg": "5e6a47519661d909131ab0b9b05ec6dc227a11f302dd810598b4da71175e79e2",
+    "onizleme-en.jpg": "35e3b72cd629916fa86d7d8cc0a7af255f9adae13cfb170510221cce801134a1",
+    "onizleme-tr.jpg": "e8de2bb09ec02bb5d3eb6e085271d05153a088f06961b7d04aa1d5161a992b70"
+   }
+  },
+  {
    "id": "2026-12-25",
    "no": 1,
    "files": {
