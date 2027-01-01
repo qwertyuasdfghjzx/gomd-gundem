@@ -1,302 +1,214 @@
 {
- "id": "2026-12-31-denizde-olen-gocmenler",
+ "id": "2026-12-31-dogu-akdeniz-yasasi",
  "date": "2026-12-31",
  "schema": 1,
- "sira": 49,
+ "sira": 50,
  "tr": {
-  "kicker": "Göç ve deniz",
-  "title": "Doğu Akdeniz, göçmenler için 2015’ten beri en ölümcül yılını geçirdi",
-  "dek": "IOM verisine göre 2026’da Avrupa’ya giden dört deniz rotasında 3.395 kişi öldü ya da kayboldu. Doğu Akdeniz’de 640 kişi; 2015’ten bu yana en yüksek sayı. Ölümlerin çoğu Ege’de değil, Libya’dan Girit’e uzanan yolda.",
-  "body": "Yılın son günlerinde haberlerde aynı sayı dolaşıyor: BM Mülteciler Yüksek Komiserliği’ne (UNHCR) atfedilen açıklamaya göre 2026’da denizde en az **4.400** kişi öldü ya da kayboldu. Biz bu açıklamanın kendisini bulamadık. Bulabildiğimiz Temmuz tarihli bir UNHCR notunda 4.400, Kanarya Adaları’na o tarihe kadar ulaşan göçmen sayısı olarak geçiyor. Bu yüzden ölümleri doğrudan Uluslararası Göç Örgütü’nün (IOM) olay olay tuttuğu açık veriden saydık.\n\n## IOM verisi ne diyor?\n\nIOM’un Kayıp Göçmenler Projesi, 1 Ocak–27 Aralık 2026 arasında Avrupa’ya giden dört deniz rotasında **3.395** kişinin öldüğünü ya da kaybolduğunu kaydetmiş. Geçen yılın aynı döneminde bu sayı **3.334** idi. Dünya genelinde, bütün rotalarda boğulma kaynaklı ölüm ve kayıp ise **3.718**. Kara yolları dahil bütün göç yollarında IOM’un kaydettiği ölüm ve kayıp **6.318**; 2025’in aynı döneminde **7.848** idi. Düşüş en çok Afganistan–İran, Afrika Boynuzu ve Sahra yollarında görülüyor; Avrupa’ya giden deniz yollarında ise ölümler azalmadı.\n\nYani IOM’un kayıtları 4.400’ün altında kalıyor. Fark, kayıtların sonradan güncellenmesinden, farklı tanımlardan ya da UNHCR’nin başka kaynakları da saymasından kaynaklanabilir. İspanya’ya giden rotalarda fark daha da büyük: bir sivil toplum kuruluşu olan Caminando Fronteras 15 Aralık’a kadar **5.735** ölüm sayarken IOM’un iki rotadaki toplamı **1.545**. Kuruluş, ailelerden gelen kayıp tekne bildirimlerini de sayıyor.\n\n{{chart:rotalar}}\n\nRotalar arasında tablo farklı. Orta Akdeniz’de **1.210** ölüm ve kayıp var; bu, 2020’den beri en düşük düzey, ama rota hâlâ en ölümcülü. Atlantik’ten Kanarya Adaları’na giden yolda **1.055**, Batı Akdeniz’de **490** kişi öldü ya da kayboldu.\n\n## Doğu Akdeniz: 2015’ten beri en kötü yıl\n\nTürkiye’yi en yakından ilgilendiren rota, en hızlı kötüleşen rota. IOM’un Doğu Akdeniz rotasında 2026’da **640** kişi öldü ya da kayboldu; bu, 2015’teki **798**’den bu yana en yüksek sayı ve geçen yılın (371) %73 üzerinde.\n\n{{chart:dogu_akdeniz}}\n\nAma artışın kaynağı Ege değil. IOM’un kayıtlarında 640 ölümün **452**’si Girit, Gavdos ya da Libya ile bağlantılı olaylarda yaşanmış. Olayın kaydedildiği ülkeye göre en büyük pay **Libya** (273) ve **Yunanistan**’da (213); Türkiye’de kaydedilen ölüm ve kayıp **60**. Libya’nın doğusundan Girit’e uzanan uzun ve açık deniz yolu, bölgenin en ölümcül hattına dönüşmüş görünüyor. Bu yolda tekneler yüzlerce kilometre açık denizde kalıyor; Ege’deki kısa geçişlerden farklı olarak kıyıdan yardım ulaşması çok daha zor. Türkiye’yi ilgilendiren ölümler yalnız denizde de değil: IOM, aynı dönemde İran’dan Türkiye’ye geçişlerde **51**, Suriye’den Türkiye’ye geçişlerde **16** ölüm ve kayıp kaydetmiş.\n\n{{chart:olay_ulkesi}}\n\nEylül’de yayımlanan IOM raporu da aynı eğilime işaret etmişti: Avrupa’ya deniz yoluyla ulaşanların sayısı yılın ilk dokuz ayında %39 azalmış, ama ölümler artmıştı. Daha az kişi geçiyor, ama geçenler daha uzun ve tehlikeli yolları kullanıyor.\n\n## Neyi söyleyemiyoruz\n\nIOM’un sayıları en az tahminlerdir; cesedi bulunmayan, tanığı olmayan batmalar kayda hiç girmeyebilir. Son haftaların kayıtları ön veridir ve artabilir. “Olayın ülkesi”, ölümün gerçekleştiği değil, kaydedildiği ya da cesetlerin bulunduğu ülke olabilir. Boğulma kaynaklı ölümler deniz ölümlerinin yaklaşık bir göstergesidir, tam karşılığı değildir. UNHCR’ye atfedilen 4.400 sayısının hangi dönemi ve hangi rotaları kapsadığını doğrulayamadık."
+  "kicker": "Deniz politikası",
+  "title": "Doğu Akdeniz’in en büyük liman ülkesi Türkiye, ABD’nin yeni yasasında yer almıyor",
+  "dek": "Trump’ın imzaladığı yasa Yunanistan, Güney Kıbrıs, İsrail ve Mısır’ı Doğu Akdeniz ortağı sayıyor. Oysa Karadeniz’den Akdeniz’e Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ülkenin toplamı 337 milyon ton.",
+  "body": "ABD Başkanı Donald Trump, Kongre’nin Aralık ortasında kabul ettiği Doğu Akdeniz Geçidi Yasası’nı (Eastern Mediterranean Gateway Act, H.R. 3307) imzaladı. Yunan basınına göre imza 28 Aralık’ta atıldı ve Beyaz Saray tarafından duyuruldu. Türk basını yasayı “Türkiye’yi dışlayan” bir düzenleme olarak gördü. Yasanın ne içerdiğini haberlerden derledik, “Doğu Akdeniz” tanımını da deniz ticareti verisiyle karşılaştırdık.\n\n## Yasa ne getiriyor?\n\nHaberlere göre yasa, Dışişleri Bakanı’ndan Doğu Akdeniz’i dış politikada öncelikli hale getirmesini istiyor; vurgu enerji güvenliği ve savunma işbirliği. Temsilciler Meclisi yasayı 16 Aralık’ta sesli oyla, Senato 20 Aralık’ta kabul etti.\n\nYasada adı geçen ortaklar dört ülke: **Yunanistan**, **Güney Kıbrıs** (Kıbrıs Cumhuriyeti), **İsrail** ve **Mısır**. Türkiye bu tanımda yok. Yasa ayrıca Yunanistan–Güney Kıbrıs–İsrail ile ABD’nin bir araya geldiği “3+1” toplantılarının yeniden canlandırılmasını istiyor, ama bağlayıcı bir tarih koymuyor.\n\nEnerji tarafında Yunanistan–Kıbrıs–İsrail elektrik bağlantısı (Great Sea Interconnector), Yunanistan–Mısır elektrik hattı (GREGY), Yunanistan–Bulgaristan gaz bağlantısı ve bölgedeki LNG terminalleri anılıyor. Haberlere göre bu projelere doğrudan bir finansman ayrılmıyor. Yasa daha çok bir öncelik belirleme ve raporlama düzenlemesi: Dışişleri Bakanlığı’nın Kongre’ye düzenli raporlar sunması isteniyor. Bölgenin, Hindistan–Orta Doğu–Avrupa Ekonomik Koridoru’ndaki (IMEC) rolünün güçlendirilmesi de hedefler arasında. IMEC, Hindistan’dan Körfez’e, oradan İsrail ve Yunanistan üzerinden Avrupa’ya uzanması planlanan bir ticaret ve enerji koridoru; Türkiye bu güzergâhın da dışında kalıyor.\n\nTürkiye Dışişleri Bakanlığı’nın yasa hakkında resmî bir açıklamasını bulamadık.\n\n## Veri ne söylüyor?\n\nYasanın Doğu Akdeniz tanımını bölgedeki deniz ticaretiyle karşılaştırdık. IMF PortWatch’ın uydu verisine göre 2025’te Türkiye limanlarından **452** milyon ton yük geçti. Yasanın ortak saydığı dört ülkenin toplamı **337** milyon ton. Yani Türkiye’nin limanları tek başına dört ortağın toplamından yaklaşık üçte bir fazla yük taşıdı. 2026’da da tablo değişmedi: 25 Aralık’a kadar Türkiye limanlarından **428** milyon ton, dört ortağın limanlarından toplam **363** milyon ton yük geçti. Bu yıl Mısır’ın payı artarken Türkiye’nin hacmi biraz geriledi, ama fark sürüyor.\n\n{{chart:deniz_ticareti}}\n\nGemi uğraklarında fark daha da büyük. Türkiye limanlarına 2025’te **50.009** yük gemisi uğradı; dört ortağın toplamı **35.416**.\n\n{{chart:liman_ugrak}}\n\nBu karşılaştırmanın bir sınırı var: Türkiye’nin sayısına Karadeniz ve Marmara limanları da giriyor, Mısır’ınkine de Kızıldeniz limanları. Yani bu sayılar yalnız Doğu Akdeniz’i göstermiyor. Yine de veri şunu açıkça söylüyor: bölgenin deniz ticaretinde Türkiye’nin limanları belirleyici bir ağırlığa sahip ve yasanın tanımı bu ağırlığı yansıtmıyor.\n\n## Neden şimdi?\n\nHürriyet Daily News’e göre yasa, Libya Temsilciler Meclisi’nin Ekim’de Türkiye ile 2019’da imzalanan deniz yetki alanı anlaşmasını onaylamasından sonra hız kazandı. Bu anlaşmaya Yunanistan, Güney Kıbrıs, İsrail ve Mısır itiraz ediyor; yani yasanın ortak saydığı ülkelerin tamamı.\n\n## Neyi söyleyemiyoruz\n\nYasa metnini doğrudan okuyamadık; içerik bilgisi birden çok haber kaynağına dayanıyor ve imza tarihini yalnız bir kaynak veriyor. Yasanın ne kadar uygulanacağı, bütçe ayrılıp ayrılmayacağı ve ilk raporların ne söyleyeceği henüz belli değil. PortWatch verisi gemi sinyallerinden yapılan bir tahmindir; resmî liman istatistikleriyle birebir aynı değildir. Deniz ticaretindeki ağırlık, bir ülkenin siyasi ya da hukuki konumu hakkında tek başına bir şey söylemez."
  },
  "en": {
-  "kicker": "Migration at sea",
-  "title": "The Eastern Mediterranean had its deadliest year for migrants since 2015",
-  "dek": "IOM data show 3,395 people dead or missing on the four sea routes to Europe in 2026. On the Eastern Mediterranean the toll was 640, the highest since 2015. Most deaths came not in the Aegean but on the passage from Libya to Crete.",
-  "body": "In the last days of the year the same number has been circulating: according to a statement attributed to the UN refugee agency (UNHCR), at least **4,400** people died or went missing at sea in 2026. We could not find that statement itself. In a July UNHCR note we did find, 4,400 appears as the number of migrants who had reached the Canary Islands by that date. So we counted the deaths directly from the open data the International Organization for Migration (IOM) keeps incident by incident.\n\n## What do the IOM data say?\n\nIOM’s Missing Migrants Project recorded **3,395** people dead or missing on the four sea routes to Europe between 1 January and 27 December 2026, against **3,334** in the same period last year. Worldwide, deaths and disappearances by drowning on all routes total **3,718**. Across all migration routes, land included, IOM recorded **6,318** dead and missing, against **7,848** in the same period of 2025. The fall is largest on the Afghanistan–Iran, Horn of Africa and Sahara routes; on the sea routes to Europe, deaths did not fall.\n\nSo the IOM records fall below 4,400. The gap may come from later updates, different definitions, or UNHCR counting other sources. On the routes to Spain the gap is even larger: the NGO Caminando Fronteras counts **5,735** deaths up to 15 December, while IOM’s total for the two routes is **1,545**. The NGO also counts boats reported missing by families.\n\n{{chart:rotalar}}\n\nThe picture differs by route. The Central Mediterranean has **1,210** dead and missing, the lowest since 2020, yet it remains the deadliest route. On the Atlantic route to the Canary Islands **1,055** people died or went missing, and **490** in the Western Mediterranean.\n\n## Eastern Mediterranean: the worst year since 2015\n\nThe route closest to Türkiye is the one worsening fastest. On IOM’s Eastern Mediterranean route, **640** people died or went missing in 2026, the highest since **798** in 2015 and 73% above last year (371).\n\n{{chart:dogu_akdeniz}}\n\nBut the rise does not come from the Aegean. In IOM’s records, **452** of the 640 deaths were in incidents linked to Crete, Gavdos or Libya. By country of incident, the largest shares are **Libya** (273) and **Greece** (213); deaths and disappearances recorded in Türkiye number **60**. The long open-sea passage from eastern Libya to Crete appears to have become the region’s deadliest line. Boats on this route spend hundreds of kilometres in open water; unlike the short Aegean crossings, help from the shore is much harder to reach. Deaths linked to Türkiye are not only at sea: in the same period IOM recorded **51** dead and missing on crossings from Iran to Türkiye and **16** from Syria to Türkiye.\n\n{{chart:olay_ulkesi}}\n\nAn IOM report in September pointed the same way: sea arrivals to Europe fell 39% in the first nine months of the year, but deaths rose. Fewer people are crossing, but those who do take longer and more dangerous routes.\n\n## What we cannot say\n\nIOM figures are minimum estimates; shipwrecks with no bodies and no witnesses may never be recorded. Records from recent weeks are preliminary and may rise. The “country of incident” may be where a death was recorded or bodies were found, not where it happened. Drowning deaths are an approximate indicator of deaths at sea, not an exact match. We could not verify which period and routes the 4,400 figure attributed to UNHCR covers."
+  "kicker": "Maritime policy",
+  "title": "Türkiye, the Eastern Mediterranean’s largest port nation, is missing from the new US law",
+  "dek": "The law Trump signed names Greece, Cyprus, Israel and Egypt as Eastern Mediterranean partners. Yet from the Black Sea to the Mediterranean, Türkiye’s ports handled 452 million tonnes of cargo in 2025; the four countries together handled 337 million.",
+  "body": "US President Donald Trump has signed the Eastern Mediterranean Gateway Act (H.R. 3307), which Congress passed in mid-December. According to Greek media, he signed it on 28 December and the White House announced it. Turkish media read the law as one that “excludes Türkiye”. We compiled what the law contains from news reports and compared its definition of the “Eastern Mediterranean” with seaborne trade data.\n\n## What does the law do?\n\nAccording to reports, the law asks the Secretary of State to make the Eastern Mediterranean a foreign-policy priority, with emphasis on energy security and defence cooperation. The House passed it on 16 December by voice vote, and the Senate on 20 December.\n\nThe law names four partners: **Greece**, the **Republic of Cyprus**, **Israel** and **Egypt**. Türkiye is not in that definition. The law also calls for reviving the “3+1” meetings of Greece, Cyprus and Israel with the United States, but sets no binding date.\n\nOn energy it mentions the Greece–Cyprus–Israel power link (Great Sea Interconnector), the Greece–Egypt power line (GREGY), a Greece–Bulgaria gas link and LNG terminals in the region. According to reports, no direct funding is set aside for these projects. The law is mainly about priorities and reporting: the State Department is asked to report to Congress regularly. Strengthening the region’s role in the India–Middle East–Europe Economic Corridor (IMEC) is also among its goals.\n\nWe found no official statement on the law from Türkiye’s foreign ministry.\n\n## What do the data say?\n\nWe compared the law’s definition of the Eastern Mediterranean with the region’s seaborne trade. According to IMF PortWatch satellite data, **452** million tonnes of cargo passed through Türkiye’s ports in 2025. The four countries the law names as partners totalled **337** million tonnes. Türkiye’s ports alone moved about a third more cargo than all four partners combined. The picture did not change in 2026: up to 25 December, **428** million tonnes passed through Türkiye’s ports and **363** million through those of the four partners. Egypt’s share grew this year while Türkiye’s volume fell slightly, but the gap remains.\n\n{{chart:deniz_ticareti}}\n\nThe gap is even larger in port calls. Türkiye’s ports received **50,009** cargo ship calls in 2025; the four partners together had **35,416**.\n\n{{chart:liman_ugrak}}\n\nThis comparison has a limit: Türkiye’s figure includes its Black Sea and Marmara ports, and Egypt’s includes its Red Sea ports. So these numbers do not show the Eastern Mediterranean alone. Still, the data are clear on one point: Türkiye’s ports carry decisive weight in the region’s seaborne trade, and the law’s definition does not reflect it.\n\n## Why now?\n\nAccording to Hürriyet Daily News, the law gained momentum after Libya’s House of Representatives in October approved the 2019 maritime boundary deal with Türkiye. Greece, Cyprus, Israel and Egypt all contest that deal; that is, every country the law names as a partner.\n\n## What we cannot say\n\nWe could not read the law’s text directly; its content rests on several news reports, and only one gives the signing date. How far the law will be implemented, whether funds will follow and what the first reports will say are not yet known. PortWatch data are estimates from ship signals and are not identical to official port statistics. A country’s weight in seaborne trade says nothing on its own about its political or legal position."
  },
  "charts": [
   {
-   "id": "rotalar",
-   "type": "line",
-   "x": [
-    "2014",
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "unit": "kişi",
-   "title_tr": "Avrupa’ya giden deniz rotalarında ölen ve kaybolanlar",
-   "title_en": "Dead and missing on sea routes to Europe",
-   "y_tr": "kişi, 1 Ocak–27 Aralık",
-   "y_en": "people, 1 January–27 December",
-   "series": [
-    {
-     "name_tr": "Orta Akdeniz",
-     "name_en": "Central Mediterranean",
-     "data": [
-      3120,
-      3142,
-      4572,
-      2853,
-      1314,
-      1216,
-      1001,
-      1553,
-      1417,
-      2441,
-      1703,
-      1328,
-      1210
-     ],
-     "color": "#c2410c"
-    },
-    {
-     "name_tr": "Atlantik (Kanarya Adaları)",
-     "name_en": "Atlantic (Canary Islands)",
-     "data": [
-      29,
-      82,
-      169,
-      1,
-      43,
-      162,
-      877,
-      1205,
-      538,
-      910,
-      1231,
-      1191,
-      1055
-     ],
-     "color": "#0b4f6c"
-    },
-    {
-     "name_tr": "Doğu Akdeniz",
-     "name_en": "Eastern Mediterranean",
-     "data": [
-      92,
-      798,
-      395,
-      62,
-      167,
-      71,
-      106,
-      109,
-      381,
-      171,
-      255,
-      371,
-      640
-     ],
-     "color": "#7a5195"
-    },
-    {
-     "name_tr": "Batı Akdeniz",
-     "name_en": "Western Mediterranean",
-     "data": [
-      59,
-      102,
-      128,
-      224,
-      849,
-      550,
-      343,
-      371,
-      611,
-      454,
-      531,
-      444,
-      490
-     ],
-     "color": "#9aa6b0"
-    }
-   ],
-   "source_tr": "IOM Kayıp Göçmenler Projesi (Missing Migrants Project), olay düzeyinde veri, 30 Aralık 2026’da indirildi. Her yıl için 1 Ocak–27 Aralık arası; ölü ve en az kayıp toplamı. GOMD hesabı.",
-   "source_en": "IOM Missing Migrants Project, incident-level data, downloaded 30 December 2026. Each year 1 January–27 December; dead plus minimum missing. GOMD calculation."
-  },
-  {
-   "id": "dogu_akdeniz",
+   "id": "deniz_ticareti",
    "type": "bar",
    "x": [
-    "2014",
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "unit": "kişi",
-   "title_tr": "Doğu Akdeniz rotasında ölen ve kaybolanlar",
-   "title_en": "Dead and missing on the Eastern Mediterranean route",
-   "y_tr": "kişi, 1 Ocak–27 Aralık",
-   "y_en": "people, 1 January–27 December",
-   "series": [
-    {
-     "name_tr": "Doğu Akdeniz",
-     "name_en": "Eastern Mediterranean",
-     "data": [
-      92,
-      798,
-      395,
-      62,
-      167,
-      71,
-      106,
-      109,
-      381,
-      171,
-      255,
-      371,
-      640
-     ],
-     "color": "#7a5195"
-    }
-   ],
-   "source_tr": "IOM Kayıp Göçmenler Projesi. IOM’un “Doğu Akdeniz” rotası Türkiye–Yunanistan geçişlerini ve Libya ile Mısır’dan Girit’e uzanan hattı kapsar. GOMD hesabı.",
-   "source_en": "IOM Missing Migrants Project. IOM’s “Eastern Mediterranean” route covers Türkiye–Greece crossings and the line from Libya and Egypt to Crete. GOMD calculation."
-  },
-  {
-   "id": "olay_ulkesi",
-   "type": "bar",
-   "x": [
-    "Libya",
-    "Yunanistan",
-    "Mısır",
     "Türkiye",
-    "Suriye ve Lübnan"
+    "Mısır",
+    "Yunanistan",
+    "Libya",
+    "İsrail",
+    "Güney Kıbrıs",
+    "Lübnan",
+    "Suriye"
    ],
    "x_en": [
-    "Libya",
-    "Greece",
-    "Egypt",
     "Türkiye",
-    "Syria and Lebanon"
+    "Egypt",
+    "Greece",
+    "Libya",
+    "Israel",
+    "Cyprus (Republic)",
+    "Lebanon",
+    "Syria"
    ],
-   "unit": "kişi",
-   "title_tr": "Doğu Akdeniz’de 2026’daki ölümler: olayın yaşandığı ülke",
-   "title_en": "Eastern Mediterranean deaths in 2026: country of incident",
-   "y_tr": "ölen ve kaybolan, kişi",
-   "y_en": "dead and missing, people",
+   "unit": "milyon ton",
+   "title_tr": "Doğu Akdeniz ülkelerinin limanlarından geçen yük, 2025",
+   "title_en": "Cargo through the ports of Eastern Mediterranean countries, 2025",
+   "y_tr": "milyon ton (ithalat + ihracat)",
+   "y_en": "million tonnes (imports + exports)",
    "series": [
     {
-     "name_tr": "2026",
-     "name_en": "2026",
+     "name_tr": "Deniz yoluyla ticaret",
+     "name_en": "Seaborne trade",
      "data": [
-      273,
-      213,
-      89,
-      60,
-      5
+      452.0,
+      188.8,
+      105.6,
+      37.4,
+      30.0,
+      12.6,
+      11.8,
+      4.5
      ],
-     "color": "#7a5195"
+     "color": "#0b4f6c"
     }
    ],
-   "source_tr": "IOM Kayıp Göçmenler Projesi, 2026 (27 Aralık’a kadar), “Country of Incident” alanı. Ülke, olayın kaydedildiği ya da cesetlerin bulunduğu yerdir. GOMD hesabı.",
-   "source_en": "IOM Missing Migrants Project, 2026 (to 27 December), “Country of Incident” field. The country is where the incident was recorded or bodies were found. GOMD calculation."
+   "source_tr": "IMF PortWatch, günlük liman verisi (AIS uydu verisinden tahmin), 2025 toplamı; ithalat + ihracat. Ülkenin bütün limanları dahildir: Türkiye’de Karadeniz ve Marmara, Mısır’da Kızıldeniz limanları da sayıma girer. GOMD hesabı.",
+   "source_en": "IMF PortWatch, daily port data (estimated from satellite AIS), 2025 total; imports + exports. All of a country’s ports are included: Black Sea and Marmara ports for Türkiye, Red Sea ports for Egypt. GOMD calculation."
+  },
+  {
+   "id": "liman_ugrak",
+   "type": "bar",
+   "x": [
+    "Türkiye",
+    "Mısır",
+    "Yunanistan",
+    "Libya",
+    "İsrail",
+    "Güney Kıbrıs",
+    "Lübnan",
+    "Suriye"
+   ],
+   "x_en": [
+    "Türkiye",
+    "Egypt",
+    "Greece",
+    "Libya",
+    "Israel",
+    "Cyprus (Republic)",
+    "Lebanon",
+    "Syria"
+   ],
+   "unit": "uğrak",
+   "title_tr": "Doğu Akdeniz ülkelerinin limanlarına gemi uğrakları, 2025",
+   "title_en": "Ship port calls in Eastern Mediterranean countries, 2025",
+   "y_tr": "yıllık gemi uğrağı",
+   "y_en": "port calls per year",
+   "series": [
+    {
+     "name_tr": "Gemi uğrağı",
+     "name_en": "Port calls",
+     "data": [
+      50009,
+      11503,
+      15810,
+      2818,
+      4717,
+      3386,
+      2194,
+      815
+     ],
+     "color": "#c2410c"
+    }
+   ],
+   "source_tr": "IMF PortWatch, günlük liman verisi, 2025 toplamı; yük gemileri (konteyner, dökme, genel kargo, ro-ro, tanker). Bütün limanlar dahil. GOMD hesabı.",
+   "source_en": "IMF PortWatch, daily port data, 2025 total; cargo vessels (container, dry bulk, general cargo, ro-ro, tanker). All ports included. GOMD calculation."
   }
  ],
  "news": [
   {
-   "date": "2026-12-30",
-   "source": "IOM",
-   "url": "https://missingmigrants.iom.int/downloads",
-   "title_tr": "Kayıp Göçmenler Projesi verisi",
-   "title_en": "Missing Migrants Project data",
-   "sum_tr": "Yazıdaki bütün ölüm sayımlarının kaynağı olan açık veri.",
-   "sum_en": "Open data behind all death counts in this article.",
+   "date": "2026-12-31",
+   "source": "Greek City Times",
+   "url": "https://greekcitytimes.com/2026/12/31/us-eastern-mediterranean-act-boosts-greece-and-cyprus/",
+   "title_tr": "Doğu Akdeniz yasası Yunanistan ve Kıbrıs’ı güçlendiriyor",
+   "title_en": "US Eastern Mediterranean act boosts Greece and Cyprus",
+   "sum_tr": "İmza tarihi (28 Aralık) ve dört ortak ülke tanımı.",
+   "sum_en": "Signing date (28 December) and the four-partner definition.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-20",
+   "source": "To Vima",
+   "url": "https://www.tovima.com/politics/congress-clears-gateway-act-to-deepen-u-s-ties-with-greece-and-cyprus/",
+   "title_tr": "Kongre Doğu Akdeniz Geçidi Yasası’nı kabul etti",
+   "title_en": "Congress clears Gateway Act to deepen US ties with Greece and Cyprus",
+   "sum_tr": "Oylama tarihleri, enerji projeleri, 3+1 formatı.",
+   "sum_en": "Vote dates, energy projects, the 3+1 format.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-22",
+   "source": "Hürriyet Daily News",
+   "url": "https://www.hurriyetdailynews.com/us-congress-backs-eastmed-bill-excluding-turkiye-230886",
+   "title_tr": "ABD Kongresi Türkiye’yi dışlayan Doğu Akdeniz tasarısını destekledi",
+   "title_en": "US Congress backs EastMed bill excluding Türkiye",
+   "sum_tr": "Türkiye’nin ortaklar arasında olmaması ve Libya anlaşması bağlamı.",
+   "sum_en": "Türkiye’s absence from partners and the Libya deal context.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-21",
+   "source": "Greek Reporter",
+   "url": "https://greekreporter.com/2026/12/21/u-s-senate-passes-eastern-mediterranean-gateway-act/",
+   "title_tr": "ABD Senatosu Doğu Akdeniz Geçidi Yasası’nı kabul etti",
+   "title_en": "US Senate passes Eastern Mediterranean Gateway Act",
+   "sum_tr": "Yasa numarası H.R. 3307.",
+   "sum_en": "Bill number H.R. 3307.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
+  },
+  {
+   "date": "2026-12-25",
+   "source": "IMF PortWatch",
+   "url": "https://portwatch.imf.org/",
+   "title_tr": "Günlük liman verisi",
+   "title_en": "Daily port data",
+   "sum_tr": "Deniz ticareti ve uğrak sayılarının kaynağı.",
+   "sum_en": "Source of trade and port call figures.",
    "kicker_tr": "Veri",
    "kicker_en": "Data"
-  },
-  {
-   "date": "2026-07-21",
-   "source": "UNHCR",
-   "url": "https://www.unhcr.org/news/briefing-notes/unhcr-deeply-saddened-144-people-reportedly-dead-or-missing-west-africa",
-   "title_tr": "UNHCR: Batı Afrika açıklarında 144 kişi öldü ya da kayboldu",
-   "title_en": "UNHCR: 144 people reportedly dead or missing off West Africa",
-   "sum_tr": "4.400 sayısının Kanarya Adaları’na varış olarak geçtiği not.",
-   "sum_en": "The note where 4,400 appears as Canary Islands arrivals.",
-   "kicker_tr": "Kurum",
-   "kicker_en": "Institution"
-  },
-  {
-   "date": "2026-09-17",
-   "source": "Al Jazeera / IOM",
-   "url": "https://www.aljazeera.com/news/2026/9/17/migrant-crossings-to-europe-by-sea-drop-sharply-amid-heightened-risks-iom",
-   "title_tr": "Avrupa’ya deniz geçişleri düştü, ölümler arttı",
-   "title_en": "Migrant sea crossings to Europe drop sharply as deaths rise",
-   "sum_tr": "IOM: varışlar %39 azaldı, ölüm ve kayıplar arttı.",
-   "sum_en": "IOM: arrivals down 39%, deaths and disappearances up.",
-   "kicker_tr": "Haber",
-   "kicker_en": "News"
-  },
-  {
-   "date": "2026-12-29",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
-   "title_tr": "İspanya’ya ulaşmaya çalışırken 5.700’den fazla kişi öldü",
-   "title_en": "Over 5,700 people died trying to reach Spain this year, aid group says",
-   "sum_tr": "Caminando Fronteras’ın sayımı; IOM’dan çok daha yüksek.",
-   "sum_en": "Caminando Fronteras count; far higher than IOM.",
-   "kicker_tr": "Haber",
-   "kicker_en": "News"
   }
  ],
- "data_note_tr": "IOM Missing_Migrants_Global_Figures_allData.csv (son olay 27.12.2026). 1 Ocak–27 Aralık, ölü + en az kayıp. 2026: Orta Akdeniz 1.210; Atlantik 1.055; Doğu Akdeniz 640; Batı Akdeniz 490; dört rota 3.395 (2025: 3.334). Bütün rotalar 6.318 (2025: 7.848). Boğulma içeren ölüm nedeni 3.718. Doğu Akdeniz ülke: Libya 273, Yunanistan 213, Mısır 89, Türkiye 60, Suriye 4, Lübnan 1; konumu Girit/Gavdos/Libya geçen 452.",
- "data_note_en": "IOM Missing_Migrants_Global_Figures_allData.csv (last incident 27 Dec 2026). 1 January–27 December, dead + minimum missing. 2026: Central Med 1,210; Atlantic 1,055; Eastern Med 640; Western Med 490; four routes 3,395 (2025: 3,334). All routes 6,318 (2025: 7,848). Cause of death including drowning 3,718. Eastern Med by country: Libya 273, Greece 213, Egypt 89, Türkiye 60, Syria 4, Lebanon 1; location mentioning Crete/Gavdos/Libya 452.",
- "image": "gundem_veri/img/2026-12-31-denizde-olen-gocmenler/kapak.jpg",
+ "data_note_tr": "IMF PortWatch Daily_Ports_Data. yıl=2025. ülke toplamları (ithalat+ihracat. ton). Türkiye 452.0; Mısır 188.8; Yunanistan 105.6; Libya 37.4; İsrail 30.0; Güney Kıbrıs 12.6; Lübnan 11.8; Suriye 4.5 milyon ton. Dört ortak toplamı 336.9 milyon ton. Uğrak: Türkiye 50.009; dört ortak 35.416.",
+ "data_note_en": "IMF PortWatch Daily_Ports_Data, year=2025, country totals (imports+exports, tonnes). Türkiye 452.0; Egypt 188.8; Greece 105.6; Libya 37.4; Israel 30.0; Cyprus 12.6; Lebanon 11.8; Syria 4.5 million tonnes. Four partners 336.9 million tonnes. Port calls: Türkiye 50,009; four partners 35,416.",
+ "image": "gundem_veri/img/2026-12-31-dogu-akdeniz-yasasi/kapak.jpg",
  "card_tr": {
-  "headline": "Doğu Akdeniz’de göçmen ölümleri 2015’ten bu yana en yüksek düzeyde; çoğu Girit ve Libya açıklarında.",
+  "headline": "Doğu Akdeniz’in en büyük liman ülkesi Türkiye, ABD’nin yeni yasasında yer almıyor.",
   "stats": [
    [
-    "640",
-    "Doğu Akdeniz’de ölen ve kaybolan, 2026"
+    "452 Mt",
+    "Türkiye limanlarından geçen yük, 2025"
    ],
    [
-    "3.395",
-    "Avrupa’ya giden dört deniz rotasında, 2026"
+    "337 Mt",
+    "yasanın dört ortağının toplamı"
    ]
   ],
-  "note": "Grafik: Doğu Akdeniz rotasında ölümler, 2014–2026 · IOM",
-  "chart": "dogu_akdeniz"
+  "note": "Grafik: ülkelerin bütün limanlarından geçen yük, 2025 · IMF PortWatch",
+  "chart": "deniz_ticareti"
  },
  "card_en": {
-  "headline": "Migrant deaths in the Eastern Mediterranean are at their highest since 2015, mostly off Crete and Libya.",
+  "headline": "Türkiye, the Eastern Mediterranean’s largest port nation, is missing from the new US law.",
   "stats": [
    [
-    "640",
-    "dead and missing in the Eastern Mediterranean, 2026"
+    "452 Mt",
+    "cargo through Türkiye’s ports, 2025"
    ],
    [
-    "3,395",
-    "on the four sea routes to Europe, 2026"
+    "337 Mt",
+    "the law’s four partners combined"
    ]
   ],
-  "note": "Chart: deaths on the Eastern Mediterranean route, 2014–2026 · IOM",
-  "chart": "dogu_akdeniz"
+  "note": "Chart: cargo through all ports of each country, 2025 · IMF PortWatch",
+  "chart": "deniz_ticareti"
  },
  "share_tr": {
-  "short": "IOM verisine göre 2026’da Doğu Akdeniz’de 640 göçmen öldü ya da kayboldu: 2015’ten bu yana en yüksek sayı. Ölümlerin çoğu Libya’dan Girit’e uzanan yolda.",
-  "hashtags": "#Göç #Akdeniz #GOMD"
+  "short": "ABD’nin Doğu Akdeniz yasası Türkiye’yi ortak saymıyor. Ama Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ortağın toplamı 337 milyon ton.",
+  "hashtags": "#DoğuAkdeniz #Denizcilik #GOMD"
  },
  "share_en": {
-  "short": "IOM data: 640 migrants died or went missing in the Eastern Mediterranean in 2026, the most since 2015. Most died on the passage from Libya to Crete.",
-  "hashtags": "#Migration #Mediterranean #GOMD"
+  "short": "The US Eastern Mediterranean law leaves Türkiye out. Yet 452 million tonnes moved through its ports in 2025, against 337 million for the four partners.",
+  "hashtags": "#EastMed #Shipping #GOMD"
  }
 }
