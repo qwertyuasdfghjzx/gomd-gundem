@@ -1,136 +1,25 @@
 {
- "id": "2026-12-28-dogu-gronland-balina",
- "date": "2026-12-28",
+ "id": "2026-12-31-denizde-olen-gocmenler",
+ "date": "2026-12-31",
  "schema": 1,
- "sira": 50,
+ "sira": 49,
  "tr": {
-  "kicker": "Ekosistem ve iklim",
-  "title": "Kambur balinalar Doğu Grönland’a geldi",
-  "dek": "Kambur balina 2001’e kadar gemili sayımlarda hiç görülmüyordu; 2024’te 150’den fazla kayıt var. Bölgede yaz suları yaklaşık 1 °C ısındı. Uçak sayımlarında ise 2015’ten sonra belirgin bir artış yok.",
-  "body": "Doğu Grönland kıyılarında büyük balinalar eskiden seyrek görülürdü: su soğuktu, yazın bile kıyı boyunca buz sürükleniyordu. Bugün aynı kıyıda her yaz binlerce balina besleniyor.\n\nGrönland Doğal Kaynaklar Enstitüsü’nün öncülük ettiği çalışma ağustosta yayımlandı, 25 Aralık’ta dolaşıma giren özetiyle yeniden gündeme geldi. Özet, 2024 yazında bölgede yaklaşık **16.000** balina olduğunu ve denizin 1990’lardan beri yaklaşık 2 °C ısındığını söylüyor. Biz makalenin kendisini okuduk, sıcaklığı da iki açık veri setiyle sınadık.\n\n## Sıfırdan 150’ye\n\nEn çarpıcı değişim kambur balinada. Kuzey Atlantik’te birkaç yılda bir yapılan gemili sayımlarda, Doğu Grönland açığında 2001’e kadar hiç kambur balina görülmedi. 2007’de **7**, 2015’te **26**, 2024’te **150’den fazla** kayıt var.\n\n{{chart:kambur}}\n\nBunlar görülen balinalar, bölgedeki bütün balinalar değil. Makale her sayımda ne kadar yol gidildiğini vermiyor. Bu yüzden artışın yönü açık, ama tam hızı bu sayılardan çıkarılamaz.\n\n## 16.000 nereden geliyor?\n\nNüfus tahmini ayrı bir yöntemden, uçakla yapılan sayımdan geliyor. Kıyıdan yaklaşık 50 km açığa kadar olan şerit, Ağustos 2015’te ve Ağustos 2024’te tarandı. 2024 tahminleri 3.898 kambur, 5.155 oluklu ve 6.370 minke balinası. Toplamı **15.400** dolayında; özetteki 16.000, yuvarlanmış sayıların toplamı.\n\n{{chart:tahmin}}\n\nBelirsizlik büyük. Örneğin oluklu balina için %95 güven aralığı 2.540 ile 10.462 arasında. Öte yandan araştırmacılar, türü belirlenemeyen çok sayıda balinayı hesaba katmadıkları için gerçek sayının daha yüksek olabileceğini belirtiyor.\n\nAsıl dikkat çekici nokta şu: uçak sayımlarına göre kambur ve oluklu balina 2015 ile 2024 arasında **artmamış** görünüyor. Yalnız minke balinası 2.762’den 6.370’e çıkıyor. Hesabımıza göre bu artış bile kesin değil, çünkü iki tahminin güven aralıkları örtüşüyor. Yani uçaktan bakınca balinalar 2015’te zaten oradaydı; gemi kayıtları ise artışın sürdüğünü düşündürüyor. İki yöntem aynı hikâyeyi anlatmıyor.\n\n## Deniz ısındı, ama 2 °C değil\n\nMakale, 1990’ların sonundaki kırılmadan sonra yaz ortalamasının yaklaşık **1 °C** arttığını yazıyor. Basın özetindeki 2 °C makalede geçmiyor.\n\nBiz de baktık. İzlanda ile Grönland arasını kapsayan alanda, 1996–2024 yazları 1982–1995 yazlarından uydu ağırlıklı veride **1,0 °C**, gemi ve şamandıra ölçümlerine dayanan veride **1,1 °C** daha sıcak. İki sonuç da makaleyle uyumlu, özetle değil.\n\n{{chart:sicaklik}}\n\nKıyıya yaklaşınca fark küçülüyor. Uydu ağırlıklı veride, Grönland kıyısından 100 km’ye kadar olan şeritte yaz ısınması yalnız **0,6 °C**. Yıldan yıla oynaklık da yüksek. Bu şerit buzla kaplı olabildiği için ölçüm burada daha zayıf.\n\n## Neden geldiler?\n\nAraştırmacılar iki nedeni birlikte öne sürüyor. Birincisi, ticari avcılık bitince balina nüfusları toparlandı. İkincisi, yaz buzu azaldı ve kıyı balinalara açıldı. Olası üçüncü halka, yağlı küçük bir balık olan kapelin: 2003’ten sonra sonbaharda İzlanda’nın kuzeyinden Grönland sahanlığına kaydığı biliniyor.\n\nMakale, kapelinin yaz aylarında da ısınma yüzünden yer değiştirdiği fikrini “çekici bir hipotez” diye sunuyor, kanıtlanmış saymıyor. 2000’den önce bölgede ne kadar kapelin ve kril bulunduğu bilinmiyor.\n\nSofra ise büyük. Üç türün 120 günlük yaz döneminde yaklaşık **880 bin ton** av tükettiği hesaplanıyor; olası aralık 580 bin ile 1,3 milyon ton. Araştırmacılar bunu kesin bir ölçüm değil, büyüklük mertebesi sayıyor.\n\nBu, herkes için iyi haber değil. Araştırmacılara göre buza bağlı yaşayan denizgergedanı, yaşam alanını giderek bu yeni gelenlerle paylaşıyor ya da onlara bırakıyor.\n\n## Neyi söyleyemiyoruz\n\nUçak sayımı yalnız iki yaza dayanıyor; aradaki yılları bilmiyoruz. 2024 tahmininin yöntemini anlatan makale henüz yayımlanmadı, ham veriyi de görmedik. Uydu verisinde 1994 ve 1998 yazları eksik olduğu için hesaba girmedi. Sıcaklık hesabımız balinaların neden geldiğini göstermez; yalnız denizin ne kadar ısındığını gösterir. Avcılığın bitmesi, buzun azalması ve avın yer değiştirmesinin paylarını ayıran bir çalışma da yok."
+  "kicker": "Göç ve deniz",
+  "title": "Doğu Akdeniz, göçmenler için 2015’ten beri en ölümcül yılını geçirdi",
+  "dek": "IOM verisine göre 2026’da Avrupa’ya giden dört deniz rotasında 3.395 kişi öldü ya da kayboldu. Doğu Akdeniz’de 640 kişi; 2015’ten bu yana en yüksek sayı. Ölümlerin çoğu Ege’de değil, Libya’dan Girit’e uzanan yolda.",
+  "body": "Yılın son günlerinde haberlerde aynı sayı dolaşıyor: BM Mülteciler Yüksek Komiserliği’ne (UNHCR) atfedilen açıklamaya göre 2026’da denizde en az **4.400** kişi öldü ya da kayboldu. Biz bu açıklamanın kendisini bulamadık. Bulabildiğimiz Temmuz tarihli bir UNHCR notunda 4.400, Kanarya Adaları’na o tarihe kadar ulaşan göçmen sayısı olarak geçiyor. Bu yüzden ölümleri doğrudan Uluslararası Göç Örgütü’nün (IOM) olay olay tuttuğu açık veriden saydık.\n\n## IOM verisi ne diyor?\n\nIOM’un Kayıp Göçmenler Projesi, 1 Ocak–27 Aralık 2026 arasında Avrupa’ya giden dört deniz rotasında **3.395** kişinin öldüğünü ya da kaybolduğunu kaydetmiş. Geçen yılın aynı döneminde bu sayı **3.334** idi. Dünya genelinde, bütün rotalarda boğulma kaynaklı ölüm ve kayıp ise **3.718**. Kara yolları dahil bütün göç yollarında IOM’un kaydettiği ölüm ve kayıp **6.318**; 2025’in aynı döneminde **7.848** idi. Düşüş en çok Afganistan–İran, Afrika Boynuzu ve Sahra yollarında görülüyor; Avrupa’ya giden deniz yollarında ise ölümler azalmadı.\n\nYani IOM’un kayıtları 4.400’ün altında kalıyor. Fark, kayıtların sonradan güncellenmesinden, farklı tanımlardan ya da UNHCR’nin başka kaynakları da saymasından kaynaklanabilir. İspanya’ya giden rotalarda fark daha da büyük: bir sivil toplum kuruluşu olan Caminando Fronteras 15 Aralık’a kadar **5.735** ölüm sayarken IOM’un iki rotadaki toplamı **1.545**. Kuruluş, ailelerden gelen kayıp tekne bildirimlerini de sayıyor.\n\n{{chart:rotalar}}\n\nRotalar arasında tablo farklı. Orta Akdeniz’de **1.210** ölüm ve kayıp var; bu, 2020’den beri en düşük düzey, ama rota hâlâ en ölümcülü. Atlantik’ten Kanarya Adaları’na giden yolda **1.055**, Batı Akdeniz’de **490** kişi öldü ya da kayboldu.\n\n## Doğu Akdeniz: 2015’ten beri en kötü yıl\n\nTürkiye’yi en yakından ilgilendiren rota, en hızlı kötüleşen rota. IOM’un Doğu Akdeniz rotasında 2026’da **640** kişi öldü ya da kayboldu; bu, 2015’teki **798**’den bu yana en yüksek sayı ve geçen yılın (371) %73 üzerinde.\n\n{{chart:dogu_akdeniz}}\n\nAma artışın kaynağı Ege değil. IOM’un kayıtlarında 640 ölümün **452**’si Girit, Gavdos ya da Libya ile bağlantılı olaylarda yaşanmış. Olayın kaydedildiği ülkeye göre en büyük pay **Libya** (273) ve **Yunanistan**’da (213); Türkiye’de kaydedilen ölüm ve kayıp **60**. Libya’nın doğusundan Girit’e uzanan uzun ve açık deniz yolu, bölgenin en ölümcül hattına dönüşmüş görünüyor. Bu yolda tekneler yüzlerce kilometre açık denizde kalıyor; Ege’deki kısa geçişlerden farklı olarak kıyıdan yardım ulaşması çok daha zor. Türkiye’yi ilgilendiren ölümler yalnız denizde de değil: IOM, aynı dönemde İran’dan Türkiye’ye geçişlerde **51**, Suriye’den Türkiye’ye geçişlerde **16** ölüm ve kayıp kaydetmiş.\n\n{{chart:olay_ulkesi}}\n\nEylül’de yayımlanan IOM raporu da aynı eğilime işaret etmişti: Avrupa’ya deniz yoluyla ulaşanların sayısı yılın ilk dokuz ayında %39 azalmış, ama ölümler artmıştı. Daha az kişi geçiyor, ama geçenler daha uzun ve tehlikeli yolları kullanıyor.\n\n## Neyi söyleyemiyoruz\n\nIOM’un sayıları en az tahminlerdir; cesedi bulunmayan, tanığı olmayan batmalar kayda hiç girmeyebilir. Son haftaların kayıtları ön veridir ve artabilir. “Olayın ülkesi”, ölümün gerçekleştiği değil, kaydedildiği ya da cesetlerin bulunduğu ülke olabilir. Boğulma kaynaklı ölümler deniz ölümlerinin yaklaşık bir göstergesidir, tam karşılığı değildir. UNHCR’ye atfedilen 4.400 sayısının hangi dönemi ve hangi rotaları kapsadığını doğrulayamadık."
  },
  "en": {
-  "kicker": "Ecosystems and climate",
-  "title": "Humpback whales have arrived in East Greenland",
-  "dek": "Ship surveys saw no humpback whales here up to 2001; in 2024 they recorded more than 150. Summer waters have warmed by about 1 °C. Aerial surveys show no clear increase since 2015.",
-  "body": "Large whales used to be a rare sight along the coast of East Greenland: the water was cold, and ice drifted along the shore even in summer. Today thousands of whales feed along the same coast every summer.\n\nThe study, led by the Greenland Institute of Natural Resources, was published in August and returned to the news with a summary circulated on 25 December. The summary says there were about **16,000** whales in the area in summer 2024 and that the sea has warmed by about 2 °C since the 1990s. We read the paper itself and tested the temperature claim with two open datasets.\n\n## From zero to 150\n\nThe most striking change is in the humpback whale. In the ship surveys carried out every few years in the North Atlantic, no humpbacks were seen off East Greenland up to 2001. There were **7** records in 2007, **26** in 2015 and **more than 150** in 2024.\n\n{{chart:kambur}}\n\nThese are whales that were seen, not all the whales in the area. The paper does not say how much distance each survey covered. The direction is clear, but the exact pace cannot be read from these numbers.\n\n## Where does 16,000 come from?\n\nThe population estimate comes from a different method, counting from aircraft. A strip reaching about 50 km offshore was surveyed in August 2015 and August 2024. The 2024 estimates are 3,898 humpback, 5,155 fin and 6,370 minke whales. They add up to about **15,400**; the 16,000 in the summary is the sum of rounded figures.\n\n{{chart:tahmin}}\n\nThe uncertainty is large. For fin whales, for example, the 95% confidence interval runs from 2,540 to 10,462. On the other hand, the researchers say the true numbers may be higher, because they left out many whales whose species could not be identified.\n\nThe most notable point is this: according to the aerial surveys, humpback and fin whales do **not** appear to have increased between 2015 and 2024. Only the minke whale rises, from 2,762 to 6,370. By our calculation even that rise is not certain, because the confidence intervals of the two estimates overlap. Seen from the air, then, the whales were already there in 2015, while the ship records suggest that the increase continued. The two methods do not tell the same story.\n\n## The sea has warmed, but not by 2 °C\n\nThe paper says the summer average rose by about **1 °C** after a shift in the late 1990s. The 2 °C in the press summary does not appear in the paper.\n\nWe checked too. In the area between Iceland and Greenland, the summers of 1996–2024 were **1.0 °C** warmer than those of 1982–1995 in a mainly satellite-based dataset and **1.1 °C** warmer in one based on ship and buoy measurements. Both results agree with the paper, not with the summary.\n\n{{chart:sicaklik}}\n\nThe difference shrinks closer to the coast. In the mainly satellite-based dataset, summer warming in the strip within 100 km of Greenland is only **0.6 °C**. It also varies a lot from year to year. This strip can be covered by ice, so the measurements are weaker here.\n\n## Why did they come?\n\nThe researchers put forward two causes together. First, whale populations recovered once commercial whaling ended. Second, summer ice declined and the coast opened up to whales. A possible third link is capelin, a small oily fish, which is known to have shifted in autumn from north of Iceland towards the Greenland shelf after 2003.\n\nThe paper presents the idea that warming also moved capelin in summer as “an attractive hypothesis”, not as proven. How much capelin and krill the area held before 2000 is unknown.\n\nThe meal is a large one. The three species are estimated to eat about **880,000 tonnes** of prey over a 120-day summer season, with a possible range of 580,000 to 1.3 million tonnes. The researchers regard this as an order of magnitude, not a precise measurement.\n\nThis is not good news for everyone. According to the researchers, the narwhal, which depends on ice, increasingly shares its habitat with these newcomers or loses it to them.\n\n## What we cannot say\n\nThe aerial survey rests on just two summers, and we do not know what happened in between. The paper describing the 2024 method has not been published yet, and we have not seen the raw data. The summers of 1994 and 1998 are incomplete in the satellite-based data and were left out. Our temperature calculation does not show why the whales came, only how much the sea warmed. Nor is there a study that separates the roles of the end of whaling, the loss of ice and the movement of prey."
+  "kicker": "Migration at sea",
+  "title": "The Eastern Mediterranean had its deadliest year for migrants since 2015",
+  "dek": "IOM data show 3,395 people dead or missing on the four sea routes to Europe in 2026. On the Eastern Mediterranean the toll was 640, the highest since 2015. Most deaths came not in the Aegean but on the passage from Libya to Crete.",
+  "body": "In the last days of the year the same number has been circulating: according to a statement attributed to the UN refugee agency (UNHCR), at least **4,400** people died or went missing at sea in 2026. We could not find that statement itself. In a July UNHCR note we did find, 4,400 appears as the number of migrants who had reached the Canary Islands by that date. So we counted the deaths directly from the open data the International Organization for Migration (IOM) keeps incident by incident.\n\n## What do the IOM data say?\n\nIOM’s Missing Migrants Project recorded **3,395** people dead or missing on the four sea routes to Europe between 1 January and 27 December 2026, against **3,334** in the same period last year. Worldwide, deaths and disappearances by drowning on all routes total **3,718**. Across all migration routes, land included, IOM recorded **6,318** dead and missing, against **7,848** in the same period of 2025. The fall is largest on the Afghanistan–Iran, Horn of Africa and Sahara routes; on the sea routes to Europe, deaths did not fall.\n\nSo the IOM records fall below 4,400. The gap may come from later updates, different definitions, or UNHCR counting other sources. On the routes to Spain the gap is even larger: the NGO Caminando Fronteras counts **5,735** deaths up to 15 December, while IOM’s total for the two routes is **1,545**. The NGO also counts boats reported missing by families.\n\n{{chart:rotalar}}\n\nThe picture differs by route. The Central Mediterranean has **1,210** dead and missing, the lowest since 2020, yet it remains the deadliest route. On the Atlantic route to the Canary Islands **1,055** people died or went missing, and **490** in the Western Mediterranean.\n\n## Eastern Mediterranean: the worst year since 2015\n\nThe route closest to Türkiye is the one worsening fastest. On IOM’s Eastern Mediterranean route, **640** people died or went missing in 2026, the highest since **798** in 2015 and 73% above last year (371).\n\n{{chart:dogu_akdeniz}}\n\nBut the rise does not come from the Aegean. In IOM’s records, **452** of the 640 deaths were in incidents linked to Crete, Gavdos or Libya. By country of incident, the largest shares are **Libya** (273) and **Greece** (213); deaths and disappearances recorded in Türkiye number **60**. The long open-sea passage from eastern Libya to Crete appears to have become the region’s deadliest line. Boats on this route spend hundreds of kilometres in open water; unlike the short Aegean crossings, help from the shore is much harder to reach. Deaths linked to Türkiye are not only at sea: in the same period IOM recorded **51** dead and missing on crossings from Iran to Türkiye and **16** from Syria to Türkiye.\n\n{{chart:olay_ulkesi}}\n\nAn IOM report in September pointed the same way: sea arrivals to Europe fell 39% in the first nine months of the year, but deaths rose. Fewer people are crossing, but those who do take longer and more dangerous routes.\n\n## What we cannot say\n\nIOM figures are minimum estimates; shipwrecks with no bodies and no witnesses may never be recorded. Records from recent weeks are preliminary and may rise. The “country of incident” may be where a death was recorded or bodies were found, not where it happened. Drowning deaths are an approximate indicator of deaths at sea, not an exact match. We could not verify which period and routes the 4,400 figure attributed to UNHCR covers."
  },
  "charts": [
   {
-   "id": "kambur",
-   "type": "bar",
-   "x": [
-    "1987",
-    "1989",
-    "1995",
-    "2001",
-    "2007",
-    "2015",
-    "2024"
-   ],
-   "unit": "",
-   "title_tr": "Doğu Grönland açığında kambur balina kayıtları",
-   "title_en": "Humpback whale records off East Greenland",
-   "y_tr": "gemili sayımda kayıt",
-   "y_en": "records in ship surveys",
-   "series": [
-    {
-     "name_tr": "Kambur balina",
-     "name_en": "Humpback whale",
-     "data": [
-      0,
-      0,
-      0,
-      0,
-      7,
-      26,
-      150
-     ],
-     "color": "#0b4f6c"
-    }
-   ],
-   "source_tr": "Kuzey Atlantik gemili balina sayımları (NASS), 60°K’nin kuzeyi ve 29°B’nin batısı; aktaran Heide-Jørgensen ve ark. (2026), CC BY. 2024 değeri “150’den fazla”dır. Sayım çabası yıllara göre düzeltilmemiştir.",
-   "source_en": "North Atlantic Sightings Surveys (NASS), north of 60°N and west of 29°W, as reported by Heide-Jørgensen et al. (2026), CC BY. The 2024 value is “over 150”. Not corrected for survey effort."
-  },
-  {
-   "id": "tahmin",
-   "type": "bar",
-   "x": [
-    "Kambur balina",
-    "Oluklu balina",
-    "Minke balinası"
-   ],
-   "x_en": [
-    "Humpback whale",
-    "Fin whale",
-    "Minke whale"
-   ],
-   "unit": "",
-   "title_tr": "Uçak sayımına göre balina tahmini, 2015 ve 2024",
-   "title_en": "Whale estimates from aerial surveys, 2015 and 2024",
-   "y_tr": "tahmini balina sayısı",
-   "y_en": "estimated number of whales",
-   "series": [
-    {
-     "name_tr": "2015",
-     "name_en": "2015",
-     "data": [
-      4223,
-      6440,
-      2762
-     ],
-     "color": "#8fb3c2"
-    },
-    {
-     "name_tr": "2024",
-     "name_en": "2024",
-     "data": [
-      3898,
-      5155,
-      6370
-     ],
-     "color": "#0b4f6c"
-    }
-   ],
-   "source_tr": "Heide-Jørgensen ve ark. (2026), CC BY, Tablo 1. %95 güven aralıkları 2015: 1.845–9.666; 3.901–10.632; 1.160–6.574. 2024: 2.096–7.247; 2.540–10.462; 3.490–11.626.",
-   "source_en": "Heide-Jørgensen et al. (2026), CC BY, Table 1. 95% confidence intervals for 2015: 1,845–9,666; 3,901–10,632; 1,160–6,574. For 2024: 2,096–7,247; 2,540–10,462; 3,490–11,626."
-  },
-  {
-   "id": "sicaklik",
+   "id": "rotalar",
    "type": "line",
    "x": [
-    "1982",
-    "1983",
-    "1984",
-    "1985",
-    "1986",
-    "1987",
-    "1988",
-    "1989",
-    "1990",
-    "1991",
-    "1992",
-    "1993",
-    "1994",
-    "1995",
-    "1996",
-    "1997",
-    "1998",
-    "1999",
-    "2000",
-    "2001",
-    "2002",
-    "2003",
-    "2004",
-    "2005",
-    "2006",
-    "2007",
-    "2008",
-    "2009",
-    "2010",
-    "2011",
-    "2012",
-    "2013",
     "2014",
     "2015",
     "2016",
@@ -145,184 +34,269 @@
     "2025",
     "2026"
    ],
-   "unit": "°C",
-   "title_tr": "Yaz deniz yüzeyi sıcaklığı, 1982–1995 ortalamasından fark",
-   "title_en": "Summer sea surface temperature, difference from the 1982–1995 mean",
-   "y_tr": "fark, °C",
-   "y_en": "difference, °C",
+   "unit": "kişi",
+   "title_tr": "Avrupa’ya giden deniz rotalarında ölen ve kaybolanlar",
+   "title_en": "Dead and missing on sea routes to Europe",
+   "y_tr": "kişi, 1 Ocak–27 Aralık",
+   "y_en": "people, 1 January–27 December",
    "series": [
     {
-     "name_tr": "OISST (uydu ağırlıklı)",
-     "name_en": "OISST (mainly satellite)",
+     "name_tr": "Orta Akdeniz",
+     "name_en": "Central Mediterranean",
      "data": [
-      -0.28,
-      -0.78,
-      -0.29,
-      0.39,
-      0.17,
-      0.69,
-      0.1,
-      -0.35,
-      0.56,
-      0.86,
-      -0.36,
-      -0.62,
-      null,
-      -0.09,
-      0.81,
-      0.67,
-      null,
-      0.73,
-      0.68,
-      0.79,
-      0.56,
-      1.98,
-      1.37,
-      0.99,
-      0.63,
-      1.48,
-      1.33,
-      1.51,
-      1.79,
-      0.5,
-      1.66,
-      0.46,
-      1.75,
-      0.09,
-      1.77,
-      0.77,
-      0.67,
-      1.64,
-      0.8,
-      1.35,
-      0.82,
-      1.28,
-      0.33,
-      1.75,
-      1.46
+      3120,
+      3142,
+      4572,
+      2853,
+      1314,
+      1216,
+      1001,
+      1553,
+      1417,
+      2441,
+      1703,
+      1328,
+      1210
      ],
      "color": "#c2410c"
     },
     {
-     "name_tr": "ERSST (gemi ve şamandıra)",
-     "name_en": "ERSST (ships and buoys)",
+     "name_tr": "Atlantik (Kanarya Adaları)",
+     "name_en": "Atlantic (Canary Islands)",
      "data": [
-      -0.06,
-      -0.72,
-      -0.21,
-      0.28,
-      0.16,
-      1.01,
-      -0.01,
-      -0.35,
-      0.32,
-      0.93,
-      -0.52,
-      -0.67,
-      0.01,
-      -0.17,
-      0.34,
-      0.67,
-      0.94,
-      0.6,
-      0.66,
-      1.15,
-      0.5,
-      2.11,
-      1.42,
-      1.22,
-      0.65,
-      1.52,
-      1.54,
-      1.72,
-      2.24,
-      0.74,
-      2.11,
-      0.54,
-      1.97,
-      0.18,
-      1.61,
-      1.29,
-      0.42,
-      1.84,
-      0.98,
-      1.05,
-      0.59,
-      1.38,
-      0.56,
-      1.39,
-      1.49
+      29,
+      82,
+      169,
+      1,
+      43,
+      162,
+      877,
+      1205,
+      538,
+      910,
+      1231,
+      1191,
+      1055
      ],
      "color": "#0b4f6c"
+    },
+    {
+     "name_tr": "Doğu Akdeniz",
+     "name_en": "Eastern Mediterranean",
+     "data": [
+      92,
+      798,
+      395,
+      62,
+      167,
+      71,
+      106,
+      109,
+      381,
+      171,
+      255,
+      371,
+      640
+     ],
+     "color": "#7a5195"
+    },
+    {
+     "name_tr": "Batı Akdeniz",
+     "name_en": "Western Mediterranean",
+     "data": [
+      59,
+      102,
+      128,
+      224,
+      849,
+      550,
+      343,
+      371,
+      611,
+      454,
+      531,
+      444,
+      490
+     ],
+     "color": "#9aa6b0"
     }
    ],
-   "source_tr": "NOAA OISST v2.1 ve ERSST v5; haziran–ağustos, 60–70°K, 45–15°B. GOMD hesabı. OISST’te 1994 ve 1998 yazları eksik.",
-   "source_en": "NOAA OISST v2.1 and ERSST v5; June–August, 60–70°N, 45–15°W. GOMD calculation. The summers of 1994 and 1998 are missing in OISST."
+   "source_tr": "IOM Kayıp Göçmenler Projesi (Missing Migrants Project), olay düzeyinde veri, 30 Aralık 2026’da indirildi. Her yıl için 1 Ocak–27 Aralık arası; ölü ve en az kayıp toplamı. GOMD hesabı.",
+   "source_en": "IOM Missing Migrants Project, incident-level data, downloaded 30 December 2026. Each year 1 January–27 December; dead plus minimum missing. GOMD calculation."
+  },
+  {
+   "id": "dogu_akdeniz",
+   "type": "bar",
+   "x": [
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "unit": "kişi",
+   "title_tr": "Doğu Akdeniz rotasında ölen ve kaybolanlar",
+   "title_en": "Dead and missing on the Eastern Mediterranean route",
+   "y_tr": "kişi, 1 Ocak–27 Aralık",
+   "y_en": "people, 1 January–27 December",
+   "series": [
+    {
+     "name_tr": "Doğu Akdeniz",
+     "name_en": "Eastern Mediterranean",
+     "data": [
+      92,
+      798,
+      395,
+      62,
+      167,
+      71,
+      106,
+      109,
+      381,
+      171,
+      255,
+      371,
+      640
+     ],
+     "color": "#7a5195"
+    }
+   ],
+   "source_tr": "IOM Kayıp Göçmenler Projesi. IOM’un “Doğu Akdeniz” rotası Türkiye–Yunanistan geçişlerini ve Libya ile Mısır’dan Girit’e uzanan hattı kapsar. GOMD hesabı.",
+   "source_en": "IOM Missing Migrants Project. IOM’s “Eastern Mediterranean” route covers Türkiye–Greece crossings and the line from Libya and Egypt to Crete. GOMD calculation."
+  },
+  {
+   "id": "olay_ulkesi",
+   "type": "bar",
+   "x": [
+    "Libya",
+    "Yunanistan",
+    "Mısır",
+    "Türkiye",
+    "Suriye ve Lübnan"
+   ],
+   "x_en": [
+    "Libya",
+    "Greece",
+    "Egypt",
+    "Türkiye",
+    "Syria and Lebanon"
+   ],
+   "unit": "kişi",
+   "title_tr": "Doğu Akdeniz’de 2026’daki ölümler: olayın yaşandığı ülke",
+   "title_en": "Eastern Mediterranean deaths in 2026: country of incident",
+   "y_tr": "ölen ve kaybolan, kişi",
+   "y_en": "dead and missing, people",
+   "series": [
+    {
+     "name_tr": "2026",
+     "name_en": "2026",
+     "data": [
+      273,
+      213,
+      89,
+      60,
+      5
+     ],
+     "color": "#7a5195"
+    }
+   ],
+   "source_tr": "IOM Kayıp Göçmenler Projesi, 2026 (27 Aralık’a kadar), “Country of Incident” alanı. Ülke, olayın kaydedildiği ya da cesetlerin bulunduğu yerdir. GOMD hesabı.",
+   "source_en": "IOM Missing Migrants Project, 2026 (to 27 December), “Country of Incident” field. The country is where the incident was recorded or bodies were found. GOMD calculation."
   }
  ],
  "news": [
   {
-   "date": "2026-12-25",
-   "source": "ScienceDaily / Frontiers",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-   "title_tr": "16.000 balina Arktik’te beklenmedik bir beslenme alanı buldu",
-   "title_en": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-   "sum_tr": "Çalışmanın basın özeti; 16.000 balina ve 2 °C ısınma sayıları burada geçiyor.",
-   "sum_en": "Press summary of the study; the source of the 16,000 and 2 °C figures.",
+   "date": "2026-12-30",
+   "source": "IOM",
+   "url": "https://missingmigrants.iom.int/downloads",
+   "title_tr": "Kayıp Göçmenler Projesi verisi",
+   "title_en": "Missing Migrants Project data",
+   "sum_tr": "Yazıdaki bütün ölüm sayımlarının kaynağı olan açık veri.",
+   "sum_en": "Open data behind all death counts in this article.",
+   "kicker_tr": "Veri",
+   "kicker_en": "Data"
+  },
+  {
+   "date": "2026-07-21",
+   "source": "UNHCR",
+   "url": "https://www.unhcr.org/news/briefing-notes/unhcr-deeply-saddened-144-people-reportedly-dead-or-missing-west-africa",
+   "title_tr": "UNHCR: Batı Afrika açıklarında 144 kişi öldü ya da kayboldu",
+   "title_en": "UNHCR: 144 people reportedly dead or missing off West Africa",
+   "sum_tr": "4.400 sayısının Kanarya Adaları’na varış olarak geçtiği not.",
+   "sum_en": "The note where 4,400 appears as Canary Islands arrivals.",
+   "kicker_tr": "Kurum",
+   "kicker_en": "Institution"
+  },
+  {
+   "date": "2026-09-17",
+   "source": "Al Jazeera / IOM",
+   "url": "https://www.aljazeera.com/news/2026/9/17/migrant-crossings-to-europe-by-sea-drop-sharply-amid-heightened-risks-iom",
+   "title_tr": "Avrupa’ya deniz geçişleri düştü, ölümler arttı",
+   "title_en": "Migrant sea crossings to Europe drop sharply as deaths rise",
+   "sum_tr": "IOM: varışlar %39 azaldı, ölüm ve kayıplar arttı.",
+   "sum_en": "IOM: arrivals down 39%, deaths and disappearances up.",
    "kicker_tr": "Haber",
    "kicker_en": "News"
   },
   {
-   "date": "2026-08-20",
-   "source": "Frontiers in Marine Science",
-   "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1839547/full",
-   "title_tr": "Doğu Grönland boyunca balinaların beslenme akını",
-   "title_en": "Feeding frenzies of baleen whales along East Greenland",
-   "sum_tr": "Asıl makale: 2015 ve 2024 uçak sayımları, gemi kayıtları, uydu vericili 15 balina.",
-   "sum_en": "The original paper: 2015 and 2024 aerial surveys, ship records and 15 satellite-tagged whales.",
-   "kicker_tr": "Bilim",
-   "kicker_en": "Science"
+   "date": "2026-12-29",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
+   "title_tr": "İspanya’ya ulaşmaya çalışırken 5.700’den fazla kişi öldü",
+   "title_en": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "sum_tr": "Caminando Fronteras’ın sayımı; IOM’dan çok daha yüksek.",
+   "sum_en": "Caminando Fronteras count; far higher than IOM.",
+   "kicker_tr": "Haber",
+   "kicker_en": "News"
   }
  ],
- "data_note_tr": "Balina sayıları makaleden alındı; toplamlar GOMD hesabı (2015: 13.425; 2024: 15.423). Minke balinasındaki artışın sınaması, güven aralıklarının log-normal ve iki sayımın bağımsız olduğu varsayımıyla yapıldı: oran 2,3; %95 aralık 0,8–6,6. Sıcaklık: NOAA OISST v2.1 (0,25°, beş günde bir örnek) ve ERSST v5 (2°, aylık), 28 Aralık 2026’da indirildi. Her ayında en az üç örnek bulunmayan yazlar dışarıda bırakıldı. Kıyı şeridi: Doğu Grönland karasına 100 km’den yakın 491 deniz hücresi. Alan ortalamaları enlemle ağırlıklandırıldı.",
- "data_note_en": "Whale numbers are from the paper; totals are GOMD calculations (2015: 13,425; 2024: 15,423). The minke increase was tested assuming log-normal intervals and independent surveys: ratio 2.3, 95% range 0.8–6.6. Temperature: NOAA OISST v2.1 (0.25°, sampled every five days) and ERSST v5 (2°, monthly), downloaded on 28 December 2026. Summers without at least three samples in every month were excluded. Coastal strip: 491 sea cells within 100 km of East Greenland. Area means are weighted by latitude.",
- "image": "gundem_veri/img/2026-12-28-dogu-gronland-balina/kapak.jpg",
+ "data_note_tr": "IOM Missing_Migrants_Global_Figures_allData.csv (son olay 27.12.2026). 1 Ocak–27 Aralık, ölü + en az kayıp. 2026: Orta Akdeniz 1.210; Atlantik 1.055; Doğu Akdeniz 640; Batı Akdeniz 490; dört rota 3.395 (2025: 3.334). Bütün rotalar 6.318 (2025: 7.848). Boğulma içeren ölüm nedeni 3.718. Doğu Akdeniz ülke: Libya 273, Yunanistan 213, Mısır 89, Türkiye 60, Suriye 4, Lübnan 1; konumu Girit/Gavdos/Libya geçen 452.",
+ "data_note_en": "IOM Missing_Migrants_Global_Figures_allData.csv (last incident 27 Dec 2026). 1 January–27 December, dead + minimum missing. 2026: Central Med 1,210; Atlantic 1,055; Eastern Med 640; Western Med 490; four routes 3,395 (2025: 3,334). All routes 6,318 (2025: 7,848). Cause of death including drowning 3,718. Eastern Med by country: Libya 273, Greece 213, Egypt 89, Türkiye 60, Syria 4, Lebanon 1; location mentioning Crete/Gavdos/Libya 452.",
+ "image": "gundem_veri/img/2026-12-31-denizde-olen-gocmenler/kapak.jpg",
  "card_tr": {
-  "headline": "Doğu Grönland’a balinalar geldi: gemili sayımlar 2001’e kadar tek kambur balina görmemişti.",
+  "headline": "Doğu Akdeniz’de göçmen ölümleri 2015’ten bu yana en yüksek düzeyde; çoğu Girit ve Libya açıklarında.",
   "stats": [
    [
-    "150+",
-    "kambur balina kaydı, 2024 gemili sayımı; 2007’de 7"
+    "640",
+    "Doğu Akdeniz’de ölen ve kaybolan, 2026"
    ],
    [
-    "+1 °C",
-    "yaz sularındaki ısınma"
+    "3.395",
+    "Avrupa’ya giden dört deniz rotasında, 2026"
    ]
   ],
-  "note": "Grafik: kambur balina kayıtları, 1987–2024 · NASS",
-  "chart": "kambur"
+  "note": "Grafik: Doğu Akdeniz rotasında ölümler, 2014–2026 · IOM",
+  "chart": "dogu_akdeniz"
  },
  "card_en": {
-  "headline": "Whales have arrived in East Greenland: ship surveys saw no humpbacks up to 2001.",
+  "headline": "Migrant deaths in the Eastern Mediterranean are at their highest since 2015, mostly off Crete and Libya.",
   "stats": [
    [
-    "150+",
-    "humpback records in the 2024 ship survey; 7 in 2007"
+    "640",
+    "dead and missing in the Eastern Mediterranean, 2026"
    ],
    [
-    "+1 °C",
-    "summer water warming"
+    "3,395",
+    "on the four sea routes to Europe, 2026"
    ]
   ],
-  "note": "Chart: humpback whale records, 1987–2024 · NASS",
-  "chart": "kambur"
+  "note": "Chart: deaths on the Eastern Mediterranean route, 2014–2026 · IOM",
+  "chart": "dogu_akdeniz"
  },
  "share_tr": {
-  "short": "Doğu Grönland’da gemili sayımlar 2001’e kadar tek kambur balina görmedi; 2024’te 150’den fazla kayıt var. Peki 16.000 balina tahmini ne kadar sağlam?",
-  "hashtags": "#Balina #Okyanus #GOMD"
+  "short": "IOM verisine göre 2026’da Doğu Akdeniz’de 640 göçmen öldü ya da kayboldu: 2015’ten bu yana en yüksek sayı. Ölümlerin çoğu Libya’dan Girit’e uzanan yolda.",
+  "hashtags": "#Göç #Akdeniz #GOMD"
  },
  "share_en": {
-  "short": "Ship surveys off East Greenland saw no humpback whales up to 2001; in 2024 they recorded more than 150. But how solid is the estimate of 16,000 whales?",
-  "hashtags": "#Whales #Ocean #GOMD"
+  "short": "IOM data: 640 migrants died or went missing in the Eastern Mediterranean in 2026, the most since 2015. Most died on the passage from Libya to Crete.",
+  "hashtags": "#Migration #Mediterranean #GOMD"
  }
 }
