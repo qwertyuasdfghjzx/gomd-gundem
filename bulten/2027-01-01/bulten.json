@@ -14,7 +14,7 @@
    "img": "k-2027-01-01-haftanin-deniz-gundemi.jpg",
    "tr": {
     "kicker": "Haftanın özeti",
-    "title": "Haftanın deniz gündemi: karanlıkta geçen tankerler, sağlamlaşan buz rekoru, Türkiye’siz Doğu Akdeniz",
+    "title": "Haftanın deniz gündemi: karanlıkta geçen tankerler, sağlamlaşan buz rekoru, Doğu Akdeniz’de yeni ABD yasası",
     "dek": "Hürmüz’de uydular günde 3 gemi görüyor, gerçek trafik sinyalsiz geçiyor. Arktik buzu beş gün üst üste kaydın en düşüğünde. ABD’nin Doğu Akdeniz yasası yürürlükte; aynı denizde göçmen ölümleri 2015’ten beri en yüksek düzeyde.",
     "stats": [
      [
@@ -29,7 +29,7 @@
    },
    "en": {
     "kicker": "Week in review",
-    "title": "The week at sea: tankers running dark, a firming ice record and an Eastern Mediterranean without Türkiye",
+    "title": "The week at sea: tankers running dark, a firming ice record and a new US law on the Eastern Mediterranean",
     "dek": "Satellites see 3 ships a day in Hormuz while real traffic passes without signals. Arctic sea ice set a record low five days running. The US Eastern Mediterranean law is in force, and migrant deaths in the same sea are the highest since 2015.",
     "stats": [
      [
@@ -49,31 +49,31 @@
    "img": "k-2027-01-01-dogu-akdeniz-turkiye.jpg",
    "tr": {
     "kicker": "Stratejik değerlendirme",
-    "title": "Doğu Akdeniz yasası Türkiye için ne anlama geliyor? Belirleyici olan metin değil, Libya, Mısır ve koridorlar",
-    "dek": "ABD yasası bütçe ve takvim koymayan bir niyet beyanı. Akdeniz kıyısında Türkiye limanları en büyük tek ülke payını taşıyor, ama dört ortağın toplamı daha büyük. Yasanın etkisini Libya anlaşması, Mısır’la yakınlaşma, Kıbrıs kablosu ve koridor yarışı belirleyecek.",
+    "title": "Doğu Akdeniz yasası Türkiye için ne anlama geliyor?",
+    "dek": "ABD yasasının ne bütçesi ne takvimi var. Akdeniz ve Ege kıyısında en çok yükü Türkiye taşıyor; bölgenin en büyük 12 limanından beşi de Türkiye’de. Sonucu Libya anlaşması, Mısır’la yakınlaşma, Kıbrıs kablosu ve koridor yarışı belirleyecek.",
     "stats": [
      [
       "209 Mt",
-      "Türkiye’nin Akdeniz ve Ege limanlarından geçen yük, 2025"
+      "Türkiye’nin Akdeniz ve Ege limanları, 2025"
      ],
      [
-      "299 Mt",
-      "yasanın dört ortağının Akdeniz limanları toplamı"
+      "5 / 12",
+      "bölgenin en büyük 12 limanından Türkiye’de olanlar"
      ]
     ]
    },
    "en": {
     "kicker": "Strategic assessment",
-    "title": "What does the Eastern Mediterranean law mean for Türkiye? Libya, Egypt and the corridors matter more than the text",
-    "dek": "The US law is a statement of intent with no budget or timetable. On the Mediterranean coast Türkiye’s ports carry the largest single-country share, but the four partners combined are larger. Its effect will depend on the Libya deal, ties with Egypt, the Cyprus cable and the corridor race.",
+    "title": "What does the Eastern Mediterranean law mean for Türkiye?",
+    "dek": "The US law has neither a budget nor a timetable. Türkiye handles the most cargo on the Mediterranean and Aegean coast and has five of the region’s 12 largest ports. The Libya deal, ties with Egypt, the Cyprus cable and the corridor race will decide the outcome.",
     "stats": [
      [
       "209 Mt",
-      "cargo through Türkiye’s Mediterranean and Aegean ports, 2025"
+      "Türkiye’s Mediterranean and Aegean ports, 2025"
      ],
      [
-      "299 Mt",
-      "the four partners’ Mediterranean ports combined"
+      "5 / 12",
+      "of the region’s largest ports are in Türkiye"
      ]
     ]
    }
@@ -84,7 +84,7 @@
    "img": "k-2026-12-31-denizde-olen-gocmenler.jpg",
    "tr": {
     "kicker": "Göç ve deniz",
-    "title": "Denizde ölen göçmenler: IOM kayıtları 4.400’ün altında, Doğu Akdeniz ise 2015’ten beri en ölümcül yılında",
+    "title": "Doğu Akdeniz, göçmenler için 2015’ten beri en ölümcül yılını geçirdi",
     "dek": "IOM verisine göre 2026’da Avrupa’ya giden dört deniz rotasında 3.395 kişi öldü ya da kayboldu. Doğu Akdeniz’de 640 kişi; 2015’ten bu yana en yüksek sayı. Ölümlerin çoğu Ege’de değil, Libya’dan Girit’e uzanan yolda.",
     "stats": [
      [
@@ -99,7 +99,7 @@
    },
    "en": {
     "kicker": "Migration at sea",
-    "title": "Migrants lost at sea: IOM records fall short of 4,400, while the Eastern Mediterranean had its deadliest year since 2015",
+    "title": "The Eastern Mediterranean had its deadliest year for migrants since 2015",
     "dek": "IOM data show 3,395 people dead or missing on the four sea routes to Europe in 2026. On the Eastern Mediterranean the toll was 640, the highest since 2015. Most deaths came not in the Aegean but on the passage from Libya to Crete.",
     "stats": [
      [
@@ -119,8 +119,8 @@
    "img": "k-2026-12-31-dogu-akdeniz-yasasi.jpg",
    "tr": {
     "kicker": "Deniz politikası",
-    "title": "ABD’nin Doğu Akdeniz yasası: Türkiye tanımda yok, limanları dört ortağın toplamından fazla yük taşıyor",
-    "dek": "Trump’ın imzaladığı yasa Yunanistan, Güney Kıbrıs, İsrail ve Mısır’ı Doğu Akdeniz ortağı sayıyor. Uydu verisine göre Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ortağın toplamı 337 milyon ton.",
+    "title": "Doğu Akdeniz’in en büyük liman ülkesi Türkiye, ABD’nin yeni yasasında yer almıyor",
+    "dek": "Trump’ın imzaladığı yasa Yunanistan, Güney Kıbrıs, İsrail ve Mısır’ı Doğu Akdeniz ortağı sayıyor. Oysa Karadeniz’den Akdeniz’e Türkiye limanlarından 2025’te 452 milyon ton yük geçti; dört ülkenin toplamı 337 milyon ton.",
     "stats": [
      [
       "452 Mt",
@@ -134,8 +134,8 @@
    },
    "en": {
     "kicker": "Maritime policy",
-    "title": "The US Eastern Mediterranean law: Türkiye is left out, yet its ports carry more cargo than all four partners combined",
-    "dek": "The law Trump signed names Greece, Cyprus, Israel and Egypt as Eastern Mediterranean partners. Satellite data show 452 million tonnes of cargo through Türkiye’s ports in 2025; the four partners totalled 337 million.",
+    "title": "Türkiye, the Eastern Mediterranean’s largest port nation, is missing from the new US law",
+    "dek": "The law Trump signed names Greece, Cyprus, Israel and Egypt as Eastern Mediterranean partners. Yet from the Black Sea to the Mediterranean, Türkiye’s ports handled 452 million tonnes of cargo in 2025; the four countries together handled 337 million.",
     "stats": [
      [
       "452 Mt",
@@ -143,7 +143,7 @@
      ],
      [
       "337 Mt",
-      "total for the law’s four partners"
+      "the law’s four partners combined"
      ]
     ]
    }
@@ -329,8 +329,8 @@
    "img": "k-2026-12-28-dogu-gronland-balina.jpg",
    "tr": {
     "kicker": "Ekosistem ve iklim",
-    "title": "Doğu Grönland’a balinalar geldi: 16.000 tahmini ne kadar sağlam?",
-    "dek": "Kambur balina 2001’e kadar gemili sayımlarda hiç görülmüyordu, 2024’te 150’den fazla kayıt var. Ama uçak sayımları 2015’ten sonra belirgin bir artış göstermiyor; deniz de özette yazıldığı gibi 2 °C değil, yaklaşık 1 °C ısınmış.",
+    "title": "Kambur balinalar Doğu Grönland’a geldi",
+    "dek": "Kambur balina 2001’e kadar gemili sayımlarda hiç görülmüyordu; 2024’te 150’den fazla kayıt var. Bölgede yaz suları yaklaşık 1 °C ısındı. Uçak sayımlarında ise 2015’ten sonra belirgin bir artış yok.",
     "stats": [
      [
       "150+",
@@ -338,14 +338,14 @@
      ],
      [
       "+1 °C",
-      "yaz ısınması; basın özetinde 2 °C yazıyor"
+      "yaz sularındaki ısınma"
      ]
     ]
    },
    "en": {
     "kicker": "Ecosystems and climate",
-    "title": "Whales have arrived in East Greenland: how solid is the figure of 16,000?",
-    "dek": "Ship surveys saw no humpback whales here up to 2001; in 2024 they recorded more than 150. But aerial surveys show no clear increase since 2015, and the sea has warmed by about 1 °C, not the 2 °C given in the press summary.",
+    "title": "Humpback whales have arrived in East Greenland",
+    "dek": "Ship surveys saw no humpback whales here up to 2001; in 2024 they recorded more than 150. Summer waters have warmed by about 1 °C. Aerial surveys show no clear increase since 2015.",
     "stats": [
      [
       "150+",
@@ -353,7 +353,7 @@
      ],
      [
       "+1 °C",
-      "summer warming; press summary: 2 °C"
+      "summer water warming"
      ]
     ]
    }

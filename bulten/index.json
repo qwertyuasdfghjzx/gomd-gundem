@@ -4,9 +4,9 @@
    "id": "2027-01-01",
    "no": 2,
    "files": {
-    "bulten.json": "548b0b4ca38500ee6e5d4e78e726c059447bf4a1a84a9d1c2d2a59e3987b4c71",
-    "gomd-bulten-2027-01-01-en.pdf": "019629c9594d6fb9444ab4571feb9d7a1a50d2bac228341a8baa5e0fabbeccb4",
-    "gomd-bulten-2027-01-01-tr.pdf": "b9168c5862b17c1843c3869676a7e984b6b18a2779986f96ab46696bea84c0b8",
+    "bulten.json": "cccac60b1debffcac2a4377a8f5fdf88d2554e83b77c60240031c07d8d2a8dbe",
+    "gomd-bulten-2027-01-01-en.pdf": "e95a9098e4d5f421e6c36e97f820ad698768c19fb5cad8e92ffb9c08b660629a",
+    "gomd-bulten-2027-01-01-tr.pdf": "13ee3ba9ff825a1a8ba74819b1bb2c0c641ff58b58f3fa31bec0b5296e47e3c9",
     "k-2026-12-28-barents-buz-acigi.jpg": "b0b61f890e89669305cf65bb34065860bd23ebeab86b258b172f53cc7eee9d94",
     "k-2026-12-28-dogu-gronland-balina.jpg": "03958098dd59726025fa8f30f895fa79eb38bd10ee976542abb863277931a74a",
     "k-2026-12-29-golge-filo-kablolar.jpg": "4c77b36cbe8b39259f5f458ea7cf53fb4bfb0e726ffb18285d2fd9f7f6bb1884",
@@ -17,8 +17,8 @@
     "k-2026-12-31-dogu-akdeniz-yasasi.jpg": "8c7d76ec5a88da14ba06f2b2e133817eba0ec813517a3080041330b9f828c8ba",
     "k-2027-01-01-dogu-akdeniz-turkiye.jpg": "4c0234f6c9f708c8a323cb56912391ceb85a239e64d280dcf1e266b779b5ecb3",
     "k-2027-01-01-haftanin-deniz-gundemi.jpg": "5e6a47519661d909131ab0b9b05ec6dc227a11f302dd810598b4da71175e79e2",
-    "onizleme-en.jpg": "35e3b72cd629916fa86d7d8cc0a7af255f9adae13cfb170510221cce801134a1",
-    "onizleme-tr.jpg": "e8de2bb09ec02bb5d3eb6e085271d05153a088f06961b7d04aa1d5161a992b70"
+    "onizleme-en.jpg": "7f4203954bcf24a9c3e482555f24a6f496bd4153ff57249a5c25d05b8ebf818d",
+    "onizleme-tr.jpg": "c6c058f89272fca9a06d9ffbad9c6576fe479e42cbed7260a36ccff33b1f97d5"
    }
   },
   {
